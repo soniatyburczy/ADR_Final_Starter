@@ -1,0 +1,6 @@
+{
+  "members": [{"name": "Your Name", "emplid": "00000000"}],
+  "llm_model": "exact tag, e.g. qwen3.5:4b-nvfp4",
+  "zeroshot_model": "exact model id",
+  "hybrid_description": "one sentence"
+}

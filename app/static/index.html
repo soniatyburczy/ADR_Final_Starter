@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ADR extractor</title></head>
+<body>
+<h1>Adverse drug reaction extractor</h1>
+<!-- Keep these ids: the grader looks for them. Everything else about the page is yours to design. -->
+<section>
+  <h2>Try a post</h2>
+  <textarea id="post-text" rows="6" cols="80"></textarea><br>
+  <input id="subject-name" placeholder="Reviewed drug (optional)">
+  <button id="run-btn">Run</button>
+  <div id="results"></div>
+</section>
+<section><h2>Browse dev records</h2><div id="browser"></div></section>
+<section><h2>Scores</h2><div id="scores"></div></section>
+<script>
+// TODO: call /api/extract and highlight the drug and reaction spans; list the drug -> reaction pairs.
+</script>
+</body></html>

@@ -1,0 +1,3383 @@
+drug_canonical	condition	n_reviews
+20 / blisovi fe 1	birth control	63
+20 / gildess 1	birth control	3
+20 / gildess fe 1	abnormal uterine bleeding	6
+20 / gildess fe 1	acne	11
+20 / gildess fe 1	birth control	200
+20 / gildess fe 1	menstrual disorders	6
+20 / junel 1	birth control	8
+20 / junel fe 1	abnormal uterine bleeding	9
+20 / junel fe 1	acne	16
+20 / junel fe 1	birth control	228
+20 / junel fe 1	menstrual disorders	16
+20 / junel fe 1	polycystic ovary syndrome	5
+20 / larin fe 1	birth control	9
+20 / loestrin 21 1	birth control	13
+20 / loestrin fe 1	birth control	4
+20 / microgestin 1	abnormal uterine bleeding	3
+20 / microgestin 1	birth control	46
+20 / microgestin 1	endometriosis	5
+20 / microgestin 1	menstrual disorders	3
+20 / microgestin fe 1	abnormal uterine bleeding	5
+20 / microgestin fe 1	acne	19
+20 / microgestin fe 1	birth control	430
+20 / microgestin fe 1	endometriosis	11
+20 / microgestin fe 1	menstrual disorders	22
+20 / microgestin fe 1	polycystic ovary syndrome	9
+20 / tarina fe 1	birth control	26
+30 / blisovi fe 1.5	birth control	3
+30 / gildess fe 1.5	acne	5
+30 / gildess fe 1.5	birth control	26
+30 / insulin isophane / insulin, regular, human	diabetes, type 2	3
+30 / junel 1.5	birth control	4
+30 / junel fe 1.5	abnormal uterine bleeding	3
+30 / junel fe 1.5	acne	3
+30 / junel fe 1.5	birth control	36
+30 / microgestin fe 1.5	acne	5
+30 / microgestin fe 1.5	birth control	57
+30 / microgestin fe 1.5	menstrual disorders	11
+35 / alyacen 1	birth control	6
+35 / cyclafem 1	birth control	10
+35 / necon 1	abnormal uterine bleeding	3
+35 / necon 1	birth control	20
+35 / necon 1	endometriosis	3
+35 / necon 1	polycystic ovary syndrome	5
+35 / nortrel 1	birth control	14
+35 / ortho-novum 1	birth control	5
+35 / zovia 1	birth control	6
+50 / necon 1	abnormal uterine bleeding	3
+50 / necon 1	birth control	3
+650 / lorcet 10	back pain	10
+7 / nortrel 7	birth control	4
+7 / ortho-novum 7	birth control	9
+abacavir / dolutegravir / lamivudine	hiv infection	139
+abacavir / lamivudine	hiv infection	6
+abatacept	juvenile idiopathic arthritis	4
+abatacept	rheumatoid arthritis	45
+abiraterone	prostate cance	24
+acamprosate	alcohol dependence	143
+acetaminophen	eve	8
+acetaminophen	muscle pain	3
+acetaminophen	pain	41
+acetaminophen	sciatica	5
+acetaminophen / aspirin / caffeine	migraine	117
+acetaminophen / aspirin / caffeine	osteoarthritis	3
+acetaminophen / aspirin / caffeine	pain/feve	11
+acetaminophen / aspirin / caffeine / salicylamide	migraine	3
+acetaminophen / butalbital	headache	18
+acetaminophen / butalbital / caffeine	headache	306
+acetaminophen / butalbital / caffeine / codeine	headache	36
+acetaminophen / caffeine	headache	8
+acetaminophen / caffeine / dihydrocodeine	pain	21
+acetaminophen / caffeine / isometheptene mucate	headache	8
+acetaminophen / chlorpheniramine	cold symptoms	5
+acetaminophen / chlorpheniramine / phenylephrine	cold symptoms	7
+acetaminophen / codeine	cough	16
+acetaminophen / codeine	osteoarthritis	6
+acetaminophen / codeine	pain	214
+acetaminophen / dextromethorphan / doxylamine / pseudoephedrine	cold symptoms	5
+acetaminophen / dichloralphenazone / isometheptene mucate	headache	62
+acetaminophen / diphenhydramine	headache	12
+acetaminophen / diphenhydramine	insomnia	29
+acetaminophen / diphenhydramine	pain	7
+acetaminophen / diphenhydramine / phenylephrine	cold symptoms	4
+acetaminophen / hydrocodone	back pain	249
+acetaminophen / hydrocodone	cough	20
+acetaminophen / hydrocodone	not listed / othe	6
+acetaminophen / hydrocodone	pain	587
+acetaminophen / hydrocodone	rheumatoid arthritis	25
+acetaminophen / oxycodone	chronic pain	172
+acetaminophen / oxycodone	not listed / othe	7
+acetaminophen / oxycodone	pain	562
+acetaminophen / pamabrom	back pain	12
+acetaminophen / phenyltoloxamine	headache	7
+acetaminophen / phenyltoloxamine	pain	8
+acetaminophen / propoxyphene	pain	69
+acetaminophen / pseudoephedrine	sinus symptoms	6
+acetaminophen / tramadol	pain	63
+acetaminophen / tramadol	rheumatoid arthritis	4
+acetazolamide	edema	3
+acetazolamide	glaucoma	16
+acetazolamide	mountain sickness / altitude sickness	7
+acetazolamide	pseudotumor cerebri	61
+acetylcysteine	expectoration	9
+acidophilus	vaginal yeast infection	13
+acitretin	psoriasis	12
+aclidinium	copd	14
+aclidinium	copd, maintenance	8
+actifed	allergic rhinitis	3
+actifed	cold symptoms	6
+activella	postmenopausal symptoms	5
+acyclovir	cold sores	60
+acyclovir	herpes simplex	78
+acyclovir	herpes simplex, suppression	23
+acyclovir	herpes zoste	9
+acyclovir	mononucleosis	3
+acyclovir	not listed / othe	3
+adalimumab	ankylosing spondylitis	86
+adalimumab	behcet's disease	4
+adalimumab	crohn's disease	58
+adalimumab	crohn's disease, acute	12
+adalimumab	crohn's disease, maintenance	74
+adalimumab	hidradenitis suppurativa	6
+adalimumab	juvenile idiopathic arthritis	4
+adalimumab	plaque psoriasis	28
+adalimumab	psoriasis	161
+adalimumab	psoriatic arthritis	102
+adalimumab	reiter's syndrome	5
+adalimumab	rheumatoid arthritis	181
+adalimumab	spondyloarthritis	4
+adalimumab	ulcerative colitis	32
+adapalene	acne	375
+adapalene / benzoyl peroxide	acne	1049
+adenosine	supraventricular tachycardia	5
+afatinib	non-small cell lung cance	3
+aflibercept	diabetic macular edema	8
+aflibercept	macular degeneration	12
+aggrenox	ischemic stroke, prophylaxis	14
+albendazole	pinworm infection (enterobius vermicularis)	3
+albiglutide	diabetes, type 2	11
+albuterol	asthma, acute	101
+albuterol	asthma, maintenance	32
+albuterol	bronchiectasis	11
+albuterol	bronchospasm prophylaxis	8
+albuterol	copd, acute	16
+albuterol	copd, maintenance	25
+albuterol / ipratropium	copd, maintenance	46
+alcaftadine	conjunctivitis, allergic	36
+aldara	basal cell carcinoma	11
+aldara	human papilloma virus	16
+aldara	keratosis	5
+alemtuzumab	multiple sclerosis	8
+alendronate	osteoporosis	30
+alendronate	prevention of osteoporosis	12
+alesse	abnormal uterine bleeding	8
+alesse	birth control	123
+alesse	endometriosis	3
+alfuzosin	benign prostatic hyperplasia	63
+alirocumab	high cholesterol	31
+alirocumab	high cholesterol, familial heterozygous	14
+alirocumab	high cholesterol, familial homozygous	4
+aliskiren	high blood pressure	46
+aliskiren / hydrochlorothiazide	high blood pressure	8
+allergy / drixoral cold	allergic rhinitis	16
+allergy / drixoral cold	cold symptoms	7
+allergy / drixoral cold	nasal congestion	12
+allergy / drixoral cold	sinus symptoms	8
+allerx dose pack df	rhinitis	5
+allopurinol	gout	47
+allopurinol	urinary tract stones	3
+almotriptan	migraine	28
+alogliptin	diabetes, type 2	4
+alosetron	diarrhea	4
+alosetron	irritable bowel syndrome	36
+alpha 1-proteinase inhibitor	alpha-1 proteinase inhibitor deficiency	3
+alprazolam	anxiety	965
+alprazolam	depression	147
+alprazolam	dysautonomia	7
+alprazolam	not listed / othe	17
+alprazolam	panic disorde	401
+alprazolam	tinnitus	38
+alprostadil	erectile dysfunction	135
+altavera	birth control	8
+aluminum chloride	hyperhidrosis	651
+aluminum hydroxide / magnesium hydroxide / simethicone	gas	3
+aluminum hydroxide / magnesium hydroxide / simethicone	gerd	3
+aluminum hydroxide / magnesium trisilicate	gerd	3
+amantadine	adhd	3
+amantadine	chronic fatigue syndrome	3
+amantadine	head injury	3
+amantadine	multiple sclerosis	3
+amantadine	parkinson's disease	8
+amaryl	diabetes, type 2	15
+ambrisentan	pulmonary hypertension	19
+amerge	migraine	20
+amethia	birth control	11
+amethia lo	birth control	3
+amiodarone	arrhythmia	24
+amiodarone	ventricular fibrillation	7
+amiodarone	ventricular tachycardia	7
+amitriptyline	anxiety and stress	101
+amitriptyline	burning mouth syndrome	5
+amitriptyline	chronic myofascial pain	3
+amitriptyline	cyclic vomiting syndrome	23
+amitriptyline	depression	67
+amitriptyline	ibromyalgia	97
+amitriptyline	insomnia	166
+amitriptyline	interstitial cystitis	48
+amitriptyline	irritable bowel syndrome	57
+amitriptyline	migraine prevention	281
+amitriptyline	not listed / othe	3
+amitriptyline	pain	179
+amitriptyline	post traumatic stress disorde	12
+amitriptyline	pudendal neuralgia	4
+amitriptyline	reflex sympathetic dystrophy syndrome	4
+amitriptyline	vulvodynia	13
+amitriptyline / chlordiazepoxide	anxiety	3
+amitriptyline / chlordiazepoxide	depression	4
+amitriptyline / perphenazine	anxiety	3
+amlodipine	heart failure	3
+amlodipine	high blood pressure	272
+amlodipine	migraine prevention	30
+amlodipine	raynaud's syndrome	7
+amlodipine / atorvastatin	high blood pressure	5
+amlodipine / benazepril	high blood pressure	48
+amlodipine / hydrochlorothiazide / olmesartan	high blood pressure	30
+amlodipine / hydrochlorothiazide / valsartan	ge hct (amlodipine / hydrochlorothiazide / valsartan)	4
+amlodipine / hydrochlorothiazide / valsartan	high blood pressure	4
+amlodipine / olmesartan	high blood pressure	106
+amlodipine / telmisartan	high blood pressure	12
+amlodipine / valsartan	ge (amlodipine / valsartan)	39
+amlodipine / valsartan	high blood pressure	40
+amoxapine	depression	4
+amoxicillin	bacterial infection	39
+amoxicillin	bladder infection	3
+amoxicillin	bronchitis	12
+amoxicillin	dental abscess	20
+amoxicillin	not listed / othe	3
+amoxicillin	otitis media	7
+amoxicillin	pneumonia	4
+amoxicillin	sinusitis	11
+amoxicillin	skin or soft tissue infection	3
+amoxicillin	tonsillitis/pharyngitis	14
+amoxicillin	upper respiratory tract infection	7
+amoxicillin	urinary tract infection	21
+amoxicillin / clarithromycin / lansoprazole	helicobacter pylori infection	61
+amoxicillin / clavulanate	bacterial infection	103
+amoxicillin / clavulanate	bronchitis	50
+amoxicillin / clavulanate	kidney infections	6
+amoxicillin / clavulanate	not listed / othe	3
+amoxicillin / clavulanate	otitis media	38
+amoxicillin / clavulanate	pneumonia	7
+amoxicillin / clavulanate	sinusitis	241
+amoxicillin / clavulanate	skin and structure infection	13
+amoxicillin / clavulanate	skin or soft tissue infection	41
+amoxicillin / clavulanate	small bowel bacterial overgrowth	3
+amoxicillin / clavulanate	strep throat	73
+amoxicillin / clavulanate	upper respiratory tract infection	41
+amoxicillin / clavulanate	urinary tract infection	26
+amoxil	bacterial infection	3
+amoxil	sinusitis	3
+amphetamine	adhd	105
+amphetamine	narcolepsy	3
+amphetamine / dextroamphetamine	adhd	837
+amphetamine / dextroamphetamine	atigue	28
+amphetamine / dextroamphetamine	narcolepsy	90
+amphetamine / dextroamphetamine	not listed / othe	3
+amylase / lipase / protease	chronic pancreatitis	9
+amylase / lipase / protease	cystic fibrosis	4
+amylase / lipase / protease	pancreatic exocrine dysfunction	6
+anakinra	schnitzler syndrome	4
+anakinra	still's disease	6
+analpram-hc	hemorrhoids	10
+anastrozole	breast cance	150
+anastrozole	breast cancer, metastatic	7
+anastrozole	endometrial cance	5
+androderm	hypogonadism, male	20
+angeliq	postmenopausal symptoms	20
+antipyrine / benzocaine	otitis media	4
+apixaban	deep vein thrombosis	10
+apixaban	prevention of thromboembolism in atrial fibrillation	70
+apixaban	pulmonary embolism	11
+apixaban	thromboembolic stroke prophylaxis	4
+apomorphine	parkinson's disease	7
+apremilast	plaque psoriasis	248
+apremilast	psoriatic arthritis	134
+aprepitant	nausea/vomiting, chemotherapy induced	20
+aprepitant	nausea/vomiting, postoperative	4
+apri	abnormal uterine bleeding	5
+apri	birth control	273
+apri	polycystic ovary syndrome	4
+arformoterol	copd, maintenance	4
+arformoterol	moterol)	4
+arginine	dietary supplementation	3
+aripiprazole	agitated state	46
+aripiprazole	autism	38
+aripiprazole	bipolar disorde	420
+aripiprazole	borderline personality disorde	15
+aripiprazole	depression	397
+aripiprazole	major depressive disorde	110
+aripiprazole	obsessive compulsive disorde	26
+aripiprazole	post traumatic stress disorde	10
+aripiprazole	schizoaffective disorde	76
+aripiprazole	schizophrenia	110
+aripiprazole	tourette's syndrome	12
+armodafinil	adhd	20
+armodafinil	bipolar disorde	21
+armodafinil	chronic fatigue syndrome	59
+armodafinil	depression	31
+armodafinil	hypersomnia	49
+armodafinil	ibromyalgia	17
+armodafinil	narcolepsy	163
+armodafinil	not listed / othe	4
+armodafinil	obstructive sleep apnea/hypopnea syndrome	66
+armodafinil	shift work sleep disorde	55
+artane	extrapyramidal reaction	4
+artane	parkinson's disease	3
+artemether / lumefantrine	malaria	6
+asacol	crohn's disease	6
+asacol	crohn's disease, maintenance	7
+asacol	lymphocytic colitis	3
+asacol	ulcerative colitis	7
+asacol	ulcerative colitis, active	7
+asacol	ulcerative colitis, maintenance	18
+ascorbic acid	dietary supplementation	3
+ascorbic acid / polyethylene glycol 3350 / potassium chloride / sodium ascorbate / sodium chloride / sodium sulfate	bowel preparation	191
+ascorbic acid / polyethylene glycol 3350 / potassium chloride / sodium ascorbate / sodium chloride / sodium sulfate	constipation, chronic	3
+asenapine	bipolar disorde	347
+asenapine	post traumatic stress disorde	25
+asenapine	schizoaffective disorde	42
+asenapine	schizophrenia	52
+ashlyna	birth control	23
+aspirin	back pain	11
+aspirin	heart attack	4
+aspirin	pain	5
+aspirin / butalbital / caffeine	headache	15
+aspirin / butalbital / caffeine	migraine	56
+aspirin / butalbital / caffeine	pain	7
+aspirin / butalbital / caffeine / codeine	headache	23
+aspirin / butalbital / caffeine / codeine / codeine	headache	3
+aspirin / caffeine	pain	5
+aspirin / caffeine / orphenadrine	muscle pain	9
+aspirin / caffeine / orphenadrine	muscle spasm	12
+aspirin / caffeine / salicylamide	headache	3
+aspirin / carisoprodol	muscle pain	4
+aspirin / carisoprodol	muscle spasm	9
+aspirin / carisoprodol / codeine	muscle spasm	3
+aspirin / citric acid / sodium bicarbonate	cold symptoms	3
+aspirin / dipyridamole	ischemic stroke, prophylaxis	14
+aspirin / oxycodone	pain	4
+astelin	allergic rhinitis	11
+atarax	allergic urticaria	3
+atarax	allergies	11
+atarax	anxiety	62
+atarax	pain	3
+atarax	pruritus	5
+atarax	sedation	4
+atelvia	osteoporosis	3
+atenolol	anxiety	30
+atenolol	high blood pressure	90
+atenolol	migraine prevention	21
+atenolol	mitral valve prolapse	8
+atenolol	not listed / othe	3
+atenolol	supraventricular tachycardia	10
+atenolol	ventricular tachycardia	7
+atenolol / chlorthalidone	high blood pressure	5
+atomoxetine	adhd	562
+atomoxetine	depression	7
+atorvastatin	high cholesterol	141
+atorvastatin	high cholesterol, familial heterozygous	4
+atorvastatin	high cholesterol, familial homozygous	5
+atorvastatin	prevention of cardiovascular disease	9
+atovaquone / proguanil	malaria	6
+atovaquone / proguanil	malaria prevention	40
+atropine / difenoxin	diarrhea, chronic	4
+atropine / diphenoxylate	diarrhea	68
+atropine / hyoscyamine / phenobarbital / scopolamine	duodenal ulce	4
+atropine / hyoscyamine / phenobarbital / scopolamine	irritable bowel syndrome	41
+aubra	birth control	110
+auranofin	rheumatoid arthritis	4
+avanafil	erectile dysfunction	74
+avandia	diabetes, type 2	6
+aviane	abnormal uterine bleeding	11
+aviane	birth control	304
+aviane	endometriosis	6
+aviane	ovarian cysts	9
+avinza	chronic pain	4
+avinza	pain	27
+axert	migraine	25
+axiron	hypogonadism, male	87
+aygestin	abnormal uterine bleeding	3
+azacitidine	myelodysplastic syndrome	23
+azathioprine	autoimmune hepatitis	4
+azathioprine	crohn's disease	11
+azathioprine	crohn's disease, acute	6
+azathioprine	crohn's disease, maintenance	19
+azathioprine	rheumatoid arthritis	6
+azathioprine	systemic lupus erythematosus	27
+azathioprine	ulcerative colitis	29
+azelastine	allergic rhinitis	71
+azelastine	conjunctivitis, allergic	3
+azelastine / fluticasone	allergic rhinitis	130
+azelate	acne	39
+azelate	rosacea	85
+azilsartan	high blood pressure	31
+azilsartan / chlorthalidone	high blood pressure	22
+azithromycin	bacterial endocarditis prevention	3
+azithromycin	bacterial infection	31
+azithromycin	bronchitis	172
+azithromycin	chlamydia infection	338
+azithromycin	conjunctivitis, bacterial	7
+azithromycin	copd, acute	4
+azithromycin	not listed / othe	4
+azithromycin	otitis media	17
+azithromycin	pharyngitis	6
+azithromycin	pneumonia	19
+azithromycin	sinusitis	132
+azithromycin	skin or soft tissue infection	10
+azithromycin	tonsillitis/pharyngitis	58
+azithromycin	upper respiratory tract infection	57
+azo-standard	dysuria	7
+azo-standard	interstitial cystitis	3
+azurette	birth control	15
+bacitracin / neomycin / polymyxin b	bacterial skin infection	3
+baclofen	alcohol withdrawal	56
+baclofen	cerebral spasticity	4
+baclofen	cervical dystonia	10
+baclofen	chronic spasticity	19
+baclofen	dystonia	4
+baclofen	hiccups	3
+baclofen	migraine prevention	11
+baclofen	muscle spasm	102
+baclofen	neuralgia	11
+baclofen	not listed / othe	3
+baclofen	periodic limb movement disorde	5
+baclofen	temporomandibular joint disorde	3
+baclofen	trigeminal neuralgia	7
+balsalazide	crohn's disease	8
+balsalazide	ulcerative colitis	15
+balsalazide	ulcerative colitis, active	5
+balziva	birth control	5
+barium sulfate	computed tomography	11
+bazedoxifene / conjugated estrogens	hot flashes	5
+bazedoxifene / conjugated estrogens	postmenopausal symptoms	3
+bazedoxifene / estrogens, conjugated (usp)	hot flashes	5
+bazedoxifene / estrogens, conjugated (usp)	postmenopausal symptoms	3
+beclomethasone	allergic rhinitis	21
+beclomethasone	asthma, maintenance	64
+beclomethasone	bronchitis	4
+belimumab	systemic lupus erythematosus	36
+belladonna / opium	overactive bladde	7
+belviq	obesity	245
+belviq	weight loss	508
+belviq xr	weight loss	3
+benazepril	high blood pressure	14
+bendamustine	non-hodgkin's lymphoma	4
+benzaclin	acne	64
+benzoate / salicylic acid	dermatological disorders	4
+benzocaine	cold sores	4
+benzocaine	oral and dental conditions	3
+benzocaine	pruritus	3
+benzocaine / menthol	sore throat	4
+benzocaine / menthol	tonsillitis/pharyngitis	3
+benzonatate	cough	335
+benzoyl peroxide	acne	31
+benzoyl peroxide / clindamycin	acne	427
+benzoyl peroxide / erythromycin	acne	35
+benzoyl peroxide / sulfur	acne	4
+benzphetamine	obesity	12
+benztropine	extrapyramidal reaction	11
+bepotastine	conjunctivitis, allergic	29
+besifloxacin	conjunctivitis, bacterial	4
+betamethasone	atopic dermatitis	6
+betamethasone	dermatitis	5
+betamethasone	dermatological disorders	11
+betamethasone / calcipotriene	plaque psoriasis	11
+betamethasone / calcipotriene	psoriasis	76
+bethanechol	urinary retention	3
+bevacizumab	breast cancer, metastatic	6
+bevacizumab	glioblastoma multi	6
+bevacizumab	glioblastoma multiforme	6
+bevacizumab	macular degeneration	3
+bevacizumab	ovarian cance	6
+bexarotene	cutaneous t-cell lymphoma	4
+bextra	osteoarthritis	3
+bextra	pain	3
+beyaz	acne	25
+beyaz	birth control	83
+beyaz	premenstrual dysphoric disorde	10
+biafine	dry skin	7
+biaxin	bronchitis	20
+biaxin	sinusitis	19
+biaxin	strep throat	11
+biaxin	upper respiratory tract infection	6
+biaxin xl	bronchitis	4
+biaxin xl	pneumonia	4
+bicalutamide	prostate cance	14
+bifidobacterium infantis / lactobacillus acidophilus	dietary supplementation	3
+bimatoprost	eyelash hypotrichosis	5
+bimatoprost	glaucoma, open angle	12
+bimatoprost	intraocular hypertension	3
+bioflavonoids	osteoarthritis	6
+biotin	dietary supplementation	9
+bisacodyl	bowel preparation	85
+bisacodyl	constipation	1146
+bisacodyl / halflytely	bowel preparation	4
+bisacodyl / polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride	bowel preparation	4
+bismuth subcitrate / metronidazole / tetracycline	helicobacter pylori infection	165
+bismuth subsalicylate	diarrhea	13
+bismuth subsalicylate	indigestion	8
+bisoprolol	high blood pressure	6
+bisoprolol	supraventricular tachycardia	6
+bisoprolol / hydrochlorothiazide	high blood pressure	24
+blisovi 24 fe	birth control	119
+bontril pdm	obesity	4
+bontril slow	obesity	28
+bortezomib	multiple myeloma	4
+bosentan	pulmonary hypertension	4
+botulinum toxin type a	acial wrinkles	23
+botulinum toxin type a	cervical dystonia	58
+botulinum toxin type a	chronic spasticity	4
+botulinum toxin type a	dystonia	4
+botulinum toxin type a	hyperhidrosis	4
+botulinum toxin type a	migraine	20
+botulinum toxin type a	migraine prevention	148
+botulinum toxin type a	overactive bladde	172
+botulinum toxin type a	urinary incontinence	8
+botulinum toxin type b	cervical dystonia	4
+brexpiprazole	depression	39
+brexpiprazole	major depressive disorde	157
+brexpiprazole	schizophrenia	21
+brimonidine	glaucoma, open angle	7
+brimonidine	rosacea	178
+brimonidine / brinzolamide	glaucoma, open angle	6
+brimonidine / timolol	glaucoma	18
+brivaracetam	seizures	4
+brodalumab	plaque psoriasis	6
+bromfenac	postoperative ocular inflammation	4
+bromocriptine	hyperprolactinemia	26
+brompheniramine	allergic rhinitis	4
+brompheniramine / dextromethorphan / phenylephrine	cough and nasal congestion	4
+brompheniramine / dextromethorphan / pseudoephedrine	cough and nasal congestion	30
+brompheniramine / pseudoephedrine	nasal congestion	4
+budeprion sr	depression	6
+budeprion xl	depression	14
+budesonide	allergic rhinitis	15
+budesonide	asthma, maintenance	24
+budesonide	autoimmune hepatitis	3
+budesonide	crohn's disease	5
+budesonide	crohn's disease, acute	3
+budesonide	crohn's disease, maintenance	3
+budesonide	eosinophilic esophagitis	3
+budesonide	inflammatory bowel disease	12
+budesonide	ulcerative colitis	17
+budesonide	ulcerative colitis, active	8
+budesonide / formoterol	asthma, maintenance	70
+budesonide / formoterol	copd	23
+budesonide / formoterol	copd, maintenance	11
+budesonide / formoterol	moterol)	102
+bumetanide	edema	7
+bupivacaine	local anesthesia	4
+bupivacaine	pain	7
+buprenorphine	chronic pain	301
+buprenorphine	opiate dependence	99
+buprenorphine	pain	157
+buprenorphine / naloxone	not listed / othe	11
+buprenorphine / naloxone	opiate dependence	1152
+buproban	smoking cessation	4
+bupropion	adhd	91
+bupropion	anxiety	83
+bupropion	bipolar disorde	55
+bupropion	depression	1332
+bupropion	major depressive disorde	256
+bupropion	migraine prevention	3
+bupropion	not listed / othe	5
+bupropion	obesity	9
+bupropion	panic disorde	16
+bupropion	persistent depressive disorde	4
+bupropion	premenstrual dysphoric disorde	3
+bupropion	seasonal affective disorde	17
+bupropion	sexual dysfunction, ssri induced	41
+bupropion	smoking cessation	199
+bupropion / naltrexone	obesity	1752
+bupropion / naltrexone	weight loss	696
+buspirone	anxiety	841
+buspirone	borderline personality disorde	3
+buspirone	panic disorde	101
+buspirone	sexual dysfunction, ssri induced	14
+butalbital	migraine	9
+butoconazole	vaginal yeast infection	4
+butorphanol	labor pain	14
+butorphanol	pain	33
+c1 esterase inhibitor	hereditary angioedema	14
+cabergoline	hyperprolactinemia	34
+caffeine	hypersomnia	18
+caffeine / ergotamine	cluster headaches	10
+caffeine / ergotamine	migraine	31
+calcipotriene	psoriasis	25
+calcitonin	osteoporosis	4
+calcitriol	hypocalcemia	6
+calcitriol	hypoparathyroidism	3
+calcitriol	psoriasis	8
+calcium acetate	hyperphosphatemia	3
+calcium carbonate	gerd	4
+calcium carbonate	indigestion	10
+camila	birth control	30
+camila	endometriosis	3
+camphor / menthol	pain	5
+campral	alcohol dependence	122
+camrese	birth control	84
+camreselo	birth control	5
+canagliflozin	diabetes, type 2	387
+candesartan	high blood pressure	20
+candesartan	migraine prevention	6
+capecitabine	breast cance	5
+capecitabine	breast cancer, metastatic	16
+capecitabine	colorectal cance	16
+capsaicin	diabetic peripheral neuropathy	7
+capsaicin	osteoarthritis	21
+capsaicin	pain	17
+capsaicin	peripheral neuropathy	6
+capsaicin	postherpetic neuralgia	7
+captopril	high blood pressure	3
+carbamazepine	bipolar disorde	137
+carbamazepine	dystonia	5
+carbamazepine	epilepsy	106
+carbamazepine	peripheral neuropathy	12
+carbamazepine	trigeminal neuralgia	122
+carbamide peroxide	ear wax impaction	7
+carbidopa / entacapone / levodopa	parkinson's disease	14
+carbidopa / levodopa	parkinson's disease	41
+carbidopa / levodopa	restless legs syndrome	32
+carbinoxamine	allergic rhinitis	3
+carboplatin	ovarian cance	4
+cariprazine	bipolar disorde	130
+cariprazine	schizophrenia	26
+carisoprodol	muscle spasm	313
+carisoprodol	nocturnal leg cramps	14
+carisoprodol / codeine	muscle spasm	3
+carvedilol	atrial fibrillation	13
+carvedilol	heart failure	42
+carvedilol	high blood pressure	63
+carvedilol	left ventricular dysfunction	14
+castor oil / peruvian balsam / trypsin	dermatologic lesion	3
+catapres-tts	high blood pressure	5
+catapres-tts	opiate withdrawal	3
+cefdinir	bronchitis	25
+cefdinir	otitis media	40
+cefdinir	pneumonia	3
+cefdinir	sinusitis	84
+cefdinir	skin and structure infection	3
+cefdinir	strep throat	15
+cefdinir	tonsillitis/pharyngitis	7
+cefixime	bladder infection	4
+cefixime	urinary tract infection	3
+cefprozil	sinusitis	9
+cefprozil	tonsillitis/pharyngitis	3
+ceftin	lyme disease	5
+ceftin	pneumonia	4
+ceftin	sinusitis	11
+ceftriaxone	bacterial infection	19
+ceftriaxone	otitis media	3
+ceftriaxone	pneumonia	14
+ceftriaxone	urinary tract infection	18
+cefuroxime	bacterial infection	4
+cefuroxime	bronchitis	6
+cefuroxime	lyme disease	5
+cefuroxime	pneumonia	5
+cefuroxime	sinusitis	28
+cefuroxime	upper respiratory tract infection	6
+cefuroxime	urinary tract infection	9
+cefzil	sinusitis	3
+celecoxib	osteoarthritis	118
+celecoxib	pain	117
+celecoxib	period pain	3
+celecoxib	rheumatoid arthritis	37
+cenestin	postmenopausal symptoms	3
+cephalexin	acne	3
+cephalexin	bacterial endocarditis prevention	3
+cephalexin	bacterial infection	59
+cephalexin	bladder infection	36
+cephalexin	kidney infections	12
+cephalexin	skin or soft tissue infection	72
+cephalexin	upper respiratory tract infection	13
+certolizumab	ankylosing spondylitis	4
+certolizumab	crohn's disease, maintenance	6
+certolizumab	psoriatic arthritis	5
+certolizumab	rheumatoid arthritis	4
+certolizumab pegol	ankylosing spondylitis	4
+certolizumab pegol	crohn's disease, maintenance	6
+certolizumab pegol	psoriatic arthritis	5
+certolizumab pegol	rheumatoid arthritis	4
+cetirizine	allergic rhinitis	159
+cetirizine	urticaria	84
+cetirizine / pseudoephedrine	allergic rhinitis	6
+cetuximab	colorectal cance	8
+cetuximab	head and neck cance	4
+cetuximab	squamous cell carcinoma	4
+cevimeline	sjogren's syndrome	19
+chateal	birth control	140
+chateal	polycystic ovary syndrome	3
+children's claritin allergy	allergic rhinitis	3
+chloral hydrate	insomnia	16
+chlorambucil	chronic lymphocytic leukemia	4
+chlordiazepoxide	alcohol withdrawal	89
+chlordiazepoxide	anxiety	20
+chlordiazepoxide	light sedation	3
+chlordiazepoxide	opiate withdrawal	3
+chlordiazepoxide / clidinium	enterocolitis	3
+chlordiazepoxide / clidinium	irritable bowel syndrome	79
+chlordiazepoxide / clidinium	peptic ulce	3
+chlorhexidine	gingivitis	11
+chlorhexidine	mucositis	3
+chlorhexidine	periodontitis	6
+chlorhexidine	skin disinfection, preoperative	4
+chlorpheniramine	allergic reactions	13
+chlorpheniramine	allergic rhinitis	19
+chlorpheniramine	urticaria	4
+chlorpheniramine / dextromethorphan	cough and nasal congestion	5
+chlorpheniramine / dextromethorphan / phenylephrine	cough and nasal congestion	6
+chlorpheniramine / dextromethorphan / pseudoephedrine	cough and nasal congestion	5
+chlorpheniramine / hydrocodone	cold symptoms	13
+chlorpheniramine / hydrocodone	cough	87
+chlorpheniramine / hydrocodone / phenylephrine	cough and nasal congestion	4
+chlorpheniramine / hydrocodone / pseudoephedrine	cough and nasal congestion	12
+chlorpheniramine / methscopolamine / phenylephrine	rhinitis	4
+chlorpheniramine / methscopolamine / pseudoephedrine	sinus symptoms	3
+chlorpheniramine / phenylephrine	allergic rhinitis	4
+chlorpheniramine / phenylephrine	cold symptoms	6
+chlorpheniramine / pseudoephedrine	allergic rhinitis	7
+chlorpromazine	hiccups	14
+chlorpromazine	light sedation	4
+chlorpromazine	mania	5
+chlorpromazine	psychosis	4
+chlorpromazine	schizophrenia	7
+chlorthalidone	high blood pressure	6
+chlorzoxazone	muscle spasm	63
+cholecalciferol	vitamin d deficiency	5
+cholestyramine resin	crohn's disease	14
+cholestyramine resin	dumping syndrome	6
+cholestyramine resin	irritable bowel syndrome	40
+cholestyramine resin	post-cholecystectomy diarrhea	14
+chondroitin / glucosamine	dietary supplementation	5
+chondroitin / glucosamine	osteoarthritis	4
+chondroitin / glucosamine / methylsulfonylmethane	osteoarthritis	3
+chorionic gonadotropin	hypogonadism, male	3
+chorionic gonadotropin	obesity	10
+chromium picolinate	diabetes, type 2	7
+chromium picolinate	vitamin/mineral supplementation and deficiency	3
+ciclesonide	allergic rhinitis	16
+ciclesonide	asthma	10
+ciclesonide	asthma, maintenance	16
+ciclopirox	onychomycosis, toenail	19
+ciclopirox	seborrheic dermatitis	4
+cilostazol	intermittent claudication	5
+cimetidine	gerd	3
+cimetidine	human papilloma virus	3
+cimetidine	stomach ulce	3
+cinacalcet	secondary hyperparathyroidism	15
+ciprofloxacin	bacterial infection	40
+ciprofloxacin	bladder infection	101
+ciprofloxacin	bronchitis	22
+ciprofloxacin	crohn's disease	3
+ciprofloxacin	diverticulitis	25
+ciprofloxacin	kidney infections	58
+ciprofloxacin	prostatitis	51
+ciprofloxacin	sinusitis	19
+ciprofloxacin	skin or soft tissue infection	6
+ciprofloxacin	traveler's diarrhea	3
+ciprofloxacin	urinary tract infection	338
+ciprofloxacin / dexamethasone	otitis externa	28
+ciprofloxacin / dexamethasone	otitis media	30
+citalopram	agitation	3
+citalopram	anxiety and stress	879
+citalopram	bipolar disorde	9
+citalopram	depression	812
+citalopram	generalized anxiety disorde	100
+citalopram	hot flashes	5
+citalopram	not listed / othe	5
+citalopram	obsessive compulsive disorde	25
+citalopram	panic disorde	65
+citalopram	post traumatic stress disorde	4
+citalopram	postpartum depression	33
+citalopram	premenstrual dysphoric disorde	17
+citalopram	trichotillomania	4
+citranatal 90 dha	vitamin/mineral supplementation during pregnancy/lactation	8
+citrate of magnesia	constipation	3
+citric acid / magnesium oxide / picosulfurate	bowel preparation	111
+clarifoam ef	acne	7
+clarifoam ef	rosacea	3
+clarithromycin	bronchitis	79
+clarithromycin	dental abscess	5
+clarithromycin	helicobacter pylori infection	24
+clarithromycin	not listed / othe	3
+clarithromycin	otitis media	14
+clarithromycin	pertussis	3
+clarithromycin	pharyngitis	4
+clarithromycin	pneumonia	29
+clarithromycin	sinusitis	111
+clarithromycin	skin and structure infection	3
+clarithromycin	skin or soft tissue infection	15
+clarithromycin	strep throat	40
+clarithromycin	tonsillitis/pharyngitis	21
+clarithromycin	upper respiratory tract infection	35
+clindamycin	acne	67
+clindamycin	bacterial infection	283
+clindamycin	bacterial vaginitis	63
+clindamycin	bone infection	11
+clindamycin	deep neck infection	4
+clindamycin	not listed / othe	6
+clindamycin	peritonitis	5
+clindamycin	sinusitis	24
+clindamycin	skin or soft tissue infection	54
+clindamycin	surgical prophylaxis	17
+clindamycin / tretinoin	acne	195
+clobazam	lennox-gastaut syndrome	13
+clobetasol	atopic dermatitis	14
+clobetasol	dermatitis	21
+clobetasol	lichen planus	4
+clobetasol	lichen sclerosus	7
+clobetasol	psoriasis	75
+clocortolone	dermatitis	4
+clomiphene	emale infertility	75
+clomiphene	oligospermia	5
+clomiphene	ovulation induction	22
+clomipramine	depression	18
+clomipramine	obsessive compulsive disorde	113
+clomipramine	panic disorde	20
+clonazepam	anxiety	818
+clonazepam	benzodiazepine withdrawal	20
+clonazepam	bipolar disorde	132
+clonazepam	burning mouth syndrome	18
+clonazepam	hyperekplexia	3
+clonazepam	insomnia	117
+clonazepam	migraine prevention	24
+clonazepam	night terrors	18
+clonazepam	not listed / othe	7
+clonazepam	panic disorde	404
+clonazepam	periodic limb movement disorde	24
+clonazepam	restless legs syndrome	54
+clonazepam	seizure prevention	53
+clonidine	adhd	56
+clonidine	alcohol withdrawal	4
+clonidine	anxiety	28
+clonidine	benzodiazepine withdrawal	4
+clonidine	bipolar disorde	8
+clonidine	high blood pressure	44
+clonidine	hyperhidrosis	5
+clonidine	hypertensive emergency	10
+clonidine	insomnia, stimulant-associated	30
+clonidine	migraine prevention	5
+clonidine	opiate withdrawal	184
+clonidine	perimenopausal symptoms	57
+clonidine	restless legs syndrome	3
+clonidine	tourette's syndrome	21
+clopidogrel	heart attack	43
+clopidogrel	ischemic stroke	13
+clopidogrel	peripheral arterial disease	6
+clopidogrel	platelet aggregation inhibition	4
+clopidogrel	transient ischemic attack	4
+clorazepate	anxiety	33
+clotrimazole	oral thrush	11
+clozapine	borderline personality disorde	3
+clozapine	schizophrenia	29
+coal tar	dermatitis	5
+coal tar	psoriasis	17
+cobicistat / darunavir	hiv infection	6
+cobicistat / elvitegravir / emtricitabine / tenofovir	hiv infection	76
+cobicistat / elvitegravir / emtricitabine / tenofovir alafenamide	hiv infection	110
+cobicistat / elvitegravir / emtricitabine / tenofovir disoproxil	hiv infection	76
+codeine	cough	3
+codeine	diarrhea	4
+codeine	pain	29
+codeine / fiorinal	headache	11
+codeine / guaifenesin	cough	80
+codeine / promethazine	cough	44
+cogentin	extrapyramidal reaction	6
+colchicine	amilial mediterranean feve	6
+colchicine	behcet's disease	3
+colchicine	gout, acute	63
+colchicine	gout, prophylaxis	5
+colchicine / probenecid	gouty arthritis	4
+colesevelam	diabetes, type 2	11
+colesevelam	diarrhea, chronic	51
+colesevelam	high cholesterol	18
+colesevelam	hyperlipoproteinemia type iia, elevated ldl	6
+collagenase clostridium histolyticum	dupuytren's contracture	4
+commit	smoking cessation	17
+conjugated estrogens	abnormal uterine bleeding	4
+conjugated estrogens	atrophic vaginitis	5
+conjugated estrogens	hypoestrogenism	4
+conjugated estrogens	oophorectomy	8
+conjugated estrogens	osteoporosis	3
+conjugated estrogens	postmenopausal symptoms	26
+conjugated estrogens	primary ovarian failure	3
+conjugated estrogens / medroxyprogesterone	postmenopausal symptoms	11
+copper	birth control	1308
+coq10	dietary supplementation	5
+cordarone	arrhythmia	4
+coricidin hbp cold & flu	cold symptoms	5
+coricidin hbp cough & cold	cough and nasal congestion	3
+correctol	constipation	21
+corticotropin	multiple sclerosis	10
+coumadin	deep vein thrombosis, first event	4
+crisaborole	atopic dermatitis	56
+crizotinib	non-small cell lung cance	7
+cromolyn	asthma, maintenance	8
+cromolyn	systemic mastocytosis	6
+crotamiton	pruritus	5
+cryselle	abnormal uterine bleeding	10
+cryselle	birth control	99
+cryselle	endometriosis	7
+cyclessa	birth control	6
+cyclizine	motion sickness	6
+cyclizine	nausea/vomiting	4
+cyclobenzaprine	chronic myofascial pain	6
+cyclobenzaprine	ibromyalgia	43
+cyclobenzaprine	migraine	31
+cyclobenzaprine	muscle spasm	273
+cyclobenzaprine	not listed / othe	6
+cyclobenzaprine	sciatica	40
+cyclobenzaprine	temporomandibular joint disorde	11
+cyclosporine	idiopathic thrombocytopenic purpura	3
+cyclosporine	keratoconjunctivitis sicca	80
+cyclosporine	organ transplant, rejection prophylaxis	4
+cyclosporine	psoriasis	4
+cylert	adhd	7
+cyproheptadine	ailure to thrive	3
+cyproheptadine	allergic reactions	6
+cyproheptadine	anorexia	85
+cyproheptadine	cluster headaches	3
+cyproheptadine	migraine	26
+cyproheptadine	not listed / othe	3
+cyred	birth control	8
+d.h.e. 45	cluster headaches	3
+d.h.e. 45	migraine	4
+dabigatran	deep vein thrombosis	6
+dabigatran	prevention of thromboembolism in atrial fibrillation	62
+dabigatran etexilate	deep vein thrombosis	6
+dabigatran etexilate	prevention of thromboembolism in atrial fibrillation	60
+daclatasvir	hepatitis c	9
+daklinza	hepatitis c	9
+dalfampridine	multiple sclerosis	104
+dalmane	insomnia	11
+danazol	endometriosis	3
+dapagliflozin	diabetes, type 2	120
+dapagliflozin / metformin	diabetes, type 2	4
+dapagliflozin / metformin	min)	4
+dapsone	acne	341
+dapsone	mis	5
+darbepoetin alfa	anemia associated with chronic renal failure	6
+darifenacin	overactive bladde	24
+darifenacin	urinary incontinence	14
+darunavir	hiv infection	7
+darvocet a500	pain	3
+darvon	pain	7
+dasabuvir / ombitasvir / paritaprevir / ritonavir	hepatitis c	8
+dasatinib	chronic myelogenous leukemia	23
+dasatinib	leukemia	4
+degarelix	prostate cance	8
+delatestryl	hypogonadism, male	3
+demeclocycline	siadh	3
+denosumab	hypercalcemia of malignancy	4
+denosumab	osteoporosis	133
+deoxycholate	submental fullness	4
+deplin	depression	61
+deplin	lic acid deficiency	4
+dermal filler	acial wrinkles	17
+desipramine	depression	17
+desipramine	irritable bowel syndrome	7
+desloratadine	allergic rhinitis	16
+desloratadine	urticaria	3
+desmopressin	diabetes insipidus	20
+desmopressin	primary nocturnal enuresis	5
+desmopressin	von willebrand's disease	6
+desogen	birth control	20
+desogestrel / ethinyl estradiol	abnormal uterine bleeding	5
+desogestrel / ethinyl estradiol	birth control	655
+desogestrel / ethinyl estradiol	endometriosis	3
+desogestrel / ethinyl estradiol	polycystic ovary syndrome	12
+desonide	atopic dermatitis	3
+desonide	dermatitis	9
+desonide	eczema	23
+desonide	psoriasis	5
+desoximetasone	atopic dermatitis	3
+desoximetasone	eczema	10
+desoximetasone	psoriasis	12
+desvenlafaxine	adhd	5
+desvenlafaxine	anxiety	209
+desvenlafaxine	bipolar disorde	18
+desvenlafaxine	depression	1127
+desvenlafaxine	ibromyalgia	35
+desvenlafaxine	major depressive disorde	73
+desvenlafaxine	not listed / othe	3
+desvenlafaxine	obesity	6
+desvenlafaxine	panic disorde	15
+desvenlafaxine	post traumatic stress disorde	21
+desvenlafaxine	postmenopausal symptoms	6
+desyrel	depression	3
+desyrel	ibromyalgia	8
+desyrel	insomnia	11
+desyrel	sedation	8
+dexamethasone	addison's disease	5
+dexamethasone	eczema	3
+dexamethasone	inflammatory conditions	39
+dexamethasone	nausea/vomiting, chemotherapy induced	7
+dexamethasone	not listed / othe	4
+dexamethasone / neomycin / polymyxin b	conjunctivitis, bacterial	4
+dexamethasone / tobramycin	conjunctivitis, bacterial	10
+dexbrompheniramine / pseudoephedrine	allergic rhinitis	18
+dexbrompheniramine / pseudoephedrine	cold symptoms	9
+dexbrompheniramine / pseudoephedrine	nasal congestion	15
+dexbrompheniramine / pseudoephedrine	sinus symptoms	9
+dexlansoprazole	barrett's esophagus	29
+dexlansoprazole	erosive esophagitis	20
+dexlansoprazole	gerd	202
+dexmethylphenidate	adhd	231
+dexmethylphenidate	auditory processing disorde	9
+dextroamphetamine	adhd	160
+dextroamphetamine	atigue	6
+dextroamphetamine	hypersomnia	5
+dextroamphetamine	narcolepsy	29
+dextroamphetamine	sexual dysfunction, ssri induced	8
+dextromethorphan	cough	286
+dextromethorphan / guaifenesin	cough	9
+dextromethorphan / guaifenesin / phenylephrine	cough and nasal congestion	4
+dextromethorphan / guaifenesin / pseudoephedrine	cough and nasal congestion	6
+dextromethorphan / promethazine	cough	6
+dextromethorphan / quinidine	pseudobulbar affect	25
+diamox	glaucoma	9
+diamox	mountain sickness / altitude sickness	4
+diamox	pseudotumor cerebri	26
+diamox sequels	pseudotumor cerebri	3
+diazepam	alcohol withdrawal	16
+diazepam	anxiety	387
+diazepam	endoscopy or radiology premedication	3
+diazepam	light anesthesia	5
+diazepam	light sedation	9
+diazepam	meniere's disease	28
+diazepam	muscle spasm	121
+diazepam	night terrors	9
+diazepam	not listed / othe	6
+diazepam	seizure prevention	7
+diazepam	seizures	9
+diazepam	temporomandibular joint disorde	15
+dibucaine	hemorrhoids	6
+diclofenac	ankylosing spondylitis	19
+diclofenac	back pain	88
+diclofenac	keratosis	4
+diclofenac	migraine	56
+diclofenac	muscle pain	24
+diclofenac	not listed / othe	3
+diclofenac	osteoarthritis	236
+diclofenac	pain	491
+diclofenac	period pain	46
+diclofenac	rheumatoid arthritis	41
+diclofenac	sciatica	24
+diclofenac	zen shoulde	7
+diclofenac / misoprostol	osteoarthritis	43
+diclofenac / misoprostol	rheumatoid arthritis	14
+diclofenac / misoprostol	sciatica	15
+dicyclomine	irritable bowel syndrome	200
+dicyclomine	noninfectious colitis	9
+didrex	obesity	7
+dienogest / estradiol	birth control	37
+dienogest / estradiol	menorrhagia	9
+diethylpropion	obesity	167
+diflorasone	eczema	3
+diflunisal	osteoarthritis	3
+diflunisal	pain	3
+diflunisal	rheumatoid arthritis	3
+difluprednate	postoperative ocular inflammation	4
+difluprednate	uveitis	10
+digoxin	atrial fibrillation	6
+digoxin	heart failure	3
+dihydroergotamine	cluster headaches	7
+dihydroergotamine	migraine	41
+dilaudid-hp	pain	5
+diltiazem	angina pectoris prophylaxis	3
+diltiazem	atrial fibrillation	41
+diltiazem	atrial flutte	11
+diltiazem	high blood pressure	38
+diltiazem	supraventricular tachycardia	22
+dimenhydrinate	insomnia	3
+dimenhydrinate	motion sickness	48
+dimenhydrinate	nausea/vomiting	23
+dimenhydrinate	vertig	4
+dimetapp children's cold & cough	cough and nasal congestion	3
+dimethyl fumarate	multiple sclerosis	60
+dinoprostone	labor induction	10
+diphenhydramine	allergic reactions	45
+diphenhydramine	allergic rhinitis	25
+diphenhydramine	cold symptoms	7
+diphenhydramine	cough	3
+diphenhydramine	insomnia	131
+diphenhydramine	nausea/vomiting	25
+diphenhydramine	urticaria	14
+diphenhydramine / naproxen	insomnia	11
+diphenhydramine / naproxen	pain	9
+disopyramide	arrhythmia	10
+disulfiram	alcohol dependence	110
+ditropan	overactive bladde	13
+ditropan	urinary incontinence	5
+docetaxel	breast cance	5
+docosanol	herpes simplex	420
+docusate	constipation	15
+docusate / senna	constipation, acute	11
+dofetilide	arrhythmia	77
+dolgic plus	headache	7
+dolutegravir	hiv infection	24
+donepezil	alzheimer's disease	51
+donepezil	lewy body dementia	3
+donepezil	mild cognitive impairment	8
+dorzolamide	glaucoma, open angle	5
+dorzolamide / timolol	glaucoma, open angle	11
+dostinex	hyperprolactinemia	8
+doxazosin	benign prostatic hyperplasia	25
+doxazosin	high blood pressure	10
+doxepin	anxiety	13
+doxepin	depression	15
+doxepin	insomnia	265
+doxepin	irritable bowel syndrome	4
+doxepin	urticaria	10
+doxorubicin	cance	3
+doxycycline	acne	567
+doxycycline	bacterial infection	73
+doxycycline	bronchitis	25
+doxycycline	chlamydia infection	33
+doxycycline	lyme disease	34
+doxycycline	lyme disease, neurologic	9
+doxycycline	malaria	4
+doxycycline	malaria prevention	3
+doxycycline	ocular rosacea	3
+doxycycline	pneumonia	25
+doxycycline	prostatitis	5
+doxycycline	rosacea	111
+doxycycline	skin or soft tissue infection	18
+doxycycline	upper respiratory tract infection	25
+doxycycline	urinary tract infection	20
+doxylamine	insomnia	146
+doxylamine / pyridoxine	nausea/vomiting of pregnancy	161
+dronabinol	aids related wasting	5
+dronabinol	anorexia	17
+dronabinol	nausea/vomiting, chemotherapy induced	27
+dronabinol	post traumatic stress disorde	7
+dronedarone	atrial fibrillation	38
+dronedarone	atrial flutte	4
+droperidol	nausea/vomiting	3
+drospirenone / estradiol	postmenopausal symptoms	20
+drospirenone / ethinyl estradiol	acne	267
+drospirenone / ethinyl estradiol	birth control	685
+drospirenone / ethinyl estradiol	menstrual disorders	93
+drospirenone / ethinyl estradiol	polycystic ovary syndrome	12
+drospirenone / ethinyl estradiol	premenstrual dysphoric disorde	83
+drospirenone / ethinyl estradiol / levomefolate	acne	25
+drospirenone / ethinyl estradiol / levomefolate	birth control	141
+drospirenone / ethinyl estradiol / levomefolate	polycystic ovary syndrome	4
+drospirenone / ethinyl estradiol / levomefolate	premenstrual dysphoric disorde	11
+duac	acne	160
+duet dha	vitamin/mineral supplementation during pregnancy/lactation	5
+dulaglutide	diabetes, type 2	588
+duloxetine	anxiety	335
+duloxetine	back pain	47
+duloxetine	bipolar disorde	54
+duloxetine	chronic fatigue syndrome	10
+duloxetine	chronic pain	181
+duloxetine	depression	848
+duloxetine	diabetic peripheral neuropathy	59
+duloxetine	generalized anxiety disorde	168
+duloxetine	hot flashes	12
+duloxetine	ibromyalgia	379
+duloxetine	major depressive disorde	90
+duloxetine	not listed / othe	5
+duloxetine	osteoarthritis	42
+duloxetine	pain	113
+duloxetine	peripheral neuropathy	37
+duloxetine	urinary incontinence	6
+dupilumab	atopic dermatitis	12
+dupilumab	eczema	31
+duragesic	chronic pain	27
+duragesic	pain	40
+dutasteride	benign prostatic hyperplasia	50
+dutasteride / tamsulosin	benign prostatic hyperplasia	35
+echinacea	cold symptoms	9
+econazole	tinea corporis	8
+efavirenz	hiv infection	6
+efavirenz / emtricitabine / tenofovir	hiv infection	91
+efavirenz / emtricitabine / tenofovir disoproxil	hiv infection	88
+efinaconazole	onychomycosis, toenail	198
+eflornithine	hirsutism	53
+eicosapentaenoate	hypertriglyceridemia	19
+elbasvir / grazoprevir	hepatitis c	56
+electrolytes / polyethylene glycol 3350	bowel preparation	273
+electrolytes / polyethylene glycol 3350	constipation, chronic	11
+electrolytes / polyethylene glycol 3350	gastrointestinal decontamination	3
+elestat	conjunctivitis, allergic	3
+eletriptan	migraine	230
+elocon	atopic dermatitis	4
+elocon	eczema	20
+elocon	psoriasis	11
+eltrombopag	aplastic anemia	3
+eltrombopag	idiopathic thrombocytopenic purpura	3
+eluxadoline	irritable bowel syndrome	249
+embeda	chronic pain	24
+embeda	pain	15
+emla	anesthesia	5
+emollients	dry skin	41
+empagliflozin	diabetes, type 2	105
+empagliflozin / linagliptin	diabetes, type 2	20
+empagliflozin / metformin	diabetes, type 2	3
+empagliflozin / metformin	min)	3
+emtricitabine / rilpivirine / tenofovir	hiv infection	49
+emtricitabine / rilpivirine / tenofovir alafenamide	hiv infection	4
+emtricitabine / rilpivirine / tenofovir disoproxil	hiv infection	49
+emtricitabine / tenofovir	hiv infection	10
+emtricitabine / tenofovir	pre-exposure prophylaxis	3
+emtricitabine / tenofovir disoproxil	hiv infection	10
+emtricitabine / tenofovir disoproxil	pre-exposure prophylaxis	3
+enalapril	high blood pressure	8
+enalapril	left ventricular dysfunction	4
+enfuvirtide	hiv infection	6
+enjuvia	postmenopausal symptoms	3
+enoxaparin	deep vein thrombosis	12
+enoxaparin	deep vein thrombosis, prophylaxis	6
+enskyce	birth control	5
+entacapone	parkinson's disease	9
+enteragam	irritable bowel syndrome	9
+entocort ec	crohn's disease	3
+entocort ec	crohn's disease, acute	3
+entocort ec	crohn's disease, maintenance	3
+entocort ec	inflammatory bowel disease	7
+enzalutamide	prostate cance	6
+ephedrine / guaifenesin	cold symptoms	12
+epiceram	dry skin	14
+epidrin	headache	3
+epinastine	conjunctivitis, allergic	3
+epinephrine	allergic reactions	7
+epinephrine	asthma, acute	7
+epinephrine	copd, acute	3
+eplerenone	high blood pressure	5
+epoetin alfa	anemia	8
+epoetin alfa	anemia associated with chronic renal failure	4
+epoprostenol	pulmonary hypertension	4
+ergocalciferol	vitamin d deficiency	13
+ergotamine	migraine	4
+eribulin	breast cancer, metastatic	15
+erlotinib	non-small cell lung cance	62
+errin	abnormal uterine bleeding	4
+errin	birth control	32
+errin	endometriosis	4
+erythromycin	bronchitis	4
+erythromycin	dental abscess	4
+erythromycin	pharyngitis	3
+erythromycin	strep throat	5
+erythromycin	upper respiratory tract infection	9
+escitalopram	anxiety	1152
+escitalopram	bipolar disorde	58
+escitalopram	body dysmorphic disorde	3
+escitalopram	borderline personality disorde	3
+escitalopram	depression	923
+escitalopram	generalized anxiety disorde	660
+escitalopram	ibromyalgia	24
+escitalopram	irritable bowel syndrome	9
+escitalopram	major depressive disorde	86
+escitalopram	not listed / othe	5
+escitalopram	obsessive compulsive disorde	45
+escitalopram	premenstrual dysphoric disorde	11
+esgic-plus	headache	12
+eskalith	bipolar disorde	5
+eslicarbazepine	seizures	18
+esomeprazole	barrett's esophagus	29
+esomeprazole	erosive esophagitis	12
+esomeprazole	gerd	157
+esomeprazole	helicobacter pylori infection	6
+esomeprazole	not listed / othe	3
+esomeprazole	nsaid-induced gastric ulce	8
+esomeprazole / naproxen	ankylosing spondylitis	6
+esomeprazole / naproxen	osteoarthritis	21
+esomeprazole / naproxen	rheumatoid arthritis	12
+estarylla	abnormal uterine bleeding	21
+estarylla	acne	6
+estarylla	birth control	92
+estazolam	insomnia	14
+esterified estrogens / methyltestosterone	hot flashes	3
+esterified estrogens / methyltestosterone	menopausal disorders	8
+estradiol	atrophic urethritis	25
+estradiol	atrophic vaginitis	225
+estradiol	hypoestrogenism	22
+estradiol	not listed / othe	3
+estradiol	oophorectomy	17
+estradiol	postmenopausal symptoms	209
+estradiol	primary ovarian failure	9
+estradiol / levonorgestrel	postmenopausal symptoms	31
+estradiol / norethindrone	postmenopausal symptoms	26
+estrogens, conjugated (usp)	abnormal uterine bleeding	3
+estrogens, conjugated (usp)	atrophic vaginitis	5
+estrogens, conjugated (usp)	hypoestrogenism	3
+estrogens, conjugated (usp)	oophorectomy	7
+estrogens, conjugated (usp)	osteoporosis	3
+estrogens, conjugated (usp)	postmenopausal symptoms	20
+estrogens, conjugated (usp)	primary ovarian failure	3
+estrogens, esterified (usp) / methyltestosterone	hot flashes	3
+estrogens, esterified (usp) / methyltestosterone	menopausal disorders	5
+estropipate	postmenopausal symptoms	3
+eszopiclone	insomnia	382
+etanercept	ankylosing spondylitis	73
+etanercept	behcet's disease	3
+etanercept	juvenile idiopathic arthritis	6
+etanercept	juvenile rheumatoid arthritis	19
+etanercept	plaque psoriasis	18
+etanercept	psoriasis	46
+etanercept	psoriatic arthritis	67
+etanercept	rheumatoid arthritis	160
+ethinyl estradiol / ethynodiol	birth control	51
+ethinyl estradiol / etonogestrel	abnormal uterine bleeding	5
+ethinyl estradiol / etonogestrel	birth control	1651
+ethinyl estradiol / folic acid / levonorgestrel	birth control	5
+ethinyl estradiol / levonorgestrel	abnormal uterine bleeding	145
+ethinyl estradiol / levonorgestrel	birth control	2107
+ethinyl estradiol / levonorgestrel	endometriosis	74
+ethinyl estradiol / levonorgestrel	not listed / othe	3
+ethinyl estradiol / levonorgestrel	ovarian cysts	33
+ethinyl estradiol / levonorgestrel	polycystic ovary syndrome	27
+ethinyl estradiol / levonorgestrel	premenstrual syndrome	11
+ethinyl estradiol / norelgestromin	birth control	712
+ethinyl estradiol / norethindrone	abnormal uterine bleeding	113
+ethinyl estradiol / norethindrone	acne	169
+ethinyl estradiol / norethindrone	birth control	3081
+ethinyl estradiol / norethindrone	endometriosis	56
+ethinyl estradiol / norethindrone	menstrual disorders	124
+ethinyl estradiol / norethindrone	not listed / othe	7
+ethinyl estradiol / norethindrone	polycystic ovary syndrome	62
+ethinyl estradiol / norethindrone	postmenopausal symptoms	6
+ethinyl estradiol / norgestimate	abnormal uterine bleeding	199
+ethinyl estradiol / norgestimate	acne	270
+ethinyl estradiol / norgestimate	birth control	2097
+ethinyl estradiol / norgestimate	endometriosis	40
+ethinyl estradiol / norgestimate	not listed / othe	3
+ethinyl estradiol / norgestimate	ovarian cysts	73
+ethinyl estradiol / norgestrel	abnormal uterine bleeding	22
+ethinyl estradiol / norgestrel	birth control	159
+ethinyl estradiol / norgestrel	endometriosis	8
+ethosuximide	seizures	12
+etodolac	osteoarthritis	22
+etodolac	pain	42
+etonogestrel	birth control	7277
+etonogestrel	endometriosis	8
+etravirine	hiv infection	4
+evening primrose oil	hot flashes	3
+everolimus	brain tum	4
+everolimus	breast cance	16
+evolocumab	high cholesterol	59
+evolocumab	high cholesterol, familial heterozygous	27
+evolocumab	high cholesterol, familial homozygous	6
+exalgo	chronic pain	24
+exalgo	pain	7
+exemestane	breast cance	52
+exenatide	diabetes, type 2	486
+exubera	diabetes, type 2	3
+ezetimibe	high cholesterol	62
+ezetimibe	high cholesterol, familial heterozygous	13
+ezetimibe / simvastatin	high cholesterol	30
+falmina	abnormal uterine bleeding	3
+falmina	birth control	32
+famciclovir	cold sores	27
+famciclovir	herpes simplex, mucocutaneous/immunocompetent host	4
+famciclovir	herpes zoste	5
+famotidine	gerd	12
+famotidine	urticaria	3
+famotidine / ibuprofen	nsaid-induced ulcer prophylaxis	4
+famotidine / ibuprofen	osteoarthritis	20
+famvir	cold sores	7
+fastin	weight loss	46
+febuxostat	gout	68
+felbamate	epilepsy	13
+felodipine	high blood pressure	5
+femcon fe	birth control	8
+fenofibrate	high cholesterol	18
+fenofibrate	hyperlipoproteinemia	9
+fenofibrate	hyperlipoproteinemia type iia, elevated ldl	7
+fenofibrate	hypertriglyceridemia	48
+fentanyl	anesthesia	4
+fentanyl	breakthrough pain	39
+fentanyl	chronic pain	170
+fentanyl	dercum's disease	3
+fentanyl	pain	186
+fentanyl	postoperative pain	4
+ferric citrate	hyperphosphatemia of renal failure	4
+ferrous gluconate	iron deficiency anemia	3
+ferrous sulfate	iron deficiency anemia	13
+ferumoxytol	iron deficiency anemia	4
+fesoterodine	overactive bladde	68
+fesoterodine	urinary incontinence	6
+fexofenadine	allergic rhinitis	107
+fexofenadine	urticaria	44
+fexofenadine / pseudoephedrine	allergic rhinitis	49
+fidaxomicin	clostridial infection	11
+finasteride	androgenetic alopecia	65
+finasteride	benign prostatic hyperplasia	27
+fingolimod	multiple sclerosis	138
+fiorinal	headache	13
+fiorinal	migraine	41
+fiorinal	pain	4
+flecainide	atrial fibrillation	66
+flecainide	atrial flutte	7
+flecainide	paroxysmal supraventricular tachycardia	4
+flecainide	supraventricular tachycardia	3
+flecainide	ventricular tachycardia	4
+flecainide	wolff-parkinson-white syndrome	3
+fleet enema	bowel preparation	3
+fleet enema	constipation	21
+flexeril	ibromyalgia	11
+flexeril	migraine	11
+flexeril	muscle spasm	100
+flexeril	sciatica	18
+flexeril	temporomandibular joint disorde	3
+flibanserin	hypoactive sexual desire disorde	8
+florinef	postural orthostatic tachycardia syndrome	4
+flu nighttime relief / vicks nyquil d cold	cold symptoms	5
+fluconazole	candida urinary tract infection	6
+fluconazole	candidemia	6
+fluconazole	esophageal candidiasis	3
+fluconazole	onychomycosis, toenail	10
+fluconazole	oral thrush	4
+fluconazole	tinea versicol	6
+fluconazole	vaginal yeast infection	302
+fludrocortisone	postural orthostatic tachycardia syndrome	11
+flumist	influenza prophylaxis	9
+fluocinolone	dermatitis	6
+fluocinolone / hydroquinone / tretinoin	melasma	97
+fluocinonide	atopic dermatitis	3
+fluocinonide	dermatitis	10
+fluocinonide	psoriasis	14
+fluoride	prevention of dental caries	8
+fluorouracil	actinic keratosis	33
+fluorouracil	basal cell carcinoma	22
+fluorouracil	keratosis	58
+fluorouracil	skin cance	26
+fluoxetine	anxiety and stress	503
+fluoxetine	binge eating disorde	3
+fluoxetine	borderline personality disorde	3
+fluoxetine	bulimia	54
+fluoxetine	depression	663
+fluoxetine	hot flashes	21
+fluoxetine	ibromyalgia	8
+fluoxetine	major depressive disorde	81
+fluoxetine	not listed / othe	3
+fluoxetine	obsessive compulsive disorde	105
+fluoxetine	panic disorde	94
+fluoxetine	postpartum depression	5
+fluoxetine	premenstrual dysphoric disorde	85
+fluoxetine / olanzapine	bipolar disorde	57
+fluoxetine / olanzapine	depression	31
+fluoxetine / olanzapine	major depressive disorde	7
+fluphenazine	psychosis	7
+flurandrenolide	eczema	4
+flurandrenolide	psoriasis	7
+flurazepam	insomnia	21
+flurbiprofen	back pain	4
+fluticasone	allergic rhinitis	90
+fluticasone	asthma, maintenance	33
+fluticasone	atopic dermatitis	6
+fluticasone	lichen sclerosus	4
+fluticasone	nasal polyps	8
+fluticasone	rhinitis	94
+fluticasone / salmeterol	asthma, maintenance	123
+fluticasone / salmeterol	copd, maintenance	43
+fluticasone / vilanterol	asthma	60
+fluticasone / vilanterol	asthma, maintenance	20
+fluticasone / vilanterol	copd	34
+fluticasone / vilanterol	copd, maintenance	10
+fluvoxamine	anxiety and stress	38
+fluvoxamine	depression	16
+fluvoxamine	obsessive compulsive disorde	83
+fluvoxamine	post traumatic stress disorde	7
+fondaparinux	deep vein thrombosis	4
+fondaparinux	pulmonary embolism	4
+foradil aerolizer	asthma, maintenance	4
+foradil aerolizer	copd, maintenance	3
+formoterol	moterol)	7
+formoterol / mometasone	asthma	19
+formoterol / mometasone	asthma, maintenance	16
+formoterol / mometasone	moterol / mometasone)	36
+fosfomycin	bladder infection	9
+frovatriptan	migraine	75
+fructose / glucose / phosphoric acid	nausea/vomiting	21
+fulvestrant	breast cancer, metastatic	11
+furosemide	edema	63
+furosemide	heart failure	7
+furosemide	high blood pressure	13
+gabapentin	alcohol withdrawal	32
+gabapentin	anxiety	271
+gabapentin	benign essential trem	11
+gabapentin	bipolar disorde	92
+gabapentin	cough	3
+gabapentin	diabetic peripheral neuropathy	39
+gabapentin	epilepsy	14
+gabapentin	hot flashes	77
+gabapentin	ibromyalgia	160
+gabapentin	insomnia	68
+gabapentin	migraine	92
+gabapentin	neuropathic pain	84
+gabapentin	not listed / othe	11
+gabapentin	occipital neuralgia	4
+gabapentin	pain	280
+gabapentin	periodic limb movement disorde	6
+gabapentin	peripheral neuropathy	145
+gabapentin	postherpetic neuralgia	64
+gabapentin	pruritus	3
+gabapentin	reflex sympathetic dystrophy syndrome	21
+gabapentin	restless legs syndrome	107
+gabapentin	spondylolisthesis	8
+gabapentin	trigeminal neuralgia	26
+gabapentin	vulvodynia	10
+galantamine	alzheimer's disease	8
+ganciclovir	herpes simplex dendritic keratitis	6
+gardasil	human papillomavirus prophylaxis	20
+gatifloxacin	conjunctivitis	4
+gefitinib	non-small cell lung cance	14
+gemcitabine	pancreatic cance	3
+gemfibrozil	high cholesterol	17
+gemifloxacin	bronchitis	3
+gemzar	pancreatic cance	3
+generess fe	birth control	128
+gianvi	acne	30
+gianvi	birth control	100
+gianvi	menstrual disorders	14
+gianvi	premenstrual dysphoric disorde	17
+glatiramer	multiple sclerosis	205
+glimepiride	diabetes, type 2	38
+glipizide	diabetes, type 2	48
+glyburide	diabetes, type 2	7
+glycerin	constipation	7
+golimumab	ankylosing spondylitis	25
+golimumab	psoriatic arthritis	26
+golimumab	rheumatoid arthritis	72
+golimumab	ulcerative colitis	6
+goody's extra-strength headache powders	migraine	3
+goody's extra-strength headache powders	pain/feve	3
+goserelin	breast cancer, palliative	4
+goserelin	endometriosis	48
+goserelin	prostate cance	10
+granisetron	nausea/vomiting, chemotherapy induced	12
+griseofulvin	tinea corporis	3
+guaifenesin	bronchitis	53
+guaifenesin	cough	82
+guaifenesin	cough and nasal congestion	173
+guaifenesin	ibromyalgia	101
+guaifenesin / hydrocodone	cough	3
+guaifenesin / phenylephrine	cough and nasal congestion	4
+guaifenesin / phenylephrine	sinus symptoms	5
+guaifenesin / pseudoephedrine	cough and nasal congestion	178
+guanfacine	adhd	263
+guanfacine	high blood pressure	9
+guanfacine	tourette's syndrome	5
+guarana preparation	herbal supplementation	3
+halcinonide	eczema	3
+halobetasol	dermatitis	3
+halobetasol	eczema	12
+halobetasol	psoriasis	12
+haloperidol	dementia	5
+haloperidol	icu agitation	3
+haloperidol	mania	8
+haloperidol	nausea/vomiting	15
+haloperidol	psychosis	48
+haloperidol	tourette's syndrome	6
+heather	birth control	4
+histrelin	precocious puberty	4
+homatropine / hydrocodone	cough	132
+human papillomavirus vaccine	human papillomavirus prophylaxis	21
+hyaluronan	osteoarthritis	112
+hyaluronate	dermatitis	3
+hyaluronate	osteoarthritis	416
+hydralazine	high blood pressure	18
+hydrochlorothiazide	edema	5
+hydrochlorothiazide	high blood pressure	91
+hydrochlorothiazide	nephrocalcinosis	4
+hydrochlorothiazide / irbesartan	high blood pressure	11
+hydrochlorothiazide / lisinopril	high blood pressure	43
+hydrochlorothiazide / losartan	high blood pressure	51
+hydrochlorothiazide / olmesartan	high blood pressure	47
+hydrochlorothiazide / telmisartan	high blood pressure	12
+hydrochlorothiazide / triamterene	edema	16
+hydrochlorothiazide / triamterene	high blood pressure	35
+hydrochlorothiazide / valsartan	high blood pressure	36
+hydrocodone	not listed / othe	4
+hydrocodone	pain	212
+hydrocodone / ibuprofen	pain	117
+hydrocodone / pseudoephedrine	cough and nasal congestion	4
+hydrocortisone	addison's disease	3
+hydrocortisone	adrenocortical insufficiency	9
+hydrocortisone	dermatitis	8
+hydrocortisone	eczema	13
+hydrocortisone	hemorrhoids	8
+hydrocortisone	pruritus	3
+hydrocortisone	psoriasis	3
+hydrocortisone / neomycin / polymyxin b	otitis externa	7
+hydrocortisone / neomycin / polymyxin b	otitis media	5
+hydrocortisone / pramoxine	hemorrhoids	18
+hydromorphone	chronic pain	135
+hydromorphone	not listed / othe	3
+hydromorphone	pain	465
+hydroquinone	dermatological disorders	5
+hydroxychloroquine	dermatomyositis	7
+hydroxychloroquine	lyme disease, arthritis	7
+hydroxychloroquine	rheumatoid arthritis	100
+hydroxychloroquine	sjogren's syndrome	47
+hydroxychloroquine	systemic lupus erythematosus	55
+hydroxychloroquine	undifferentiated connective tissue disease	23
+hydroxyprogesterone	premature lab	47
+hydroxypropylcellulose	dry eye disease	4
+hydroxypropylcellulose	eye redness	3
+hydroxyurea	anemia, sickle cell	8
+hydroxyurea	thrombocythemia	6
+hydroxyzine	allergic urticaria	23
+hydroxyzine	allergies	29
+hydroxyzine	anxiety	545
+hydroxyzine	interstitial cystitis	3
+hydroxyzine	nausea/vomiting	17
+hydroxyzine	not listed / othe	3
+hydroxyzine	pain	23
+hydroxyzine	pruritus	24
+hydroxyzine	sedation	72
+hylan g-f 20	osteoarthritis	149
+hyoscyamine	crohn's disease	5
+hyoscyamine	irritable bowel syndrome	74
+hyoscyamine	urinary incontinence	3
+hyoscyamine / methenamine / methylene blue / phenyl salicylate	urinary tract infection	12
+hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium	urinary tract infection	12
+hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium phosphate, monobasic	urinary tract infection	12
+hypercare	hyperhidrosis	203
+hytrin	benign prostatic hyperplasia	11
+hytrin	high blood pressure	3
+ibandronate	osteoporosis	45
+ibandronate	prevention of osteoporosis	5
+ibrutinib	chronic lymphocytic leukemia	23
+ibuprofen	back pain	15
+ibuprofen	eve	6
+ibuprofen	gout, acute	8
+ibuprofen	headache	28
+ibuprofen	muscle pain	10
+ibuprofen	osteoarthritis	3
+ibuprofen	pain	38
+ibuprofen	period pain	18
+ibuprofen	rheumatoid arthritis	8
+ibuprofen	sciatica	7
+ibuprofen / pseudoephedrine	sinus symptoms	25
+ibuprofen / sinus	sinus symptoms	21
+icatibant	hereditary angioedema	8
+icosapent ethyl	hypertriglyceridemia	19
+iloperidone	bipolar disorde	11
+iloperidone	psychosis	12
+iloperidone	schizophrenia	23
+im / toradol iv	pain	8
+imatinib	chronic myelogenous leukemia	43
+imatinib	gastrointestinal stromal tum	10
+imdur	angina pectoris prophylaxis	6
+imipramine	depression	12
+imipramine	pain	3
+imipramine	panic disorde	13
+imiquimod	basal cell carcinoma	40
+imiquimod	condylomata acuminata	5
+imiquimod	human papilloma virus	121
+imiquimod	keratosis	76
+immune globulin	irritable bowel syndrome	9
+immune globulin intravenous	primary immunodeficiency syndrome	4
+immune globulin subcutaneous	primary immunodeficiency syndrome	18
+immunoglobulin g	primary immunodeficiency syndrome	18
+implanon	birth control	1496
+inactivated / influenza virus vaccine	influenza prophylaxis	4
+inapsine	nausea/vomiting	3
+incivek	hepatitis c	6
+indomethacin	ankylosing spondylitis	13
+indomethacin	back pain	6
+indomethacin	bursitis	5
+indomethacin	cluster headaches	8
+indomethacin	gout, acute	101
+indomethacin	osteoarthritis	5
+indomethacin	pain	20
+indomethacin	rheumatoid arthritis	4
+infliximab	ankylosing spondylitis	15
+infliximab	behcet's disease	6
+infliximab	crohn's disease	20
+infliximab	crohn's disease, acute	20
+infliximab	crohn's disease, maintenance	56
+infliximab	psoriasis	5
+infliximab	psoriatic arthritis	22
+infliximab	rheumatoid arthritis	53
+infliximab	ulcerative colitis	58
+infliximab	uveitis	8
+influenza virus vaccine / live / trivalent	influenza prophylaxis	10
+insulin aspart, human	diabetes, type 1	8
+insulin aspart, human	diabetes, type 2	17
+insulin degludec	diabetes, type 1	45
+insulin degludec	diabetes, type 2	34
+insulin detemir	diabetes, type 2	36
+insulin glargine	diabetes, type 1	28
+insulin glargine	diabetes, type 2	100
+insulin glulisine, human	diabetes, type 2	4
+insulin inhalation / rapid acting	diabetes, type 1	32
+insulin inhalation / rapid acting	diabetes, type 2	26
+insulin isophane	diabetes, type 2	4
+insulin isophane / insulin regular	diabetes, type 2	3
+insulin lispro	diabetes, type 1	7
+insulin lispro	diabetes, type 2	18
+insulin regular	diabetes, type 1	4
+insulin, regular, human	diabetes, type 1	33
+insulin, regular, human	diabetes, type 2	24
+intal	asthma, maintenance	3
+intal inhaler	asthma, maintenance	3
+interferon beta-1a	multiple sclerosis	121
+interferon beta-1b	multiple sclerosis	10
+intermezzo	insomnia	6
+ionamin	weight loss	7
+ipratropium	asthma	9
+ipratropium	copd, maintenance	10
+ipratropium	rhinorrhea	6
+irbesartan	high blood pressure	72
+iron	iron deficiency anemia	5
+iron / multivitamin	anemia	13
+iron sucrose	iron deficiency anemia	9
+isocarboxazid	depression	6
+isoniazid	tuberculosis, latent	9
+isosorbide	angina	11
+isosorbide	angina pectoris prophylaxis	17
+isosorbide	heart failure	3
+isotretinoin	acne	1248
+isotretinoin	rosacea	16
+itraconazole	histoplasmosis	4
+itraconazole	onychomycosis, toenail	7
+itraconazole	vaginal yeast infection	10
+ivermectin	head lice	72
+ivermectin	rosacea	154
+ivermectin	scabies	3
+ixekizumab	plaque psoriasis	59
+jencycla	birth control	3
+jolessa	abnormal uterine bleeding	6
+jolessa	birth control	82
+jolessa	endometriosis	3
+jolivette	abnormal uterine bleeding	4
+jolivette	birth control	75
+jolivette	endometriosis	3
+junel fe 24	birth control	4
+kapidex	barrett's esophagus	5
+kapidex	erosive esophagitis	4
+kapidex	gerd	17
+kariva	birth control	73
+kariva	polycystic ovary syndrome	3
+kava	anxiety	3
+keflex	acne	3
+keflex	bacterial infection	11
+keflex	bladder infection	7
+keflex	skin or soft tissue infection	20
+keflex	upper respiratory tract infection	4
+kenalog-10	alopecia	8
+kenalog-40	allergic rhinitis	4
+kenalog-40	osteoarthritis	4
+kenalog-40	rheumatoid arthritis	4
+ketamine	anesthesia	13
+ketamine	pain	8
+ketoconazole	dandruff	7
+ketoconazole	seborrheic dermatitis	23
+ketoconazole	tinea corporis	3
+ketoconazole	tinea versicol	6
+ketoconazole	vaginal yeast infection	4
+ketoprofen	back pain	3
+ketoprofen	osteoarthritis	3
+ketoprofen	pain	16
+ketoprofen	rheumatoid arthritis	3
+ketorolac	pain	204
+ketorolac	postoperative ocular inflammation	4
+ketorolac	postoperative pain	26
+ketotifen	conjunctivitis, allergic	11
+l-methylfolate	depression	80
+l-methylfolate	lic acid deficiency	6
+lacosamide	seizures	167
+lactase	lactose intolerance	20
+lactate	dry skin	13
+lactate	ichthyosis	3
+lactobacillus acidophilus	irritable bowel syndrome	5
+lactobacillus acidophilus	vaginal yeast infection	15
+lactulose	constipation, acute	14
+lactulose	constipation, chronic	25
+lactulose	hepatic encephalopathy	4
+lamivudine	hiv infection	3
+lamivudine / zidovudine	hiv infection	4
+lamotrigine	anxiety	24
+lamotrigine	bipolar disorde	940
+lamotrigine	borderline personality disorde	22
+lamotrigine	cyclothymic disorde	3
+lamotrigine	depression	65
+lamotrigine	epilepsy	23
+lamotrigine	migraine prevention	9
+lamotrigine	not listed / othe	3
+lamotrigine	post traumatic stress disorde	17
+lamotrigine	schizoaffective disorde	21
+lamotrigine	seizure prevention	98
+lanolin / menthol / petrolatum / zinc oxide	diaper rash	4
+lansoprazole	barrett's esophagus	4
+lansoprazole	erosive esophagitis	9
+lansoprazole	gerd	91
+lansoprazole	stomach ulce	12
+lanthanum carbonate	hyperphosphatemia of renal failure	4
+lariam	malaria prevention	5
+latanoprost	glaucoma, open angle	17
+latanoprost	intraocular hypertension	7
+lecithin	herbal supplementation	6
+ledipasvir / sofosbuvir	hepatitis c	540
+leflunomide	psoriatic arthritis	3
+leflunomide	rheumatoid arthritis	58
+lenalidomide	multiple myeloma	10
+lessina	birth control	14
+letrozole	breast cance	88
+letrozole	breast cancer, adjuvant	18
+letrozole	breast cancer, metastatic	21
+letrozole	emale infertility	4
+leuprolide	endometriosis	195
+leuprolide	precocious puberty	27
+leuprolide	prostate cance	90
+leuprolide	uterine fibroids	65
+levalbuterol	asthma, acute	13
+levalbuterol	asthma, maintenance	8
+levalbuterol	copd, acute	7
+levaquin	bacterial infection	20
+levaquin	bladder infection	7
+levaquin	bronchitis	54
+levaquin	kidney infections	13
+levaquin	otitis media	3
+levaquin	pneumonia	51
+levaquin	prostatitis	7
+levaquin	sinusitis	90
+levaquin	skin or soft tissue infection	7
+levaquin	streptococcal infection	4
+levaquin	urinary tract infection	24
+levetiracetam	bipolar disorde	8
+levetiracetam	epilepsy	120
+levetiracetam	neuralgia	8
+levetiracetam	new daily persistent headache	7
+levetiracetam	seizures	256
+levlen	abnormal uterine bleeding	4
+levlen	birth control	11
+levo-dromoran	pain	3
+levocetirizine	allergic rhinitis	58
+levocetirizine	allergies	183
+levocetirizine	urticaria	70
+levofloxacin	bacterial infection	34
+levofloxacin	bladder infection	10
+levofloxacin	bronchitis	77
+levofloxacin	kidney infections	15
+levofloxacin	not listed / othe	6
+levofloxacin	otitis media	5
+levofloxacin	pneumonia	88
+levofloxacin	prostatitis	10
+levofloxacin	sinusitis	123
+levofloxacin	skin or soft tissue infection	10
+levofloxacin	streptococcal infection	9
+levofloxacin	urinary tract infection	34
+levomilnacipran	depression	122
+levomilnacipran	major depressive disorde	133
+levonorgestrel	abnormal uterine bleeding	682
+levonorgestrel	birth control	5755
+levonorgestrel	emergency contraception	2311
+levonorgestrel	not listed / othe	6
+levora	abnormal uterine bleeding	6
+levora	birth control	136
+levora	endometriosis	6
+levorphanol	pain	11
+levothroid	underactive thyroid	3
+levothyroxine	hashimoto's disease	116
+levothyroxine	hypothyroidism, after thyroid removal	127
+levothyroxine	not listed / othe	3
+levothyroxine	tsh suppression	9
+levothyroxine	underactive thyroid	316
+lexiscan	diagnosis and investigation	8
+librium	alcohol withdrawal	80
+librium	anxiety	16
+librium	light sedation	3
+lidex	psoriasis	4
+lidocaine	anesthesia	8
+lidocaine	burns, external	3
+lidocaine	hemorrhoids	12
+lidocaine	neuropathic pain	12
+lidocaine	pain	141
+lidocaine	postherpetic neuralgia	10
+lidocaine	sunburn	4
+lidocaine / prilocaine	anesthesia	9
+lifitegrast	dry eye disease	168
+limbrel	osteoarthritis	6
+linaclotide	constipation	98
+linaclotide	constipation, chronic	485
+linaclotide	irritable bowel syndrome	259
+linagliptin	diabetes, type 2	54
+linagliptin / metformin	diabetes, type 2	8
+linagliptin / metformin	min)	8
+linezolid	bacterial infection	4
+linezolid	methicillin-resistant staphylococcus aureus infection	25
+linezolid	skin and structure infection	14
+liothyronine	hypothyroidism, after thyroid removal	14
+liothyronine	underactive thyroid	39
+liraglutide	diabetes, type 1	6
+liraglutide	diabetes, type 2	711
+liraglutide	obesity	799
+liraglutide	weight loss	430
+lisdexamfetamine	adhd	1088
+lisdexamfetamine	asperger syndrome	5
+lisdexamfetamine	binge eating disorde	98
+lisdexamfetamine	chronic fatigue syndrome	9
+lisdexamfetamine	depression	6
+lisdexamfetamine	narcolepsy	10
+lisdexamfetamine	not listed / othe	3
+lisinopril	diabetic kidney disease	9
+lisinopril	heart attack	4
+lisinopril	heart failure	3
+lisinopril	high blood pressure	368
+lisinopril	migraine prevention	17
+lisinopril	not listed / othe	5
+lithium	bipolar disorde	191
+lithium	borderline personality disorde	4
+lithium	cluster headaches	7
+lithium	depression	19
+lithium	mania	10
+lithium	schizoaffective disorde	5
+lithium carbonate	bipolar disorde	14
+lo / ovral	birth control	10
+lo / ovral-28	birth control	6
+lo loestrin fe	birth control	896
+loestrin 24 fe	abnormal uterine bleeding	48
+loestrin 24 fe	acne	79
+loestrin 24 fe	birth control	372
+loestrin 24 fe	endometriosis	17
+loestrin 24 fe	menstrual disorders	40
+loestrin 24 fe	polycystic ovary syndrome	23
+loperamide	diarrhea	34
+loperamide	diarrhea, acute	13
+loperamide	diarrhea, chronic	14
+loperamide	traveler's diarrhea	5
+lopinavir / ritonavir	hiv infection	5
+loratadine	allergic rhinitis	57
+loratadine	urticaria	10
+loratadine / pseudoephedrine	allergic rhinitis	25
+loratadine / pseudoephedrine	nasal congestion	59
+lorazepam	anxiety	646
+lorazepam	cervical dystonia	5
+lorazepam	insomnia	80
+lorazepam	light anesthesia	7
+lorazepam	nausea/vomiting	36
+lorazepam	nausea/vomiting, chemotherapy induced	3
+lorazepam	not listed / othe	7
+lorazepam	panic disorde	85
+lorazepam	sedation	22
+lorazepam	status epilepticus	8
+lorcaserin	obesity	251
+lorcaserin	weight loss	521
+lortab	back pain	37
+lortab	cough	3
+lortab	pain	85
+lortab	rheumatoid arthritis	5
+loryna	acne	20
+loryna	birth control	21
+loryna	menstrual disorders	10
+loryna	premenstrual dysphoric disorde	3
+losartan	diabetic kidney disease	6
+losartan	high blood pressure	266
+loseasonique	abnormal uterine bleeding	14
+loseasonique	birth control	60
+loseasonique	endometriosis	8
+loseasonique	ovarian cysts	6
+loseasonique	polycystic ovary syndrome	5
+loseasonique	premenstrual syndrome	3
+loteprednol	conjunctivitis	3
+loteprednol	postoperative ocular inflammation	3
+loteprednol / tobramycin	conjunctivitis, bacterial	4
+loteprednol etabonate	conjunctivitis	3
+loteprednol etabonate	postoperative ocular inflammation	3
+loteprednol etabonate / tobramycin	conjunctivitis, bacterial	4
+lovastatin	high cholesterol	11
+lovastatin	high cholesterol, familial heterozygous	4
+loxapine	schizophrenia	4
+lubiprostone	constipation	10
+lubiprostone	constipation, chronic	211
+lubiprostone	constipation, drug induced	28
+lubiprostone	irritable bowel syndrome	92
+lubiprostone	opioid-induced constipation	10
+lurasidone	bipolar disorde	725
+lurasidone	borderline personality disorde	10
+lurasidone	schizoaffective disorde	34
+lurasidone	schizophrenia	121
+lutera	abnormal uterine bleeding	3
+lutera	birth control	268
+lutera	endometriosis	4
+luvox	anxiety and stress	20
+luvox	depression	4
+luvox	obsessive compulsive disorde	51
+lybrel	birth control	13
+lysine	herpes simplex	13
+lysine	herpes simplex, suppression	34
+lyza	abnormal uterine bleeding	6
+lyza	birth control	55
+macitentan	pulmonary hypertension	4
+magnesium citrate	constipation	210
+magnesium citrate	not listed / othe	4
+magnesium hydroxide	acne	3
+magnesium hydroxide	constipation	108
+magnesium hydroxide	indigestion	7
+magnesium oxide	constipation	9
+magnesium oxide	hypomagnesemia	3
+magnesium salicylate	pain	4
+magnesium sulfate / potassium sulfate / sodium sulfate	bowel preparation	821
+makena	premature lab	47
+malathion	head lice	8
+maprotiline	panic disorde	3
+maraviroc	hiv infection	4
+marezine	motion sickness	5
+marlissa	birth control	8
+maxalt-mlt	migraine	60
+maxaron forte	anemia	3
+mebaral	epilepsy	4
+meclizine	motion sickness	65
+meclizine	nausea/vomiting	10
+meclizine	vertig	108
+medroxyprogesterone	abnormal uterine bleeding	983
+medroxyprogesterone	amenorrhea	105
+medroxyprogesterone	birth control	1301
+medroxyprogesterone	endometrial hyperplasia, prophylaxis	3
+medroxyprogesterone	endometriosis	101
+mefenamate	period pain	34
+mefloquine	malaria	3
+mefloquine	malaria prevention	9
+megace	endometrial hyperplasia	3
+megace es	weight loss	4
+megestrol	abnormal uterine bleeding	20
+megestrol	anorexia	7
+megestrol	endometrial cance	3
+megestrol	endometrial hyperplasia	6
+megestrol	hot flashes	3
+megestrol	weight loss	14
+melatonin	insomnia	125
+melatonin	not listed / othe	5
+meloxicam	ibromyalgia	28
+meloxicam	inflammatory conditions	144
+meloxicam	not listed / othe	6
+meloxicam	osteoarthritis	157
+meloxicam	rheumatoid arthritis	52
+meloxicam	tendonitis	32
+memantine	alzheimer's disease	29
+menthol / zinc oxide	diaper rash	4
+meperidine	light sedation	10
+meperidine	pain	113
+meperidine / promethazine	pain	9
+meperitab	pain	3
+mephobarbital	epilepsy	4
+mepivacaine	local anesthesia	3
+mepolizumab	asthma	10
+meprobamate	anxiety	6
+mercaptopurine	autoimmune hepatitis	4
+mercaptopurine	crohn's disease, maintenance	8
+mercaptopurine	ulcerative colitis, maintenance	3
+meridia	obesity	55
+mesalamine	crohn's disease	40
+mesalamine	crohn's disease, maintenance	78
+mesalamine	inflammatory bowel disease	6
+mesalamine	lymphocytic colitis	3
+mesalamine	ulcerative colitis	80
+mesalamine	ulcerative colitis, active	149
+mesalamine	ulcerative colitis, maintenance	32
+mesalamine	ulcerative proctitis	11
+mestranol / norethindrone	abnormal uterine bleeding	3
+mestranol / norethindrone	birth control	4
+metaxalone	ibromyalgia	37
+metaxalone	muscle spasm	130
+metformin	diabetes, type 2	135
+metformin	emale infertility	6
+metformin	insulin resistance syndrome	26
+metformin	min)	43
+metformin	polycystic ovary syndrome	176
+metformin / pioglitazone	diabetes, type 2	5
+metformin / pioglitazone	min / pioglitazone)	5
+metformin / saxagliptin	diabetes, type 2	13
+metformin / saxagliptin	min / saxagliptin)	14
+metformin / sitagliptin	diabetes, type 2	40
+metformin / sitagliptin	min / sitagliptin)	34
+methadone	chronic pain	124
+methadone	not listed / othe	8
+methadone	opiate withdrawal	211
+methadone	pain	176
+methamphetamine	adhd	47
+methamphetamine	obesity	4
+methenamine	bladder infection	17
+methenamine	prevention of bladder infection	10
+methenamine	urinary tract infection	11
+methimazole	hyperthyroidism	12
+methocarbamol	muscle spasm	187
+methocarbamol	opiate withdrawal	26
+methotrexate	ectopic pregnancy	3
+methotrexate	psoriasis	65
+methotrexate	psoriatic arthritis	14
+methotrexate	rheumatoid arthritis	72
+methotrexate	systemic sclerosis	3
+methscopolamine	irritable bowel syndrome	13
+methyl salicylate	muscle pain	12
+methyl salicylate	osteoarthritis	6
+methylcellulose	constipation	3
+methyldopa	high blood pressure	4
+methylergonovine	migraine	13
+methylnaltrexone	constipation, chronic	4
+methylnaltrexone	constipation, drug induced	56
+methylnaltrexone	opioid-induced constipation	6
+methylphenidate	adhd	991
+methylphenidate	atigue	8
+methylphenidate	depression	35
+methylphenidate	narcolepsy	67
+methylprednisolone	allergic rhinitis	15
+methylprednisolone	asthma	7
+methylprednisolone	asthma, acute	9
+methylprednisolone	dermatologic lesion	4
+methylprednisolone	gout, acute	31
+methylprednisolone	immunosuppression	4
+methylprednisolone	inflammatory conditions	126
+methylprednisolone	neuralgia	5
+methylprednisolone	not listed / othe	4
+methylprednisolone	osteoarthritis	10
+methylprednisolone	rheumatoid arthritis	15
+metoclopramide	gastroparesis	51
+metoclopramide	gerd	29
+metoclopramide	lactation augmentation	13
+metoclopramide	migraine	143
+metoclopramide	nausea/vomiting	106
+metolazone	edema	3
+metoprolol	angina	12
+metoprolol	atrial fibrillation	47
+metoprolol	benign essential trem	4
+metoprolol	heart attack	11
+metoprolol	heart failure	3
+metoprolol	high blood pressure	142
+metoprolol	migraine prevention	12
+metoprolol	mitral valve prolapse	10
+metoprolol	not listed / othe	5
+metoprolol	premature ventricular depolarizations	7
+metoprolol	supraventricular tachycardia	54
+metrogel-vaginal	bacterial vaginitis	24
+metronidazole	amebiasis	4
+metronidazole	bacterial infection	367
+metronidazole	bacterial vaginitis	535
+metronidazole	bone infection	3
+metronidazole	clostridial infection	27
+metronidazole	crohn's disease, acute	8
+metronidazole	crohn's disease, maintenance	3
+metronidazole	dental abscess	82
+metronidazole	diverticulitis	158
+metronidazole	giardiasis	17
+metronidazole	helicobacter pylori infection	17
+metronidazole	intraabdominal infection	6
+metronidazole	not listed / othe	5
+metronidazole	pelvic inflammatory disease	10
+metronidazole	pseudomembranous colitis	3
+metronidazole	rosacea	72
+metronidazole	skin or soft tissue infection	9
+metronidazole	trichomoniasis	82
+mexiletine	arrhythmia	3
+mibelas 24 fe	birth control	9
+miconazole	vaginal yeast infection	1669
+miconazole / petrolatum / zinc oxide	diaper rash	4
+miconazole / zinc oxide	diaper rash	4
+midazolam	light anesthesia	16
+midazolam	light sedation	17
+midodrine	dysautonomia	6
+midodrine	hypotension	4
+midodrine	postural orthostatic tachycardia syndrome	9
+milk of magnesia	constipation	10
+milk of magnesia	indigestion	3
+milk thistle seed extract	herbal supplementation	3
+milnacipran	ibromyalgia	551
+milnacipran	reflex sympathetic dystrophy syndrome	8
+miltown	anxiety	3
+minastrin 24 fe	birth control	202
+minerals / multivitamin	vitamin/mineral supplementation and deficiency	18
+minocycline	acne	427
+minocycline	rosacea	30
+minocycline	skin or soft tissue infection	7
+minoxidil	alopecia	88
+minoxidil	high blood pressure	3
+mirabegron	overactive bladde	183
+mirabegron	urinary incontinence	46
+mircette	birth control	11
+mirtazapine	anxiety	205
+mirtazapine	depression	380
+mirtazapine	insomnia	185
+mirtazapine	major depressive disorde	82
+mirtazapine	not listed / othe	3
+mirtazapine	obsessive compulsive disorde	10
+mirtazapine	post traumatic stress disorde	22
+misoprostol	abortion	8
+modafinil	adhd	22
+modafinil	atigue	30
+modafinil	chronic fatigue syndrome	34
+modafinil	depression	42
+modafinil	hypersomnia	14
+modafinil	multiple sclerosis	29
+modafinil	narcolepsy	167
+modafinil	obstructive sleep apnea/hypopnea syndrome	51
+modafinil	shift work sleep disorde	29
+mometasone	allergic rhinitis	64
+mometasone	asthma, maintenance	24
+mometasone	atopic dermatitis	4
+mometasone	dermatitis	4
+mometasone	eczema	28
+mometasone	nasal polyps	6
+mometasone	psoriasis	14
+mometasone	sinus symptoms	8
+mono-linyah	birth control	8
+monodox	acne	29
+mononessa	abnormal uterine bleeding	26
+mononessa	birth control	145
+mononessa	endometriosis	4
+mononessa	ovarian cysts	7
+montelukast	allergic rhinitis	135
+montelukast	asthma	132
+montelukast	asthma, maintenance	97
+montelukast	bronchospasm prophylaxis	4
+montelukast	copd	6
+monurol	bladder infection	6
+morphine	chronic pain	175
+morphine	not listed / othe	3
+morphine	pain	222
+morphine / naltrexone	chronic pain	27
+morphine / naltrexone	pain	15
+moxifloxacin	bacterial infection	42
+moxifloxacin	bronchitis	56
+moxifloxacin	conjunctivitis, bacterial	21
+moxifloxacin	ophthalmic surgery	8
+moxifloxacin	pneumonia	70
+moxifloxacin	prostatitis	6
+moxifloxacin	sinusitis	113
+mucomyst	expectoration	3
+multivitamin	dietary supplementation	48
+multivitamin / prenatal	vitamin/mineral supplementation during pregnancy/lactation	57
+mupirocin	nasal carriage of staphylococcus aureus	8
+mupirocin	skin and structure infection	28
+mycelex troche	oral thrush	4
+mycophenolate mofetil	autoimmune hepatitis	6
+mycophenolate mofetil	myasthenia gravis	20
+mycophenolate mofetil	nephrotic syndrome	4
+mycophenolate mofetil	organ transplant, rejection prophylaxis	16
+mycophenolate mofetil	rheumatoid arthritis	3
+mycophenolate mofetil	systemic lupus erythematosus	8
+mycophenolic acid	rejection prophylaxis	3
+mycophenolic acid	tic (mycophenolic acid)	3
+nabilone	ibromyalgia	6
+nabilone	nausea/vomiting, chemotherapy induced	3
+nabumetone	back pain	24
+nabumetone	muscle pain	11
+nabumetone	osteoarthritis	16
+nabumetone	rheumatoid arthritis	11
+nabumetone	sciatica	10
+nabumetone	zen shoulde	5
+nadolol	benign essential trem	3
+nadolol	esophageal variceal hemorrhage prophylaxis	4
+nadolol	migraine prevention	15
+nadolol	supraventricular tachycardia	3
+nafarelin	endometriosis	4
+naftifine	tinea pedis	3
+nalbuphine	pain	26
+naloxegol	constipation, chronic	6
+naloxegol	constipation, drug induced	221
+naloxegol	opioid-induced constipation	46
+naloxone	opioid overdose	15
+naloxone	reversal of opioid sedation	7
+naloxone / pentazocine	chronic pain	5
+naloxone / pentazocine	pain	14
+naltrexone	alcohol dependence	142
+naltrexone	ibromyalgia	19
+naltrexone	opiate dependence	160
+naltrexone	trichotillomania	3
+naphazoline	nasal congestion	23
+naphazoline / pheniramine	eye redness/itching	22
+naproxen	ankylosing spondylitis	7
+naproxen	back pain	105
+naproxen	costochondritis	9
+naproxen	gout, acute	39
+naproxen	headache	32
+naproxen	juvenile rheumatoid arthritis	6
+naproxen	muscle pain	28
+naproxen	neck pain	3
+naproxen	osteoarthritis	50
+naproxen	pain	82
+naproxen	period pain	66
+naproxen	rheumatoid arthritis	27
+naproxen	sciatica	39
+naproxen	tendonitis	28
+naproxen	zen shoulde	6
+naproxen / sumatriptan	migraine	171
+naratriptan	migraine	30
+natalizumab	multiple sclerosis	150
+natazia	birth control	35
+natazia	menorrhagia	7
+navane	psychosis	3
+nebivolol	high blood pressure	273
+nebivolol	mitral valve prolapse	11
+nefazodone	anxiety	4
+nefazodone	depression	23
+nefazodone	major depressive disorde	3
+nepafenac	postoperative ocular inflammation	6
+neutrasal	mucositis	3
+neutrasal	xerostomia	3
+nevirapine	hiv infection	5
+next choice	emergency contraception	44
+niacin	depression	20
+niacin	high cholesterol	59
+niacin / simvastatin	high cholesterol	7
+nicoderm cq	smoking cessation	41
+nicotine	smoking cessation	155
+nifedical xl	high blood pressure	3
+nifedipine	high blood pressure	28
+nifedipine	premature lab	3
+nifedipine	raynaud's syndrome	37
+niferex	iron deficiency anemia	3
+nikki	birth control	6
+nilotinib	chronic myelogenous leukemia	38
+niravam	anxiety	10
+nitrofurantoin	bladder infection	305
+nitrofurantoin	prevention of bladder infection	66
+nitrofurantoin	urinary tract infection	631
+nitroglycerin	anal fissure and fistula	17
+nitroglycerin	angina	10
+nitroglycerin	heart attack	4
+nitroglycerin	raynaud's syndrome	4
+nivolumab	melanoma	3
+nivolumab	non-small cell lung cance	32
+nivolumab	renal cell carcinoma	5
+nizatidine	gerd	5
+nodoz	hypersomnia	9
+nora-be	abnormal uterine bleeding	15
+nora-be	birth control	69
+nora-be	endometriosis	3
+norel sr	nasal congestion	5
+norethindrone	abnormal uterine bleeding	80
+norethindrone	amenorrhea	6
+norethindrone	birth control	437
+norethindrone	endometriosis	27
+norflex	muscle spasm	13
+nortriptyline	cyclic vomiting syndrome	6
+nortriptyline	depression	30
+nortriptyline	diabetic peripheral neuropathy	3
+nortriptyline	irritable bowel syndrome	29
+nortriptyline	migraine prevention	154
+nortriptyline	neuralgia	20
+nortriptyline	not listed / othe	3
+nortriptyline	pain	81
+nortriptyline	panic disorde	4
+nortriptyline	reflex sympathetic dystrophy syndrome	3
+nortriptyline	smoking cessation	6
+nortriptyline	tinnitus	4
+nortriptyline	vulvodynia	6
+nubain	pain	23
+nulytely	bowel preparation	3
+nystatin	cutaneous candidiasis	8
+nystatin	oral thrush	12
+nystatin	vaginal yeast infection	4
+nystatin / triamcinolone	cutaneous candidiasis	6
+ocella	acne	16
+ocella	birth control	90
+ocella	menstrual disorders	13
+octreotide	carcinoid tum	6
+octreotide	diabetes, type 1	4
+octreotide	diarrhea	4
+ocular lubricant	dry eye disease	17
+ocular lubricant	eye redness	35
+ogestrel-28	birth control	5
+olanzapine	agitation	6
+olanzapine	asperger syndrome	3
+olanzapine	bipolar disorde	237
+olanzapine	borderline personality disorde	20
+olanzapine	depression	100
+olanzapine	insomnia	42
+olanzapine	major depressive disorde	26
+olanzapine	obsessive compulsive disorde	12
+olanzapine	paranoid disorde	19
+olanzapine	schizoaffective disorde	63
+olanzapine	schizophrenia	60
+olanzapine	tourette's syndrome	4
+oleptro	depression	5
+olmesartan	high blood pressure	174
+olmesartan	migraine prevention	7
+olodaterol	copd	6
+olodaterol / tiotropium	copd	19
+olodaterol / tiotropium	copd, maintenance	6
+olopatadine	allergic rhinitis	22
+olopatadine	seasonal allergic conjunctivitis	60
+olysio	hepatitis c	3
+omalizumab	asthma, maintenance	83
+omalizumab	urticaria	99
+omega-3 acid ethyl esters (usp)	hypertriglyceridemia	4
+omega-3 polyunsaturated fatty acids	adhd	6
+omega-3 polyunsaturated fatty acids	dietary supplementation	9
+omega-3 polyunsaturated fatty acids	hypertriglyceridemia	7
+omeprazole	barrett's esophagus	9
+omeprazole	duodenal ulce	3
+omeprazole	erosive esophagitis	10
+omeprazole	gerd	107
+omeprazole	helicobacter pylori infection	3
+omeprazole	indigestion	16
+omeprazole	stomach ulce	9
+omeprazole / sodium bicarbonate	gerd	18
+omeprazole / sodium bicarbonate	stomach ulce	3
+omnicef	bronchitis	6
+omnicef	otitis media	16
+omnicef	sinusitis	10
+omnicef	tonsillitis/pharyngitis	4
+ondansetron	gastroenteritis	25
+ondansetron	nausea/vomiting	232
+ondansetron	nausea/vomiting, chemotherapy induced	9
+ondansetron	nausea/vomiting, postoperative	8
+opana	pain	82
+opana er	pain	77
+opium	diarrhea	18
+oramorph sr	pain	3
+orap	tourette's syndrome	15
+orlistat	obesity	336
+ornex	sinus symptoms	3
+orphenadrine	migraine	6
+orphenadrine	muscle spasm	27
+orsythia	abnormal uterine bleeding	3
+orsythia	birth control	185
+ortho cyclen	birth control	43
+ortho cyclen	endometriosis	3
+ortho evra	birth control	291
+ortho micronor	abnormal uterine bleeding	9
+ortho micronor	birth control	71
+ortho tri-cyclen	abnormal uterine bleeding	8
+ortho tri-cyclen	acne	47
+ortho tri-cyclen	birth control	116
+ortho tri-cyclen	ovarian cysts	7
+ortho tri-cyclen lo	abnormal uterine bleeding	5
+ortho tri-cyclen lo	birth control	236
+ortho tri-cyclen lo	endometriosis	8
+ortho tri-cyclen lo	ovarian cysts	14
+ortho-cept	birth control	14
+oseltamivir	influenza	460
+oseltamivir	influenza prophylaxis	10
+oseltamivir	swine flu	26
+osmoprep	bowel preparation	5
+ospemifene	dyspareunia	18
+ovcon 35	birth control	4
+oxaliplatin	colorectal cance	3
+oxaprozin	osteoarthritis	4
+oxaprozin	rheumatoid arthritis	7
+oxazepam	alcohol withdrawal	3
+oxazepam	anxiety	34
+oxazepam	insomnia	4
+oxcarbazepine	anxiety	16
+oxcarbazepine	bipolar disorde	129
+oxcarbazepine	borderline personality disorde	3
+oxcarbazepine	neuropathic pain	4
+oxcarbazepine	seizures	37
+oxcarbazepine	trigeminal neuralgia	38
+oxiconazole	tinea corporis	4
+oxybate	cataplexy	7
+oxybate	ibromyalgia	15
+oxybate	narcolepsy	123
+oxybutynin	hyperhidrosis	48
+oxybutynin	overactive bladde	166
+oxybutynin	urinary incontinence	50
+oxybutynin	women (oxybutynin)	6
+oxycodone	chronic pain	359
+oxycodone	not listed / othe	16
+oxycodone	pain	594
+oxyir	pain	4
+oxymetazoline	nasal congestion	136
+oxymetazoline	rosacea	22
+oxymorphone	pain	188
+paclitaxel	breast cance	7
+paclitaxel	breast cancer, metastatic	3
+paclitaxel	pancreatic cance	3
+palbociclib	breast cancer, metastatic	38
+paliperidone	bipolar disorde	25
+paliperidone	depression	4
+paliperidone	schizoaffective disorde	87
+paliperidone	schizophrenia	124
+pancrelipase	chronic pancreatitis	10
+pancrelipase	cystic fibrosis	5
+pancrelipase	pancreatic exocrine dysfunction	9
+panitumumab	colorectal cance	5
+panlor ss	pain	7
+panoxyl	acne	5
+pantoprazole	barrett's esophagus	11
+pantoprazole	duodenal ulce	7
+pantoprazole	erosive esophagitis	14
+pantoprazole	gastritis/duodenitis	4
+pantoprazole	gerd	105
+pantoprazole	peptic ulce	5
+pantoprazole	stomach ulce	26
+parafon forte dsc	muscle spasm	3
+parathyroid hormone	hypoparathyroidism	6
+paregoric	diarrhea	6
+paromomycin	dientamoeba fragilis	3
+paroxetine	anxiety	388
+paroxetine	anxiety and stress	167
+paroxetine	depression	334
+paroxetine	generalized anxiety disorde	104
+paroxetine	hot flashes	104
+paroxetine	major depressive disorde	38
+paroxetine	obsessive compulsive disorde	42
+paroxetine	panic disorde	144
+paroxetine	post traumatic stress disorde	41
+paroxetine	postmenopausal symptoms	9
+paroxetine	postpartum depression	12
+paroxetine	premenstrual dysphoric disorde	4
+paroxetine	social anxiety disorde	116
+patanol	seasonal allergic conjunctivitis	17
+pazeo	seasonal allergic conjunctivitis	7
+pazopanib	renal cell carcinoma	72
+pazopanib	soft tissue sarcoma	29
+pegfilgrastim	neutropenia associated with chemotherapy	52
+peginterferon alfa-2a	hepatitis c	24
+peginterferon beta-1a	multiple sclerosis	4
+pegloticase	gout	8
+pembrolizumab	head and neck cance	4
+pembrolizumab	melanoma, metastatic	8
+pembrolizumab	non-small cell lung cance	7
+pemetrexed	non-small cell lung cance	3
+pemoline	adhd	7
+penciclovir	cold sores	69
+penicillin g	lyme disease, neurologic	6
+penicillin v	bacterial infection	6
+penicillin v	strep throat	5
+penicillin v	streptococcal infection	3
+penicillin v	tonsillitis/pharyngitis	3
+penicillin vk	bacterial infection	4
+penicillin vk	strep throat	3
+pentazocine	pain	9
+pentosan polysulfate	bladder infection	4
+pentosan polysulfate	interstitial cystitis	117
+pentothal	anesthesia	3
+pentoxifylline	intermittent claudication	4
+perampanel	epilepsy	29
+perampanel	seizures	12
+percodan	pain	3
+perindopril	high blood pressure	10
+permethrin	head lice	3
+permethrin	scabies	10
+perphenazine	bipolar disorde	7
+perphenazine	psychosis	8
+pexeva	anxiety	3
+phenazopyridine	dysuria	91
+phenazopyridine	interstitial cystitis	45
+phendimetrazine	obesity	121
+phenelzine	depression	69
+phenelzine	migraine prevention	4
+phenobarbital	seizures	12
+phenol	sore throat	4
+phenol	tonsillitis/pharyngitis	4
+phentermine	not listed / othe	31
+phentermine	obesity	489
+phentermine	weight loss	1994
+phentermine / topiramate	obesity	288
+phentermine / topiramate	weight loss	628
+phenylephrine	mulation) (phenylephrine)	15
+phenylephrine	nasal congestion	15
+phenylephrine / pramoxine	hemorrhoids	4
+phenytoin	anxiety	4
+phenytoin	epilepsy	48
+phenytoin	neurosurgery	3
+phenytoin	seizures	55
+phillips' milk of magnesia	constipation	95
+phillips' milk of magnesia	indigestion	4
+phosphorated carbohydrate	nausea/vomiting	23
+pilocarpine	xerostomia	4
+pimecrolimus	atopic dermatitis	19
+pimecrolimus	eczema	38
+pimecrolimus	perioral dermatitis	6
+pimozide	tourette's syndrome	16
+pimtrea	birth control	5
+pin-x	pinworm infection (enterobius vermicularis)	4
+pioglitazone	diabetes, type 2	60
+pirbuterol	asthma, maintenance	4
+piroxicam	osteoarthritis	10
+piroxicam	pain	7
+piroxicam	rheumatoid arthritis	9
+piroxicam	temporomandibular joint disorde	5
+pitavastatin	high cholesterol	82
+plan b	birth control	3
+plan b	emergency contraception	789
+plecanatide	chronic idiopathic constipation	82
+pletal	intermittent claudication	3
+pneumococcal 13-valent vaccine	pneumococcal disease prophylaxis	17
+pneumococcal 23-polyvalent vaccine	pneumococcal disease prophylaxis	3
+podofilox	condylomata acuminata	28
+polyethylene glycol 3350	bowel preparation	16
+polyethylene glycol 3350	constipation	223
+polyethylene glycol 3350	constipation, acute	20
+polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride	bowel preparation	7
+polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride / sodium sulfate	bowel preparation	39
+polyethylene glycol 3350 / potassium chloride / sodium bicarbonate / sodium chloride / sodium sulfate	constipation, chronic	4
+polyethylene glycols / polyvinyl alcohol	eye redness	3
+polymyxin b / trimethoprim	conjunctivitis, bacterial	6
+polyvinyl alcohol / povidone	eye redness	8
+ponstel	period pain	13
+portia	birth control	78
+potassium chloride	hypokalemia	4
+potassium chloride	prevention of hypokalemia	11
+pramipexole	parkinson's disease	14
+pramipexole	periodic limb movement disorde	8
+pramipexole	restless legs syndrome	202
+pramlintide	diabetes, type 1	5
+pramoxine	hemorrhoids	52
+pramoxine	pain	3
+pramoxine	pruritus	5
+prandin	diabetes, type 2	5
+prasugrel	acute coronary syndrome	26
+pravastatin	high cholesterol	34
+prazosin	anxiety and stress	7
+prazosin	benign prostatic hyperplasia	6
+prazosin	high blood pressure	9
+prazosin	nightmares	23
+prazosin	post traumatic stress disorde	68
+prednicarbate	eczema	4
+prednisolone	asthma, acute	4
+prednisolone	dermatitis	7
+prednisolone	inflammatory conditions	8
+prednisolone	postoperative ocular inflammation	5
+prednisone	allergic reactions	27
+prednisone	asthma	41
+prednisone	autoimmune hemolytic anemia	4
+prednisone	bullous pemphigoid	3
+prednisone	bursitis	6
+prednisone	cluster headaches	9
+prednisone	copd	6
+prednisone	eczema	9
+prednisone	gouty arthritis	35
+prednisone	ibromyalgia	28
+prednisone	immunosuppression	3
+prednisone	inflammatory bowel disease	4
+prednisone	inflammatory conditions	83
+prednisone	lichen planus	4
+prednisone	mixed connective tissue disease	3
+prednisone	not listed / othe	3
+prednisone	osteoarthritis	6
+prednisone	pharyngitis	10
+prednisone	rheumatoid arthritis	32
+prednisone	sarcoidosis	5
+prednisone	sinusitis	13
+prednisone	skin rash	11
+prednisone	systemic lupus erythematosus	4
+prednisone	ulcerative colitis	29
+pregabalin	diabetic peripheral neuropathy	92
+pregabalin	epilepsy	6
+pregabalin	generalized anxiety disorde	175
+pregabalin	ibromyalgia	522
+pregabalin	migraine prevention	16
+pregabalin	neuralgia	81
+pregabalin	neuropathic pain	249
+pregabalin	pain	171
+pregabalin	peripheral neuropathy	32
+pregabalin	postherpetic neuralgia	32
+pregabalin	reflex sympathetic dystrophy syndrome	23
+pregabalin	restless legs syndrome	6
+prempro	postmenopausal symptoms	9
+prenatal plus	vitamin/mineral supplementation during pregnancy/lactation	10
+prepopik	bowel preparation	111
+previfem	abnormal uterine bleeding	7
+previfem	birth control	14
+prevpac	helicobacter pylori infection	45
+primatene mist	asthma, acute	6
+primatene mist	copd, acute	3
+primidone	benign essential trem	43
+primidone	seizures	16
+proamatine	postural orthostatic tachycardia syndrome	5
+probenecid	gout	3
+prochlorperazine	anxiety	13
+prochlorperazine	nausea/vomiting	121
+proctosol-hc	hemorrhoids	4
+procyclidine	extrapyramidal reaction	3
+prodrin	headache	5
+progesterone	amenorrhea	6
+progesterone	perimenopausal symptoms	8
+progesterone	premature lab	7
+progesterone	progesterone insufficiency	21
+progesterone	uterine bleeding	5
+prolixin	psychosis	4
+promethazine	allergic reactions	8
+promethazine	allergic rhinitis	3
+promethazine	cough	6
+promethazine	light sedation	17
+promethazine	motion sickness	12
+promethazine	nausea/vomiting	156
+promethazine	opiate adjunct	13
+promethazine	sedation	35
+promethazine	vertig	10
+propafenone	atrial fibrillation	52
+propafenone	ventricular tachycardia	8
+propofol	anesthesia	280
+propoxyphene	pain	21
+propranolol	anxiety	111
+propranolol	arrhythmia	9
+propranolol	benign essential trem	51
+propranolol	high blood pressure	26
+propranolol	mance anxiety	259
+propranolol	migraine prevention	181
+propranolol	mitral valve prolapse	7
+propranolol	not listed / othe	3
+propranolol	panic disorde	27
+propranolol	pe	9
+propranolol	performance anxiety	9
+propranolol	ventricular tachycardia	5
+protopic	atopic dermatitis	23
+pseudoephedrine	nasal congestion	58
+pseudoephedrine / triprolidine	allergic rhinitis	4
+pseudoephedrine / triprolidine	cold symptoms	7
+psyllium	constipation	16
+psyllium	dietary fiber supplementation	8
+psyllium	irritable bowel syndrome	10
+pyrantel	pinworm infection (enterobius vermicularis)	5
+pyridostigmine	dysautonomia	11
+pyridostigmine	myasthenia gravis	29
+quasense	abnormal uterine bleeding	8
+quasense	birth control	30
+quasense	endometriosis	4
+quazepam	insomnia	8
+quetiapine	bipolar disorde	720
+quetiapine	borderline personality disorde	75
+quetiapine	depression	178
+quetiapine	generalized anxiety disorde	119
+quetiapine	insomnia	310
+quetiapine	major depressive disorde	33
+quetiapine	not listed / othe	7
+quetiapine	obsessive compulsive disorde	24
+quetiapine	paranoid disorde	12
+quetiapine	post traumatic stress disorde	43
+quetiapine	schizoaffective disorde	62
+quetiapine	schizophrenia	59
+quinapril	high blood pressure	4
+quinine	nocturnal leg cramps	16
+rabeprazole	barrett's esophagus	5
+rabeprazole	erosive esophagitis	11
+rabeprazole	gerd	62
+rabeprazole	helicobacter pylori infection	8
+rabeprazole	stomach ulce	5
+racepinephrine	asthma, acute	17
+rajani	birth control	3
+raloxifene	osteoporosis	4
+raloxifene	prevention of osteoporosis	3
+raltegravir	hiv infection	25
+ramelteon	insomnia	114
+ramipril	diabetic kidney disease	5
+ramipril	heart attack	3
+ramipril	heart failure	3
+ramipril	high blood pressure	50
+ranibizumab	macular degeneration	10
+ranibizumab	macular edema	6
+ranitidine	erosive esophagitis	3
+ranitidine	gastric ulcer maintenance treatment	4
+ranitidine	gerd	61
+ranitidine	indigestion	10
+ranitidine	stomach ulce	5
+ranolazine	angina	79
+rasagiline	parkinson's disease	13
+reclipsen	birth control	135
+red yeast rice	high cholesterol	3
+regadenoson	diagnosis and investigation	8
+repaglinide	diabetes, type 2	7
+requip	parkinson's disease	4
+requip	periodic limb movement disorde	7
+requip	restless legs syndrome	78
+requip xl	parkinson's disease	4
+reserpine	high blood pressure	3
+retapamulin	acne	6
+retapamulin	impetig	12
+retin a micro	acne	3
+rezira	cough and nasal congestion	4
+ribavirin	hepatitis c	7
+riboflavin	migraine prevention	4
+rifampin	tuberculosis, latent	4
+rifaximin	crohn's disease	8
+rifaximin	diarrhea	8
+rifaximin	hepatic encephalopathy	12
+rifaximin	irritable bowel syndrome	71
+rifaximin	traveler's diarrhea	3
+rilonacept	amilial cold autoinflammatory syndrome	4
+riluzole	obsessive compulsive disorde	4
+risedronate	osteoporosis	32
+risedronate	prevention of osteoporosis	3
+risperidone	agitation	3
+risperidone	anxiety	26
+risperidone	asperger syndrome	11
+risperidone	autism	59
+risperidone	bipolar disorde	158
+risperidone	borderline personality disorde	15
+risperidone	depression	29
+risperidone	head injury	3
+risperidone	mania	8
+risperidone	paranoid disorde	10
+risperidone	post traumatic stress disorde	24
+risperidone	schizoaffective disorde	50
+risperidone	schizophrenia	77
+risperidone	social anxiety disorde	7
+rituximab	cal segmental glomerulosclerosis	3
+rituximab	chronic lymphocytic leukemia	7
+rituximab	non-hodgkin's lymphoma	20
+rituximab	pemphigus	3
+rituximab	rheumatoid arthritis	56
+rituximab	wegener's granulomatosis	3
+rivaroxaban	atrial fibrillation	40
+rivaroxaban	deep vein thrombosis	69
+rivaroxaban	deep vein thrombosis, prophylaxis	8
+rivaroxaban	deep vein thrombosis, recurrent event	7
+rivaroxaban	prevention of thromboembolism in atrial fibrillation	5
+rivaroxaban	pulmonary embolism	69
+rivaroxaban	pulmonary embolism, recurrent event	6
+rivastigmine	alzheimer's disease	28
+rivastigmine	parkinson's disease	4
+rizatriptan	migraine	297
+robaxin-750	muscle spasm	24
+robaxin-750	opiate withdrawal	3
+rocephin	bacterial infection	17
+rocephin	otitis media	3
+rocephin	pneumonia	14
+rocephin	urinary tract infection	17
+roflumilast	copd	52
+roflumilast	copd, maintenance	24
+romiplostim	idiopathic thrombocytopenic purpura	3
+ropinirole	parkinson's disease	8
+ropinirole	periodic limb movement disorde	9
+ropinirole	restless legs syndrome	179
+rosiglitazone	diabetes, type 2	6
+rosuvastatin	atherosclerosis	8
+rosuvastatin	high cholesterol	140
+rosuvastatin	high cholesterol, familial heterozygous	12
+rosuvastatin	prevention of cardiovascular disease	4
+rotigotine	parkinson's disease	24
+rotigotine	restless legs syndrome	50
+roxicet	chronic pain	5
+roxicet	pain	16
+rufinamide	lennox-gastaut syndrome	10
+ruxolitinib	polycythemia vera	10
+rynatan	cold symptoms	4
+ryzolt	back pain	4
+ryzolt	pain	6
+s-adenosylmethionine	depression	5
+s-adenosylmethionine	herbal supplementation	3
+s-adenosylmethionine	osteoarthritis	3
+saccharomyces boulardii	diarrhea	12
+sacubitril / valsartan	heart failure	28
+safyral	birth control	54
+salicylic acid	dermatological disorders	6
+salicylic acid	warts	3
+saliva substitutes	mucositis	5
+saliva substitutes	xerostomia	13
+salonpas pain patch	muscle pain	7
+salonpas pain patch	osteoarthritis	5
+salsalate	osteoarthritis	3
+sanctura	overactive bladde	14
+sanctura	urinary incontinence	4
+sanctura xr	overactive bladde	4
+sanctura xr	urinary incontinence	3
+sarafem	premenstrual dysphoric disorde	18
+saw palmetto extract	benign prostatic hyperplasia	6
+saxagliptin	diabetes, type 2	27
+scopolamine	motion sickness	81
+scopolamine	nausea/vomiting	26
+seasonale	abnormal uterine bleeding	5
+seasonale	birth control	24
+seasonique	abnormal uterine bleeding	51
+seasonique	birth control	172
+seasonique	endometriosis	27
+seasonique	ovarian cysts	4
+seasonique	polycystic ovary syndrome	5
+secobarbital	insomnia	5
+seconal sodium	insomnia	3
+secukinumab	ankylosing spondylitis	12
+secukinumab	plaque psoriasis	55
+secukinumab	psoriatic arthritis	18
+selegiline	depression	47
+selegiline	major depressive disorde	6
+selegiline	parkinson's disease	5
+selenium sulfide	tinea versicol	16
+selexipag	pulmonary hypertension	11
+senna	constipation	56
+sennosides, usp	constipation	28
+sennosides, usp	constipation, acute	3
+septra	urinary tract infection	6
+septra ds	urinary tract infection	9
+serax	anxiety	10
+sertraline	anxiety and stress	363
+sertraline	bipolar disorde	43
+sertraline	borderline personality disorde	5
+sertraline	depression	1049
+sertraline	generalized anxiety disorde	80
+sertraline	major depressive disorde	138
+sertraline	not listed / othe	4
+sertraline	obsessive compulsive disorde	185
+sertraline	panic disorde	481
+sertraline	persistent depressive disorde	4
+sertraline	post traumatic stress disorde	116
+sertraline	postpartum depression	36
+sertraline	premenstrual dysphoric disorde	66
+sertraline	social anxiety disorde	358
+sertraline	trichotillomania	3
+sertraline	vulvodynia	3
+serzone	depression	9
+sevelamer	hyperphosphatemia of renal failure	14
+sharobel	birth control	13
+sildenafil	erectile dysfunction	337
+sildenafil	pulmonary hypertension	16
+sildenafil	sexual dysfunction, ssri induced	30
+silodosin	benign prostatic hyperplasia	167
+silver	dermatological disorders	6
+silver sulfadiazine	burns, external	51
+simcor	high cholesterol	7
+simeprevir	hepatitis c	3
+simethicone	gas	17
+simvastatin	high cholesterol	93
+simvastatin	high cholesterol, familial heterozygous	3
+sinequan	depression	3
+sipuleucel-t	prostate cance	9
+sitagliptin	diabetes, type 2	127
+sleep aid	insomnia	4
+slow fe	iron deficiency anemia	3
+smz-tmp ds	acne	3
+smz-tmp ds	prostatitis	3
+smz-tmp ds	urinary tract infection	10
+sodium / sodium phosphate	bowel preparation	8
+sodium / sodium phosphate	constipation	27
+sodium chloride	nasal congestion	14
+sodium polystyrene sulfonate	hyperkalemia	4
+sofosbuvir	hepatitis c	81
+sofosbuvir / velpatasvir	hepatitis c	123
+solaraze	keratosis	4
+solifenacin	overactive bladde	144
+solifenacin	urinary incontinence	56
+somatropin	adult human growth hormone deficiency	11
+somatropin	pediatric growth hormone deficiency	9
+somatropin	turner's syndrome	5
+somnote	insomnia	9
+sonata	insomnia	42
+sorafenib	hepatocellular carcinoma	8
+sorafenib	renal cell carcinoma	4
+soriatane	psoriasis	7
+sotalol	atrial fibrillation	32
+sotalol	atrial flutte	5
+spinosad	head lice	11
+spironolactone	acne	243
+spironolactone	alopecia	19
+spironolactone	edema	10
+spironolactone	heart failure	5
+spironolactone	high blood pressure	24
+spironolactone	hirsutism	18
+spironolactone	primary hyperaldosteronism	6
+sprintec	abnormal uterine bleeding	53
+sprintec	birth control	598
+sprintec	endometriosis	12
+sprintec	ovarian cysts	21
+sronyx	abnormal uterine bleeding	6
+sronyx	birth control	106
+sronyx	polycystic ovary syndrome	3
+st. john's wort extract	depression	51
+stadol	labor pain	13
+stadol	pain	24
+stelazine	anxiety	3
+stelazine	schizophrenia	3
+streptococcus pneumoniae serotype 1 capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 14 capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 18c capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 19a capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 19f capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 23f capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 3 capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 4 capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 5 capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 6a capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 6b capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 7f capsular antigen diphtheria crm197 protein conjugate vaccine / streptococcus pneumoniae serotype 9v capsular antigen diphtheria crm197 protein conjugate vaccine	pneumococcal disease prophylaxis	15
+sublimaze	pain	4
+subsys	breakthrough pain	6
+subsys	chronic pain	6
+subutex	chronic pain	13
+subutex	opiate dependence	66
+succinylcholine	anesthesia	9
+sucralfate	duodenal ulce	14
+sucralfate	gerd	29
+sucralfate	stomach ulce	22
+sucroferric oxyhydroxide	hyperphosphatemia of renal failure	4
+sulfacetamide	conjunctivitis	4
+sulfacetamide / sulfur	acne	24
+sulfacetamide / sulfur	rosacea	18
+sulfacetamide / sulfur	seborrheic dermatitis	4
+sulfamethoxazole / trimethoprim	acne	211
+sulfamethoxazole / trimethoprim	bacterial infection	73
+sulfamethoxazole / trimethoprim	bacterial skin infection	175
+sulfamethoxazole / trimethoprim	bronchitis	14
+sulfamethoxazole / trimethoprim	infection prophylaxis	7
+sulfamethoxazole / trimethoprim	kidney infections	31
+sulfamethoxazole / trimethoprim	otitis media	9
+sulfamethoxazole / trimethoprim	prevention of bladder infection	8
+sulfamethoxazole / trimethoprim	prostatitis	30
+sulfamethoxazole / trimethoprim	sinusitis	63
+sulfamethoxazole / trimethoprim	upper respiratory tract infection	18
+sulfamethoxazole / trimethoprim	urinary tract infection	499
+sulfasalazine	crohn's disease	5
+sulfasalazine	juvenile rheumatoid arthritis	3
+sulfasalazine	psoriatic arthritis	12
+sulfasalazine	rheumatoid arthritis	25
+sulfasalazine	ulcerative colitis	13
+sulfazine	rheumatoid arthritis	4
+sulfazine	ulcerative colitis	4
+sulindac	gout, acute	4
+sulindac	osteoarthritis	3
+sulindac	pain	6
+sulindac	rheumatoid arthritis	3
+sumatriptan	cluster headaches	84
+sumatriptan	cyclic vomiting syndrome	4
+sumatriptan	migraine	418
+sumatriptan	new daily persistent headache	8
+sumavel dosepro	cluster headaches	4
+sumavel dosepro	migraine	36
+sunitinib	renal cell carcinoma	34
+suprep bowel prep	bowel preparation	806
+sustiva	hiv infection	4
+suvorexant	insomnia	538
+synvisc-one	osteoarthritis	79
+systane	dry eye disease	6
+systane	eye redness	5
+systane balance	eye redness	3
+systane ultra	dry eye disease	3
+tacrolimus	atopic dermatitis	35
+tacrolimus	organ transplant, rejection prophylaxis	44
+tacrolimus	perioral dermatitis	4
+tadalafil	benign prostatic hyperplasia	99
+tadalafil	erectile dysfunction	670
+tadalafil	not listed / othe	3
+tadalafil	pulmonary hypertension	10
+tafluprost	glaucoma, open angle	4
+tafluprost	glaucoma/intraocular hypertension	3
+talwin	pain	6
+talwin nx	chronic pain	3
+talwin nx	pain	10
+tambocor	atrial fibrillation	6
+tamoxifen	breast cance	36
+tamoxifen	breast cancer, adjuvant	3
+tamoxifen	breast cancer, prevention	7
+tamsulosin	benign prostatic hyperplasia	217
+tamsulosin	overactive bladde	35
+tamsulosin	urinary tract stones	139
+tanzeum	diabetes, type 2	11
+tapentadol	diabetic peripheral neuropathy	16
+tapentadol	pain	538
+tarka	high blood pressure	3
+tavaborole	onychomycosis, toenail	42
+taxol	breast cancer, metastatic	3
+taxotere	breast cance	5
+taytulla	birth control	65
+tazarotene	acne	24
+tazarotene	psoriasis	4
+tegaserod	constipation, chronic	20
+tegaserod	irritable bowel syndrome	24
+telaprevir	hepatitis c	9
+telmisartan	high blood pressure	63
+temazepam	insomnia	290
+temazepam	not listed / othe	5
+temozolomide	anaplastic astrocytoma	4
+temozolomide	anaplastic oligodendroglioma	5
+temozolomide	melanoma, metastatic	4
+tenex	high blood pressure	3
+tenofovir	hepatitis b	10
+tenofovir disoproxil	hepatitis b	8
+terazol	vaginal yeast infection	3
+terazosin	benign prostatic hyperplasia	20
+terazosin	high blood pressure	8
+terazosin	hyperhidrosis	3
+terbinafine	onychomycosis, fingernail	17
+terbinafine	onychomycosis, toenail	250
+terbinafine	tinea capitis	5
+terbinafine	tinea corporis	6
+terbinafine	tinea cruris	10
+terbinafine	tinea pedis	19
+terbutaline	premature lab	6
+terconazole	vaginal yeast infection	63
+teriflunomide	multiple sclerosis	55
+teriparatide	osteoporosis	108
+tesamorelin	lipodystrophy	10
+tessalon	cough	12
+testosterone	hypogonadism, male	579
+testosterone	not listed / othe	3
+tetracycline	acne	20
+tetrahydrozoline	eye redness/itching	10
+tetrahydrozoline / zinc sulfate	eye redness/itching	10
+tev-tropin	pediatric growth hormone deficiency	3
+theophylline	asthma, acute	3
+theophylline	asthma, maintenance	8
+thiopental	anesthesia	3
+thiothixene	psychosis	4
+thorazine	hiccups	13
+thorazine	light sedation	4
+thorazine	schizophrenia	4
+thyroid (usp)	hashimoto's disease	62
+thyroid (usp)	hypothyroidism, after thyroid removal	22
+thyroid (usp)	thyroid cance	5
+thyroid (usp)	tsh suppression	3
+thyroid (usp)	underactive thyroid	100
+thyroid desiccated	hashimoto's disease	65
+thyroid desiccated	hypothyroidism, after thyroid removal	24
+thyroid desiccated	thyroid cance	5
+thyroid desiccated	tsh suppression	3
+thyroid desiccated	underactive thyroid	109
+tiagabine	seizures	6
+ticagrelor	acute coronary syndrome	37
+ticagrelor	prevention of atherothrombotic events	5
+timolol	glaucoma, open angle	6
+tinidazole	bacterial vaginitis	55
+tinidazole	giardiasis	4
+tinidazole	trichomoniasis	7
+tioconazole	vaginal yeast infection	990
+tiotropium	copd, maintenance	129
+tizanidine	cluster headaches	21
+tizanidine	muscle spasm	248
+tobramycin	conjunctivitis, bacterial	6
+tocilizumab	juvenile idiopathic arthritis	8
+tocilizumab	rheumatoid arthritis	27
+tofacitinib	rheumatoid arthritis	74
+tofranil	depression	4
+tofranil	panic disorde	5
+tolterodine	overactive bladde	59
+tolterodine	urinary incontinence	18
+topiramate	bipolar disorde	135
+topiramate	borderline personality disorde	5
+topiramate	bulimia	17
+topiramate	diabetic peripheral neuropathy	12
+topiramate	ibromyalgia	50
+topiramate	migraine prevention	720
+topiramate	not listed / othe	5
+topiramate	obesity	165
+topiramate	seizure prevention	85
+topiramate	seizures	9
+topiramate	tourette's syndrome	6
+topiramate	trigeminal neuralgia	18
+topiramate	vulvodynia	4
+toprol-xl	high blood pressure	26
+toprol-xl	supraventricular tachycardia	10
+toradol	pain	132
+toradol	postoperative pain	15
+torsemide	edema	3
+tramadol	anxiety	51
+tramadol	back pain	169
+tramadol	chronic pain	170
+tramadol	depression	75
+tramadol	ibromyalgia	151
+tramadol	not listed / othe	12
+tramadol	pain	628
+tramadol	restless legs syndrome	92
+tramadol	rheumatoid arthritis	10
+tramadol	vulvodynia	4
+trandolapril / verapamil	high blood pressure	3
+tranexamic acid	bleeding disorde	7
+tranexamic acid	melasma	3
+tranexamic acid	menorrhagia	80
+tranexamic acid	menstrual disorders	58
+transderm-scop	motion sickness	55
+transderm-scop	nausea/vomiting	13
+tranylcypromine	depression	100
+travoprost	glaucoma, open angle	3
+travoprost	intraocular hypertension	4
+trazodone	anxiety	61
+trazodone	depression	74
+trazodone	headache	5
+trazodone	ibromyalgia	29
+trazodone	insomnia	517
+trazodone	major depressive disorde	17
+trazodone	not listed / othe	6
+trazodone	reflex sympathetic dystrophy syndrome	7
+trazodone	sedation	79
+trental	intermittent claudication	3
+treprostinil	pulmonary hypertension	20
+tretinoin	acne	380
+tretinoin	photoaging of the skin	35
+tri-estarylla	birth control	9
+tri-linyah	acne	4
+tri-linyah	birth control	14
+tri-lo-estarylla	birth control	4
+tri-lo-marzia	birth control	3
+tri-lo-sprintec	abnormal uterine bleeding	8
+tri-lo-sprintec	birth control	61
+tri-previfem	abnormal uterine bleeding	16
+tri-previfem	acne	29
+tri-previfem	birth control	112
+tri-previfem	endometriosis	3
+tri-sprintec	abnormal uterine bleeding	29
+tri-sprintec	acne	82
+tri-sprintec	birth control	336
+tri-sprintec	endometriosis	5
+tri-sprintec	ovarian cysts	9
+triamcinolone	allergic reactions	4
+triamcinolone	allergic rhinitis	106
+triamcinolone	alopecia	10
+triamcinolone	asthma	3
+triamcinolone	atopic dermatitis	11
+triamcinolone	dermatitis	20
+triamcinolone	lichen planus	3
+triamcinolone	osteoarthritis	9
+triamcinolone	psoriasis	16
+triamcinolone	rheumatoid arthritis	5
+triamterene	edema	7
+triazolam	insomnia	55
+trifluoperazine	anxiety	4
+trifluoperazine	schizophrenia	7
+trihexyphenidyl	extrapyramidal reaction	7
+trihexyphenidyl	parkinson's disease	5
+trilafon	psychosis	4
+trimethobenzamide	nausea/vomiting	9
+trimethoprim	bladder infection	4
+trimethoprim	urinary tract infection	10
+trinessa	abnormal uterine bleeding	15
+trinessa	acne	77
+trinessa	birth control	257
+trinessa	ovarian cysts	4
+trinessa lo	acne	3
+trinessa lo	birth control	9
+triptorelin	prostate cance	8
+trivora	birth control	10
+trolamine salicylate	back pain	3
+trolamine salicylate	osteoarthritis	4
+trolamine salicylate	pain	12
+tropicamide	pupillary dilation	3
+trospium	overactive bladde	20
+trospium	urinary incontinence	10
+tryptophan	insomnia	4
+turmeric extract	herbal supplementation	4
+tussicaps	cough	5
+tussionex pennkinetic	cold symptoms	11
+tussionex pennkinetic	cough	71
+tylox	pain	11
+ubiquinone	dietary supplementation	8
+ulipristal	emergency contraception	145
+umeclidinium	copd	8
+umeclidinium / vilanterol	copd	35
+urea	dermatological disorders	7
+urea	dry skin	11
+ursodeoxycholate	biliary cirrhosis	11
+ursodeoxycholate	gallbladder disease	3
+ustekinumab	crohn's disease	3
+ustekinumab	psoriasis	177
+ustekinumab	psoriatic arthritis	25
+valacyclovir	cmv prophylaxis	4
+valacyclovir	cold sores	302
+valacyclovir	herpes simplex, mucocutaneous/immunocompetent host	9
+valacyclovir	herpes simplex, mucocutaneous/immunocompromised host	6
+valacyclovir	herpes simplex, suppression	149
+valacyclovir	herpes zoste	19
+valacyclovir	multiple sclerosis	3
+valacyclovir	varicella-zoste	7
+valdecoxib	osteoarthritis	3
+valdecoxib	pain	4
+valproate	bipolar disorde	317
+valproate	epilepsy	104
+valproate	mania	39
+valproate	migraine prevention	111
+valproate	schizoaffective disorde	4
+valproate	seizure prevention	3
+valproate	seizures	3
+valsartan	high blood pressure	132
+valsartan	left ventricular dysfunction	4
+valturna	high blood pressure	8
+vancomycin	bacterial infection	7
+vancomycin	bone infection	4
+vancomycin	clostridial infection	5
+vaniqa	hirsutism	51
+vardenafil	erectile dysfunction	245
+varenicline	not listed / othe	3
+varenicline	smoking cessation	1936
+vedolizumab	crohn's disease	25
+vedolizumab	ulcerative colitis	16
+velivet	birth control	28
+vemurafenib	melanoma, metastatic	8
+venlafaxine	anxiety	324
+venlafaxine	anxiety and stress	155
+venlafaxine	autism	5
+venlafaxine	bipolar disorde	81
+venlafaxine	bulimia	3
+venlafaxine	depression	1022
+venlafaxine	generalized anxiety disorde	136
+venlafaxine	hot flashes	77
+venlafaxine	ibromyalgia	49
+venlafaxine	irritable bowel syndrome	10
+venlafaxine	major depressive disorde	179
+venlafaxine	migraine	4
+venlafaxine	not listed / othe	5
+venlafaxine	obsessive compulsive disorde	17
+venlafaxine	panic disorde	49
+venlafaxine	post traumatic stress disorde	13
+venlafaxine	postpartum depression	28
+venlafaxine	premenstrual dysphoric disorde	5
+venlafaxine	social anxiety disorde	36
+veramyst	allergic rhinitis	6
+veramyst	nasal polyps	3
+veramyst	rhinitis	9
+verapamil	arrhythmia	9
+verapamil	cluster headaches	53
+verapamil	high blood pressure	11
+verapamil	migraine prevention	45
+verapamil	supraventricular tachycardia	6
+versed	light anesthesia	13
+versed	light sedation	14
+vicks sinex nasal spray (old formulation)	nasal congestion	14
+vicodin	back pain	12
+vicodin	pain	101
+vicodin	rheumatoid arthritis	6
+vicodin es	back pain	5
+vicodin es	cough	3
+vicodin es	pain	7
+vicodin hp	pain	8
+viekira pak	hepatitis c	8
+vienva	birth control	13
+vilazodone	anxiety	34
+vilazodone	depression	804
+vilazodone	major depressive disorde	203
+vilazodone	obsessive compulsive disorde	3
+viorele	birth control	34
+vitamin b12	b12 nutritional deficiency	9
+vitamin b12	vitamin b12 deficiency	13
+vitamin b2	migraine prevention	4
+vitamin d2	vitamin d deficiency	3
+vitamin d3	vitamin d deficiency	3
+vivaglobin	primary immunodeficiency syndrome	4
+vivelle-dot	postmenopausal symptoms	16
+vivelle-dot	primary ovarian failure	4
+voltaren-xr	pain	3
+vortioxetine	depression	762
+vortioxetine	major depressive disorde	402
+warfarin	antiphospholipid syndrome	4
+warfarin	deep vein thrombosis, first event	7
+warfarin	heart attack	3
+warfarin	prevention of thromboembolism in atrial fibrillation	5
+warfarin	prosthetic heart valves, mechanical valves - thrombosis prophylaxis	4
+warfarin	pulmonary embolism, first event	5
+warfarin	pulmonary embolism, recurrent event	3
+x-viate	dry skin	4
+xartemis xr	chronic pain	3
+xylometazoline	nasal congestion	21
+yasmin	acne	88
+yasmin	birth control	114
+yasmin	menstrual disorders	15
+yasmin	premenstrual dysphoric disorde	6
+yaz	acne	102
+yaz	birth control	268
+yaz	menstrual disorders	39
+yaz	polycystic ovary syndrome	4
+yaz	premenstrual dysphoric disorde	53
+yohimbine	erectile dysfunction	5
+yohimbine	sexual dysfunction, ssri induced	3
+zafirlukast	asthma, maintenance	6
+zaleplon	insomnia	74
+zanamivir	influenza	4
+zantac	erosive esophagitis	3
+zantac	gastric ulcer maintenance treatment	3
+zantac	gerd	14
+zantac 150	gerd	21
+zarah	birth control	70
+zaroxolyn	edema	3
+zecuity	migraine	4
+zegerid	gerd	13
+zegerid	stomach ulce	3
+zegerid otc	gerd	3
+ziac	high blood pressure	14
+ziconotide	chronic pain	4
+zinc oxide	dermatologic lesion	4
+zinc oxide	diaper rash	6
+ziprasidone	autism	16
+ziprasidone	bipolar disorde	311
+ziprasidone	body dysmorphic disorde	4
+ziprasidone	paranoid disorde	5
+ziprasidone	schizoaffective disorde	72
+ziprasidone	schizophrenia	57
+zofran	gastroenteritis	21
+zofran	nausea/vomiting	128
+zofran	nausea/vomiting, chemotherapy induced	7
+zofran	nausea/vomiting, postoperative	4
+zofran odt	nausea/vomiting	33
+zoledronic acid	osteolytic bone lesions of multiple myeloma	4
+zoledronic acid	osteolytic bone metastases of solid tumors	7
+zoledronic acid	osteoporosis	78
+zoledronic acid	prevention of osteoporosis	8
+zolmitriptan	migraine	154
+zolpidem	insomnia	1071
+zolpidem	not listed / othe	5
+zolpimist	insomnia	6
+zometa	osteolytic bone lesions of multiple myeloma	4
+zometa	osteolytic bone metastases of solid tumors	7
+zometa	osteoporosis	4
+zomig-zmt	migraine	12
+zonisamide	benign essential trem	5
+zonisamide	migraine prevention	38
+zonisamide	seizures	63
+zoster vaccine live	herpes zoster, prophylaxis	5
+zovia	birth control	41
+zutripro	cough and nasal congestion	12
+zyban	smoking cessation	79
+zymar	conjunctivitis	4
