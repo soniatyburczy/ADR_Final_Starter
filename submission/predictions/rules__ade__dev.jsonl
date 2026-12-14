@@ -1,0 +1,200 @@
+{"id": "ade:pos0", "drugs": [{"start": 115, "end": 125, "text": "vancomycin"}], "adrs": [{"start": 43, "end": 55, "text": "eosinophilia"}], "relations": [{"drug": "vancomycin", "adr_start": 43, "adr_end": 55, "adr_text": "eosinophilia"}]}
+{"id": "ade:pos1", "drugs": [{"start": 106, "end": 116, "text": "prednisone"}], "adrs": [{"start": 7, "end": 19, "text": "hyperkalemia"}, {"start": 73, "end": 81, "text": "glaucoma"}], "relations": [{"drug": "prednisone", "adr_start": 7, "adr_end": 19, "adr_text": "hyperkalemia"}, {"drug": "prednisone", "adr_start": 73, "adr_end": 81, "adr_text": "glaucoma"}]}
+{"id": "ade:pos2", "drugs": [{"start": 31, "end": 41, "text": "infliximab"}], "adrs": [], "relations": []}
+{"id": "ade:pos3", "drugs": [], "adrs": [{"start": 0, "end": 14, "text": "Rhabdomyolysis"}], "relations": []}
+{"id": "ade:pos4", "drugs": [{"start": 52, "end": 63, "text": "oxaliplatin"}], "adrs": [], "relations": []}
+{"id": "ade:pos5", "drugs": [{"start": 26, "end": 37, "text": "cyproterone"}, {"start": 38, "end": 45, "text": "acetate"}], "adrs": [{"start": 0, "end": 14, "text": "Hepatotoxicity"}], "relations": [{"drug": "acetate", "adr_start": 0, "adr_end": 14, "adr_text": "Hepatotoxicity"}, {"drug": "cyproterone", "adr_start": 0, "adr_end": 14, "adr_text": "Hepatotoxicity"}]}
+{"id": "ade:pos6", "drugs": [{"start": 31, "end": 40, "text": "rituximab"}, {"start": 137, "end": 146, "text": "rituximab"}], "adrs": [{"start": 0, "end": 4, "text": "ARDS"}], "relations": [{"drug": "rituximab", "adr_start": 0, "adr_end": 4, "adr_text": "ARDS"}]}
+{"id": "ade:pos7", "drugs": [{"start": 0, "end": 10, "text": "Ethambutol"}], "adrs": [], "relations": []}
+{"id": "ade:pos8", "drugs": [{"start": 107, "end": 119, "text": "chlorambucil"}], "adrs": [{"start": 23, "end": 32, "text": "skin rash"}, {"start": 34, "end": 39, "text": "fever"}, {"start": 41, "end": 58, "text": "hypereosinophilia"}, {"start": 64, "end": 83, "text": "acute renal failure"}], "relations": [{"drug": "chlorambucil", "adr_start": 23, "adr_end": 32, "adr_text": "skin rash"}, {"drug": "chlorambucil", "adr_start": 34, "adr_end": 39, "adr_text": "fever"}, {"drug": "chlorambucil", "adr_start": 41, "adr_end": 58, "adr_text": "hypereosinophilia"}, {"drug": "chlorambucil", "adr_start": 64, "adr_end": 83, "adr_text": "acute renal failure"}]}
+{"id": "ade:pos9", "drugs": [], "adrs": [{"start": 40, "end": 56, "text": "renal impairment"}, {"start": 76, "end": 90, "text": "blurred vision"}, {"start": 111, "end": 126, "text": "cardiac failure"}, {"start": 154, "end": 166, "text": "intoxication"}], "relations": []}
+{"id": "ade:pos10", "drugs": [], "adrs": [{"start": 0, "end": 10, "text": "Paraplegia"}, {"start": 106, "end": 132, "text": "acute myelogenous leukemia"}], "relations": []}
+{"id": "ade:pos11", "drugs": [{"start": 17, "end": 24, "text": "lithium"}, {"start": 151, "end": 158, "text": "lithium"}], "adrs": [], "relations": []}
+{"id": "ade:pos12", "drugs": [{"start": 93, "end": 105, "text": "lansoprazole"}], "adrs": [{"start": 134, "end": 150, "text": "thrombocytopenia"}], "relations": [{"drug": "lansoprazole", "adr_start": 134, "adr_end": 150, "adr_text": "thrombocytopenia"}]}
+{"id": "ade:pos13", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:pos14", "drugs": [{"start": 135, "end": 144, "text": "rifabutin"}], "adrs": [], "relations": []}
+{"id": "ade:pos15", "drugs": [{"start": 52, "end": 62, "text": "tobramycin"}], "adrs": [{"start": 30, "end": 44, "text": "renal toxicity"}], "relations": [{"drug": "tobramycin", "adr_start": 30, "adr_end": 44, "adr_text": "renal toxicity"}]}
+{"id": "ade:pos16", "drugs": [{"start": 32, "end": 43, "text": "vasopressin"}, {"start": 80, "end": 91, "text": "vasopressin"}, {"start": 157, "end": 168, "text": "vasopressin"}], "adrs": [{"start": 103, "end": 115, "text": "vasodilation"}], "relations": [{"drug": "vasopressin", "adr_start": 103, "adr_end": 115, "adr_text": "vasodilation"}]}
+{"id": "ade:pos17", "drugs": [{"start": 10, "end": 22, "text": "methotrexate"}], "adrs": [{"start": 34, "end": 53, "text": "acute renal failure"}], "relations": [{"drug": "methotrexate", "adr_start": 34, "adr_end": 53, "adr_text": "acute renal failure"}]}
+{"id": "ade:pos18", "drugs": [{"start": 20, "end": 31, "text": "carboplatin"}, {"start": 171, "end": 182, "text": "carboplatin"}], "adrs": [{"start": 0, "end": 16, "text": "Hypersensitivity"}], "relations": [{"drug": "carboplatin", "adr_start": 0, "adr_end": 16, "adr_text": "Hypersensitivity"}]}
+{"id": "ade:pos19", "drugs": [{"start": 0, "end": 29, "text": "Trimethoprim-sulfamethoxazole"}], "adrs": [], "relations": []}
+{"id": "ade:pos20", "drugs": [{"start": 59, "end": 76, "text": "lithium carbonate"}], "adrs": [], "relations": []}
+{"id": "ade:pos21", "drugs": [{"start": 23, "end": 33, "text": "amiodarone"}], "adrs": [{"start": 34, "end": 50, "text": "corneal deposits"}], "relations": [{"drug": "amiodarone", "adr_start": 34, "adr_end": 50, "adr_text": "corneal deposits"}]}
+{"id": "ade:pos22", "drugs": [{"start": 52, "end": 65, "text": "acetazolamide"}, {"start": 93, "end": 106, "text": "methazolamide"}], "adrs": [{"start": 24, "end": 39, "text": "aplastic anemia"}], "relations": [{"drug": "acetazolamide", "adr_start": 24, "adr_end": 39, "adr_text": "aplastic anemia"}, {"drug": "methazolamide", "adr_start": 24, "adr_end": 39, "adr_text": "aplastic anemia"}]}
+{"id": "ade:pos23", "drugs": [{"start": 149, "end": 162, "text": "levetiracetam"}], "adrs": [{"start": 47, "end": 55, "text": "epilepsy"}], "relations": [{"drug": "levetiracetam", "adr_start": 47, "adr_end": 55, "adr_text": "epilepsy"}]}
+{"id": "ade:pos24", "drugs": [{"start": 45, "end": 59, "text": "amphotericin B"}], "adrs": [{"start": 60, "end": 68, "text": "overdose"}], "relations": [{"drug": "amphotericin B", "adr_start": 60, "adr_end": 68, "adr_text": "overdose"}]}
+{"id": "ade:pos25", "drugs": [{"start": 10, "end": 22, "text": "chlorambucil"}], "adrs": [{"start": 111, "end": 114, "text": "AML"}], "relations": [{"drug": "chlorambucil", "adr_start": 111, "adr_end": 114, "adr_text": "AML"}]}
+{"id": "ade:pos26", "drugs": [{"start": 135, "end": 145, "text": "ampicillin"}], "adrs": [{"start": 84, "end": 97, "text": "renal failure"}], "relations": [{"drug": "ampicillin", "adr_start": 84, "adr_end": 97, "adr_text": "renal failure"}]}
+{"id": "ade:pos27", "drugs": [{"start": 58, "end": 65, "text": "quinine"}], "adrs": [], "relations": []}
+{"id": "ade:pos28", "drugs": [{"start": 97, "end": 106, "text": "tamoxifen"}], "adrs": [], "relations": []}
+{"id": "ade:pos29", "drugs": [{"start": 74, "end": 84, "text": "mesalamine"}], "adrs": [], "relations": []}
+{"id": "ade:pos30", "drugs": [{"start": 69, "end": 73, "text": "5-FU"}, {"start": 135, "end": 144, "text": "thymidine"}, {"start": 176, "end": 180, "text": "5-FU"}], "adrs": [{"start": 189, "end": 208, "text": "neurologic symptoms"}, {"start": 217, "end": 231, "text": "encephalopathy"}, {"start": 236, "end": 240, "text": "coma"}], "relations": [{"drug": "5-FU", "adr_start": 189, "adr_end": 208, "adr_text": "neurologic symptoms"}, {"drug": "thymidine", "adr_start": 189, "adr_end": 208, "adr_text": "neurologic symptoms"}, {"drug": "5-FU", "adr_start": 217, "adr_end": 231, "adr_text": "encephalopathy"}, {"drug": "thymidine", "adr_start": 217, "adr_end": 231, "adr_text": "encephalopathy"}, {"drug": "5-FU", "adr_start": 236, "adr_end": 240, "adr_text": "coma"}, {"drug": "thymidine", "adr_start": 236, "adr_end": 240, "adr_text": "coma"}]}
+{"id": "ade:pos31", "drugs": [{"start": 84, "end": 93, "text": "ribavirin"}], "adrs": [{"start": 112, "end": 126, "text": "hallucinations"}], "relations": [{"drug": "ribavirin", "adr_start": 112, "adr_end": 126, "adr_text": "hallucinations"}]}
+{"id": "ade:pos32", "drugs": [{"start": 32, "end": 36, "text": "5-FU"}], "adrs": [{"start": 129, "end": 145, "text": "myelosuppression"}], "relations": [{"drug": "5-FU", "adr_start": 129, "adr_end": 145, "adr_text": "myelosuppression"}]}
+{"id": "ade:pos33", "drugs": [{"start": 0, "end": 9, "text": "Acyclovir"}, {"start": 75, "end": 84, "text": "acyclovir"}], "adrs": [{"start": 18, "end": 31, "text": "neurotoxicity"}, {"start": 85, "end": 93, "text": "overdose"}], "relations": [{"drug": "Acyclovir", "adr_start": 18, "adr_end": 31, "adr_text": "neurotoxicity"}, {"drug": "acyclovir", "adr_start": 18, "adr_end": 31, "adr_text": "neurotoxicity"}, {"drug": "Acyclovir", "adr_start": 85, "adr_end": 93, "adr_text": "overdose"}, {"drug": "acyclovir", "adr_start": 85, "adr_end": 93, "adr_text": "overdose"}]}
+{"id": "ade:pos34", "drugs": [{"start": 111, "end": 124, "text": "penicillamine"}], "adrs": [], "relations": []}
+{"id": "ade:pos35", "drugs": [], "adrs": [{"start": 104, "end": 112, "text": "leukemia"}], "relations": []}
+{"id": "ade:pos36", "drugs": [{"start": 90, "end": 102, "text": "theophylline"}], "adrs": [], "relations": []}
+{"id": "ade:pos37", "drugs": [], "adrs": [{"start": 13, "end": 28, "text": "ocular toxicity"}], "relations": []}
+{"id": "ade:pos38", "drugs": [{"start": 0, "end": 11, "text": "Albendazole"}], "adrs": [], "relations": []}
+{"id": "ade:pos39", "drugs": [], "adrs": [{"start": 209, "end": 223, "text": "hypothyroidism"}, {"start": 283, "end": 291, "text": "myopathy"}], "relations": []}
+{"id": "ade:pos40", "drugs": [{"start": 44, "end": 62, "text": "methylprednisolone"}], "adrs": [{"start": 18, "end": 40, "text": "anaphylactoid reaction"}], "relations": [{"drug": "methylprednisolone", "adr_start": 18, "adr_end": 40, "adr_text": "anaphylactoid reaction"}]}
+{"id": "ade:pos41", "drugs": [], "adrs": [{"start": 104, "end": 109, "text": "fever"}], "relations": []}
+{"id": "ade:pos42", "drugs": [], "adrs": [{"start": 37, "end": 45, "text": "eruption"}], "relations": []}
+{"id": "ade:pos43", "drugs": [{"start": 26, "end": 35, "text": "diltiazem"}], "adrs": [{"start": 13, "end": 18, "text": "fever"}], "relations": [{"drug": "diltiazem", "adr_start": 13, "adr_end": 18, "adr_text": "fever"}]}
+{"id": "ade:pos44", "drugs": [{"start": 54, "end": 64, "text": "vancomycin"}], "adrs": [{"start": 73, "end": 94, "text": "anaphylactic reaction"}], "relations": [{"drug": "vancomycin", "adr_start": 73, "adr_end": 94, "adr_text": "anaphylactic reaction"}]}
+{"id": "ade:pos45", "drugs": [{"start": 53, "end": 73, "text": "isosorbide dinitrate"}], "adrs": [{"start": 146, "end": 153, "text": "syncope"}], "relations": [{"drug": "isosorbide dinitrate", "adr_start": 146, "adr_end": 153, "adr_text": "syncope"}]}
+{"id": "ade:pos46", "drugs": [], "adrs": [{"start": 28, "end": 47, "text": "mollusca contagiosa"}, {"start": 60, "end": 69, "text": "psoriasis"}], "relations": []}
+{"id": "ade:pos47", "drugs": [{"start": 133, "end": 143, "text": "amiodarone"}], "adrs": [], "relations": []}
+{"id": "ade:pos48", "drugs": [{"start": 130, "end": 141, "text": "bevacizumab"}], "adrs": [{"start": 49, "end": 69, "text": "macular degeneration"}], "relations": [{"drug": "bevacizumab", "adr_start": 49, "adr_end": 69, "adr_text": "macular degeneration"}]}
+{"id": "ade:pos49", "drugs": [{"start": 45, "end": 56, "text": "plasminogen"}], "adrs": [{"start": 8, "end": 18, "text": "hemorrhage"}], "relations": [{"drug": "plasminogen", "adr_start": 8, "adr_end": 18, "adr_text": "hemorrhage"}]}
+{"id": "ade:pos50", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:pos51", "drugs": [{"start": 58, "end": 69, "text": "atomoxetine"}], "adrs": [{"start": 15, "end": 19, "text": "tics"}], "relations": [{"drug": "atomoxetine", "adr_start": 15, "adr_end": 19, "adr_text": "tics"}]}
+{"id": "ade:pos52", "drugs": [{"start": 168, "end": 172, "text": "BCNU"}], "adrs": [{"start": 119, "end": 138, "text": "myocardial ischemia"}], "relations": [{"drug": "BCNU", "adr_start": 119, "adr_end": 138, "adr_text": "myocardial ischemia"}]}
+{"id": "ade:pos53", "drugs": [{"start": 86, "end": 94, "text": "fentanyl"}, {"start": 99, "end": 109, "text": "citalopram"}, {"start": 207, "end": 215, "text": "fentanyl"}], "adrs": [], "relations": []}
+{"id": "ade:pos54", "drugs": [{"start": 83, "end": 93, "text": "olanzapine"}, {"start": 131, "end": 141, "text": "olanzapine"}, {"start": 158, "end": 168, "text": "ropinirole"}], "adrs": [], "relations": []}
+{"id": "ade:pos55", "drugs": [{"start": 21, "end": 33, "text": "methotrexate"}], "adrs": [{"start": 79, "end": 85, "text": "nausea"}, {"start": 93, "end": 107, "text": "abdominal pain"}, {"start": 115, "end": 124, "text": "bone pain"}, {"start": 137, "end": 148, "text": "neutropenia"}, {"start": 165, "end": 173, "text": "pruritus"}], "relations": [{"drug": "methotrexate", "adr_start": 79, "adr_end": 85, "adr_text": "nausea"}, {"drug": "methotrexate", "adr_start": 93, "adr_end": 107, "adr_text": "abdominal pain"}, {"drug": "methotrexate", "adr_start": 115, "adr_end": 124, "adr_text": "bone pain"}, {"drug": "methotrexate", "adr_start": 137, "adr_end": 148, "adr_text": "neutropenia"}, {"drug": "methotrexate", "adr_start": 165, "adr_end": 173, "adr_text": "pruritus"}]}
+{"id": "ade:pos56", "drugs": [{"start": 30, "end": 37, "text": "heparin"}], "adrs": [{"start": 0, "end": 8, "text": "Priapism"}], "relations": [{"drug": "heparin", "adr_start": 0, "adr_end": 8, "adr_text": "Priapism"}]}
+{"id": "ade:pos57", "drugs": [], "adrs": [{"start": 89, "end": 107, "text": "pulmonary toxicity"}], "relations": []}
+{"id": "ade:pos58", "drugs": [{"start": 68, "end": 76, "text": "warfarin"}], "adrs": [{"start": 33, "end": 52, "text": "atrial fibrillation"}, {"start": 100, "end": 112, "text": "hematochezia"}], "relations": [{"drug": "warfarin", "adr_start": 33, "adr_end": 52, "adr_text": "atrial fibrillation"}, {"drug": "warfarin", "adr_start": 100, "adr_end": 112, "adr_text": "hematochezia"}]}
+{"id": "ade:pos59", "drugs": [{"start": 15, "end": 24, "text": "cisplatin"}], "adrs": [{"start": 0, "end": 11, "text": "Anaphylaxis"}], "relations": [{"drug": "cisplatin", "adr_start": 0, "adr_end": 11, "adr_text": "Anaphylaxis"}]}
+{"id": "ade:pos60", "drugs": [{"start": 77, "end": 84, "text": "aspirin"}], "adrs": [], "relations": []}
+{"id": "ade:pos61", "drugs": [{"start": 63, "end": 71, "text": "tyrosine"}, {"start": 89, "end": 98, "text": "sunitinib"}], "adrs": [], "relations": []}
+{"id": "ade:pos62", "drugs": [{"start": 92, "end": 103, "text": "dorzolamide"}], "adrs": [{"start": 51, "end": 71, "text": "choroidal detachment"}, {"start": 166, "end": 174, "text": "glaucoma"}], "relations": [{"drug": "dorzolamide", "adr_start": 51, "adr_end": 71, "adr_text": "choroidal detachment"}, {"drug": "dorzolamide", "adr_start": 166, "adr_end": 174, "adr_text": "glaucoma"}]}
+{"id": "ade:pos63", "drugs": [{"start": 112, "end": 123, "text": "hydroxyurea"}], "adrs": [{"start": 22, "end": 34, "text": "melanonychia"}, {"start": 52, "end": 64, "text": "skin cancers"}], "relations": [{"drug": "hydroxyurea", "adr_start": 22, "adr_end": 34, "adr_text": "melanonychia"}, {"drug": "hydroxyurea", "adr_start": 52, "adr_end": 64, "adr_text": "skin cancers"}]}
+{"id": "ade:pos64", "drugs": [{"start": 40, "end": 56, "text": "cyclophosphamide"}], "adrs": [{"start": 106, "end": 114, "text": "sarcomas"}], "relations": [{"drug": "cyclophosphamide", "adr_start": 106, "adr_end": 114, "adr_text": "sarcomas"}]}
+{"id": "ade:pos65", "drugs": [{"start": 52, "end": 63, "text": "allopurinol"}, {"start": 69, "end": 81, "text": "ketoconazole"}, {"start": 132, "end": 141, "text": "meglumine"}], "adrs": [], "relations": []}
+{"id": "ade:pos66", "drugs": [{"start": 0, "end": 9, "text": "Phenytoin"}], "adrs": [], "relations": []}
+{"id": "ade:pos67", "drugs": [{"start": 56, "end": 66, "text": "colchicine"}], "adrs": [{"start": 17, "end": 22, "text": "wound"}], "relations": [{"drug": "colchicine", "adr_start": 17, "adr_end": 22, "adr_text": "wound"}]}
+{"id": "ade:pos68", "drugs": [{"start": 38, "end": 51, "text": "dexamethasone"}, {"start": 73, "end": 84, "text": "doxorubicin"}], "adrs": [{"start": 129, "end": 141, "text": "diverticulum"}], "relations": [{"drug": "dexamethasone", "adr_start": 129, "adr_end": 141, "adr_text": "diverticulum"}, {"drug": "doxorubicin", "adr_start": 129, "adr_end": 141, "adr_text": "diverticulum"}]}
+{"id": "ade:pos69", "drugs": [{"start": 124, "end": 134, "text": "colchicine"}], "adrs": [{"start": 25, "end": 46, "text": "chronic renal failure"}, {"start": 72, "end": 87, "text": "muscle weakness"}], "relations": [{"drug": "colchicine", "adr_start": 25, "adr_end": 46, "adr_text": "chronic renal failure"}, {"drug": "colchicine", "adr_start": 72, "adr_end": 87, "adr_text": "muscle weakness"}]}
+{"id": "ade:pos70", "drugs": [{"start": 35, "end": 42, "text": "danazol"}], "adrs": [], "relations": []}
+{"id": "ade:pos71", "drugs": [{"start": 26, "end": 36, "text": "vancomycin"}], "adrs": [], "relations": []}
+{"id": "ade:pos72", "drugs": [], "adrs": [{"start": 5, "end": 13, "text": "eruption"}], "relations": []}
+{"id": "ade:pos73", "drugs": [{"start": 76, "end": 94, "text": "hydroxychloroquine"}], "adrs": [{"start": 95, "end": 111, "text": "retinal toxicity"}], "relations": [{"drug": "hydroxychloroquine", "adr_start": 95, "adr_end": 111, "adr_text": "retinal toxicity"}]}
+{"id": "ade:pos74", "drugs": [{"start": 64, "end": 76, "text": "disopyramide"}, {"start": 184, "end": 192, "text": "licorice"}], "adrs": [{"start": 0, "end": 19, "text": "Torsades de Pointes"}, {"start": 165, "end": 176, "text": "hypokalemia"}], "relations": [{"drug": "disopyramide", "adr_start": 0, "adr_end": 19, "adr_text": "Torsades de Pointes"}, {"drug": "licorice", "adr_start": 0, "adr_end": 19, "adr_text": "Torsades de Pointes"}, {"drug": "disopyramide", "adr_start": 165, "adr_end": 176, "adr_text": "hypokalemia"}, {"drug": "licorice", "adr_start": 165, "adr_end": 176, "adr_text": "hypokalemia"}]}
+{"id": "ade:pos75", "drugs": [{"start": 40, "end": 59, "text": "tincture of benzoin"}], "adrs": [], "relations": []}
+{"id": "ade:pos76", "drugs": [{"start": 166, "end": 179, "text": "sulfasalazine"}], "adrs": [{"start": 112, "end": 133, "text": "drug hypersensitivity"}], "relations": [{"drug": "sulfasalazine", "adr_start": 112, "adr_end": 133, "adr_text": "drug hypersensitivity"}]}
+{"id": "ade:pos77", "drugs": [{"start": 116, "end": 126, "text": "epirubicin"}], "adrs": [{"start": 183, "end": 190, "text": "tumours"}], "relations": [{"drug": "epirubicin", "adr_start": 183, "adr_end": 190, "adr_text": "tumours"}]}
+{"id": "ade:pos78", "drugs": [{"start": 0, "end": 10, "text": "Infliximab"}, {"start": 96, "end": 106, "text": "infliximab"}], "adrs": [], "relations": []}
+{"id": "ade:pos79", "drugs": [{"start": 0, "end": 13, "text": "Carbamazepine"}], "adrs": [], "relations": []}
+{"id": "ade:pos80", "drugs": [{"start": 99, "end": 109, "text": "cytarabine"}], "adrs": [{"start": 300, "end": 312, "text": "malignancies"}], "relations": [{"drug": "cytarabine", "adr_start": 300, "adr_end": 312, "adr_text": "malignancies"}]}
+{"id": "ade:pos81", "drugs": [{"start": 46, "end": 55, "text": "cisplatin"}], "adrs": [], "relations": []}
+{"id": "ade:pos82", "drugs": [{"start": 88, "end": 108, "text": "pamidronate disodium"}], "adrs": [{"start": 4, "end": 17, "text": "hypercalcemia"}], "relations": [{"drug": "pamidronate disodium", "adr_start": 4, "adr_end": 17, "adr_text": "hypercalcemia"}]}
+{"id": "ade:pos83", "drugs": [{"start": 46, "end": 57, "text": "vasopressin"}], "adrs": [{"start": 20, "end": 33, "text": "extravasation"}, {"start": 75, "end": 87, "text": "septic shock"}], "relations": [{"drug": "vasopressin", "adr_start": 20, "adr_end": 33, "adr_text": "extravasation"}, {"drug": "vasopressin", "adr_start": 75, "adr_end": 87, "adr_text": "septic shock"}]}
+{"id": "ade:pos84", "drugs": [{"start": 0, "end": 10, "text": "Olanzapine"}], "adrs": [], "relations": []}
+{"id": "ade:pos85", "drugs": [{"start": 68, "end": 84, "text": "cyclophosphamide"}, {"start": 112, "end": 126, "text": "carbon dioxide"}], "adrs": [], "relations": []}
+{"id": "ade:pos86", "drugs": [{"start": 40, "end": 52, "text": "methotrexate"}], "adrs": [{"start": 59, "end": 79, "text": "systemic anaphylaxis"}], "relations": [{"drug": "methotrexate", "adr_start": 59, "adr_end": 79, "adr_text": "systemic anaphylaxis"}]}
+{"id": "ade:pos87", "drugs": [{"start": 122, "end": 134, "text": "methotrexate"}, {"start": 139, "end": 149, "text": "cytarabine"}], "adrs": [{"start": 73, "end": 92, "text": "leukoencephalopathy"}], "relations": [{"drug": "cytarabine", "adr_start": 73, "adr_end": 92, "adr_text": "leukoencephalopathy"}, {"drug": "methotrexate", "adr_start": 73, "adr_end": 92, "adr_text": "leukoencephalopathy"}]}
+{"id": "ade:pos88", "drugs": [{"start": 130, "end": 140, "text": "dipivefrin"}], "adrs": [], "relations": []}
+{"id": "ade:pos89", "drugs": [{"start": 98, "end": 107, "text": "diltiazem"}], "adrs": [{"start": 13, "end": 18, "text": "fever"}, {"start": 73, "end": 90, "text": "high temperatures"}], "relations": [{"drug": "diltiazem", "adr_start": 13, "adr_end": 18, "adr_text": "fever"}, {"drug": "diltiazem", "adr_start": 73, "adr_end": 90, "adr_text": "high temperatures"}]}
+{"id": "ade:pos90", "drugs": [{"start": 54, "end": 73, "text": "phenylpropanolamine"}], "adrs": [{"start": 0, "end": 17, "text": "Cerebral infarcts"}], "relations": [{"drug": "phenylpropanolamine", "adr_start": 0, "adr_end": 17, "adr_text": "Cerebral infarcts"}]}
+{"id": "ade:pos91", "drugs": [{"start": 50, "end": 62, "text": "cerivastatin"}], "adrs": [{"start": 111, "end": 126, "text": "muscle weakness"}, {"start": 131, "end": 142, "text": "muscle pain"}], "relations": [{"drug": "cerivastatin", "adr_start": 111, "adr_end": 126, "adr_text": "muscle weakness"}, {"drug": "cerivastatin", "adr_start": 131, "adr_end": 142, "adr_text": "muscle pain"}]}
+{"id": "ade:pos92", "drugs": [{"start": 81, "end": 89, "text": "copaxone"}], "adrs": [], "relations": []}
+{"id": "ade:pos93", "drugs": [{"start": 53, "end": 65, "text": "isotretinoin"}, {"start": 67, "end": 75, "text": "Accutane"}], "adrs": [{"start": 37, "end": 43, "text": "myopia"}, {"start": 89, "end": 93, "text": "acne"}], "relations": [{"drug": "Accutane", "adr_start": 37, "adr_end": 43, "adr_text": "myopia"}, {"drug": "isotretinoin", "adr_start": 37, "adr_end": 43, "adr_text": "myopia"}, {"drug": "Accutane", "adr_start": 89, "adr_end": 93, "adr_text": "acne"}, {"drug": "isotretinoin", "adr_start": 89, "adr_end": 93, "adr_text": "acne"}]}
+{"id": "ade:pos94", "drugs": [{"start": 73, "end": 87, "text": "nitrofurantoin"}], "adrs": [{"start": 0, "end": 24, "text": "Bronchiolitis obliterans"}, {"start": 25, "end": 45, "text": "organising pneumonia"}], "relations": [{"drug": "nitrofurantoin", "adr_start": 0, "adr_end": 24, "adr_text": "Bronchiolitis obliterans"}, {"drug": "nitrofurantoin", "adr_start": 25, "adr_end": 45, "adr_text": "organising pneumonia"}]}
+{"id": "ade:pos95", "drugs": [{"start": 64, "end": 77, "text": "carbamazepine"}], "adrs": [], "relations": []}
+{"id": "ade:pos96", "drugs": [{"start": 107, "end": 117, "text": "alprazolam"}], "adrs": [{"start": 54, "end": 63, "text": "delirious"}], "relations": [{"drug": "alprazolam", "adr_start": 54, "adr_end": 63, "adr_text": "delirious"}]}
+{"id": "ade:pos97", "drugs": [], "adrs": [{"start": 111, "end": 119, "text": "glaucoma"}], "relations": []}
+{"id": "ade:pos98", "drugs": [{"start": 125, "end": 137, "text": "methotrexate"}], "adrs": [], "relations": []}
+{"id": "ade:pos99", "drugs": [{"start": 91, "end": 101, "text": "penicillin"}], "adrs": [{"start": 62, "end": 70, "text": "eruption"}, {"start": 129, "end": 140, "text": "septicaemia"}], "relations": [{"drug": "penicillin", "adr_start": 62, "adr_end": 70, "adr_text": "eruption"}, {"drug": "penicillin", "adr_start": 129, "adr_end": 140, "adr_text": "septicaemia"}]}
+{"id": "ade:neg0", "drugs": [{"start": 13, "end": 21, "text": "Aquaphor"}, {"start": 26, "end": 35, "text": "bisabolol"}], "adrs": [], "relations": []}
+{"id": "ade:neg1", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg2", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg3", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg4", "drugs": [], "adrs": [{"start": 4, "end": 14, "text": "hemangioma"}, {"start": 66, "end": 91, "text": "serous retinal detachment"}], "relations": []}
+{"id": "ade:neg5", "drugs": [{"start": 67, "end": 76, "text": "valproate"}], "adrs": [], "relations": []}
+{"id": "ade:neg6", "drugs": [], "adrs": [{"start": 54, "end": 69, "text": "catheter sepsis"}], "relations": []}
+{"id": "ade:neg7", "drugs": [], "adrs": [{"start": 156, "end": 161, "text": "edema"}], "relations": []}
+{"id": "ade:neg8", "drugs": [], "adrs": [{"start": 9, "end": 24, "text": "muscle weakness"}], "relations": []}
+{"id": "ade:neg9", "drugs": [], "adrs": [{"start": 61, "end": 71, "text": "aggressive"}, {"start": 91, "end": 113, "text": "hematologic malignancy"}], "relations": []}
+{"id": "ade:neg10", "drugs": [{"start": 14, "end": 25, "text": "Leflunomide"}], "adrs": [], "relations": []}
+{"id": "ade:neg11", "drugs": [], "adrs": [{"start": 12, "end": 17, "text": "cough"}], "relations": []}
+{"id": "ade:neg12", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg13", "drugs": [{"start": 63, "end": 70, "text": "heparin"}], "adrs": [], "relations": []}
+{"id": "ade:neg14", "drugs": [], "adrs": [{"start": 73, "end": 81, "text": "epilepsy"}, {"start": 96, "end": 105, "text": "petit mal"}], "relations": []}
+{"id": "ade:neg15", "drugs": [{"start": 150, "end": 166, "text": "6-mercaptopurine"}], "adrs": [], "relations": []}
+{"id": "ade:neg16", "drugs": [{"start": 0, "end": 14, "text": "Spironolactone"}, {"start": 39, "end": 49, "text": "creatinine"}, {"start": 54, "end": 63, "text": "potassium"}], "adrs": [], "relations": []}
+{"id": "ade:neg17", "drugs": [], "adrs": [{"start": 89, "end": 105, "text": "chronic diarrhea"}], "relations": []}
+{"id": "ade:neg18", "drugs": [], "adrs": [{"start": 0, "end": 26, "text": "Toxic epidermal necrolysis"}], "relations": []}
+{"id": "ade:neg19", "drugs": [{"start": 0, "end": 9, "text": "Sirolimus"}, {"start": 11, "end": 20, "text": "rapamycin"}, {"start": 26, "end": 36, "text": "everolimus"}], "adrs": [], "relations": []}
+{"id": "ade:neg20", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg21", "drugs": [], "adrs": [{"start": 27, "end": 34, "text": "nodules"}], "relations": []}
+{"id": "ade:neg22", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg23", "drugs": [], "adrs": [{"start": 29, "end": 48, "text": "glomerular diseases"}], "relations": []}
+{"id": "ade:neg24", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg25", "drugs": [{"start": 0, "end": 12, "text": "Azathioprine"}], "adrs": [{"start": 87, "end": 106, "text": "autoimmune diseases"}], "relations": [{"drug": "Azathioprine", "adr_start": 87, "adr_end": 106, "adr_text": "autoimmune diseases"}]}
+{"id": "ade:neg26", "drugs": [], "adrs": [{"start": 0, "end": 5, "text": "Fever"}], "relations": []}
+{"id": "ade:neg27", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg28", "drugs": [{"start": 81, "end": 89, "text": "levodopa"}], "adrs": [{"start": 124, "end": 134, "text": "dyskinesia"}], "relations": [{"drug": "levodopa", "adr_start": 124, "adr_end": 134, "adr_text": "dyskinesia"}]}
+{"id": "ade:neg29", "drugs": [{"start": 79, "end": 90, "text": "caspofungin"}, {"start": 94, "end": 123, "text": "trimethoprim-sulfamethoxazole"}], "adrs": [], "relations": []}
+{"id": "ade:neg30", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg31", "drugs": [], "adrs": [{"start": 112, "end": 132, "text": "sudden cardiac death"}], "relations": []}
+{"id": "ade:neg32", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg33", "drugs": [], "adrs": [{"start": 68, "end": 80, "text": "osteomalacia"}], "relations": []}
+{"id": "ade:neg34", "drugs": [], "adrs": [{"start": 155, "end": 165, "text": "myelopathy"}], "relations": []}
+{"id": "ade:neg35", "drugs": [{"start": 98, "end": 110, "text": "cyclosporine"}], "adrs": [{"start": 18, "end": 35, "text": "myasthenia gravis"}, {"start": 75, "end": 92, "text": "immunosuppression"}], "relations": [{"drug": "cyclosporine", "adr_start": 18, "adr_end": 35, "adr_text": "myasthenia gravis"}, {"drug": "cyclosporine", "adr_start": 75, "adr_end": 92, "adr_text": "immunosuppression"}]}
+{"id": "ade:neg36", "drugs": [{"start": 33, "end": 42, "text": "potassium"}, {"start": 90, "end": 101, "text": "propranolol"}], "adrs": [], "relations": []}
+{"id": "ade:neg37", "drugs": [], "adrs": [{"start": 53, "end": 63, "text": "leukopenia"}], "relations": []}
+{"id": "ade:neg38", "drugs": [], "adrs": [{"start": 51, "end": 62, "text": "hepatitis C"}], "relations": []}
+{"id": "ade:neg39", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg40", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg41", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg42", "drugs": [], "adrs": [{"start": 46, "end": 64, "text": "acneiform eruption"}], "relations": []}
+{"id": "ade:neg43", "drugs": [], "adrs": [{"start": 38, "end": 54, "text": "Strongyloidiasis"}], "relations": []}
+{"id": "ade:neg44", "drugs": [{"start": 34, "end": 40, "text": "phenol"}, {"start": 41, "end": 50, "text": "glycerine"}], "adrs": [], "relations": []}
+{"id": "ade:neg45", "drugs": [], "adrs": [{"start": 84, "end": 101, "text": "sinus bradycardia"}], "relations": []}
+{"id": "ade:neg46", "drugs": [], "adrs": [{"start": 38, "end": 47, "text": "dysphagia"}], "relations": []}
+{"id": "ade:neg47", "drugs": [{"start": 72, "end": 81, "text": "carbachol"}], "adrs": [], "relations": []}
+{"id": "ade:neg48", "drugs": [{"start": 11, "end": 19, "text": "thrombin"}], "adrs": [], "relations": []}
+{"id": "ade:neg49", "drugs": [{"start": 46, "end": 59, "text": "oxcarbazepine"}], "adrs": [], "relations": []}
+{"id": "ade:neg50", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg51", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg52", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg53", "drugs": [{"start": 67, "end": 75, "text": "drainage"}], "adrs": [{"start": 85, "end": 103, "text": "lost consciousness"}, {"start": 118, "end": 126, "text": "coughing"}], "relations": [{"drug": "drainage", "adr_start": 85, "adr_end": 103, "adr_text": "lost consciousness"}, {"drug": "drainage", "adr_start": 118, "adr_end": 126, "adr_text": "coughing"}]}
+{"id": "ade:neg54", "drugs": [], "adrs": [{"start": 69, "end": 81, "text": "malignancies"}], "relations": []}
+{"id": "ade:neg55", "drugs": [{"start": 121, "end": 132, "text": "epinephrine"}], "adrs": [], "relations": []}
+{"id": "ade:neg56", "drugs": [{"start": 78, "end": 88, "text": "penicillin"}], "adrs": [], "relations": []}
+{"id": "ade:neg57", "drugs": [{"start": 60, "end": 70, "text": "gadolinium"}], "adrs": [], "relations": []}
+{"id": "ade:neg58", "drugs": [{"start": 12, "end": 16, "text": "bile"}, {"start": 28, "end": 35, "text": "nitrite"}, {"start": 42, "end": 49, "text": "nitrous"}, {"start": 145, "end": 151, "text": "mucosa"}], "adrs": [{"start": 179, "end": 187, "text": "lymphoma"}], "relations": [{"drug": "bile", "adr_start": 179, "adr_end": 187, "adr_text": "lymphoma"}, {"drug": "mucosa", "adr_start": 179, "adr_end": 187, "adr_text": "lymphoma"}, {"drug": "nitrite", "adr_start": 179, "adr_end": 187, "adr_text": "lymphoma"}, {"drug": "nitrous", "adr_start": 179, "adr_end": 187, "adr_text": "lymphoma"}]}
+{"id": "ade:neg59", "drugs": [{"start": 32, "end": 43, "text": "methimazole"}], "adrs": [{"start": 122, "end": 128, "text": "sepsis"}], "relations": [{"drug": "methimazole", "adr_start": 122, "adr_end": 128, "adr_text": "sepsis"}]}
+{"id": "ade:neg60", "drugs": [{"start": 40, "end": 49, "text": "clozapine"}], "adrs": [{"start": 62, "end": 67, "text": "blind"}], "relations": [{"drug": "clozapine", "adr_start": 62, "adr_end": 67, "adr_text": "blind"}]}
+{"id": "ade:neg61", "drugs": [{"start": 65, "end": 76, "text": "minocycline"}], "adrs": [], "relations": []}
+{"id": "ade:neg62", "drugs": [], "adrs": [{"start": 43, "end": 57, "text": "hallucinations"}], "relations": []}
+{"id": "ade:neg63", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg64", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg65", "drugs": [], "adrs": [{"start": 67, "end": 83, "text": "hemolytic anemia"}], "relations": []}
+{"id": "ade:neg66", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg67", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg68", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg69", "drugs": [{"start": 84, "end": 98, "text": "clarithromycin"}, {"start": 103, "end": 111, "text": "amikacin"}], "adrs": [], "relations": []}
+{"id": "ade:neg70", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg71", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg72", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg73", "drugs": [], "adrs": [{"start": 74, "end": 78, "text": "rash"}, {"start": 80, "end": 90, "text": "arthralgia"}, {"start": 103, "end": 111, "text": "jaundice"}], "relations": []}
+{"id": "ade:neg74", "drugs": [], "adrs": [{"start": 57, "end": 66, "text": "carcinoma"}], "relations": []}
+{"id": "ade:neg75", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg76", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg77", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg78", "drugs": [{"start": 27, "end": 37, "text": "lamivudine"}], "adrs": [], "relations": []}
+{"id": "ade:neg79", "drugs": [], "adrs": [{"start": 37, "end": 46, "text": "epileptic"}, {"start": 167, "end": 184, "text": "confusional state"}], "relations": []}
+{"id": "ade:neg80", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg81", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg82", "drugs": [{"start": 61, "end": 69, "text": "warfarin"}, {"start": 134, "end": 143, "text": "metformin"}], "adrs": [], "relations": []}
+{"id": "ade:neg83", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg84", "drugs": [{"start": 76, "end": 86, "text": "pyridoxine"}], "adrs": [{"start": 97, "end": 105, "text": "seizures"}], "relations": [{"drug": "pyridoxine", "adr_start": 97, "adr_end": 105, "adr_text": "seizures"}]}
+{"id": "ade:neg85", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg86", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg87", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg88", "drugs": [{"start": 194, "end": 200, "text": "starch"}, {"start": 244, "end": 253, "text": "mitomycin"}, {"start": 309, "end": 321, "text": "fluorouracil"}, {"start": 339, "end": 348, "text": "cisplatin"}, {"start": 372, "end": 382, "text": "leucovorin"}], "adrs": [], "relations": []}
+{"id": "ade:neg89", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg90", "drugs": [], "adrs": [{"start": 67, "end": 77, "text": "aggressive"}], "relations": []}
+{"id": "ade:neg91", "drugs": [{"start": 65, "end": 72, "text": "lindane"}], "adrs": [], "relations": []}
+{"id": "ade:neg92", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg93", "drugs": [{"start": 29, "end": 40, "text": "propranolol"}, {"start": 96, "end": 107, "text": "propranolol"}, {"start": 172, "end": 181, "text": "verapamil"}], "adrs": [], "relations": []}
+{"id": "ade:neg94", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg95", "drugs": [{"start": 50, "end": 60, "text": "olanzapine"}, {"start": 65, "end": 74, "text": "clozapine"}], "adrs": [], "relations": []}
+{"id": "ade:neg96", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg97", "drugs": [{"start": 61, "end": 72, "text": "pain relief"}], "adrs": [], "relations": []}
+{"id": "ade:neg98", "drugs": [], "adrs": [], "relations": []}
+{"id": "ade:neg99", "drugs": [], "adrs": [], "relations": []}
