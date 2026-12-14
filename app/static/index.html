@@ -1,18 +1,270 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>ADR extractor</title></head>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADR Extractor</title>
+<style>
+  :root{
+    --navy:#0B2D5B; --navy-2:#123E78; --blue:#1F6FB2; --sky:#E8F1FA; --bg:#F3F6FA;
+    --ink:#1C2733; --muted:#5B6B7C; --line:#D9E2EC; --card:#FFFFFF;
+    --adr:#FFE7A3; --adr-line:#E0A800; --drug:#DCEBFA; --drug-line:#1F6FB2;
+    --ok:#D7F2E3; --ok-line:#1E8E5A; --bad:#FBDADA; --bad-line:#C0392B;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  header{background:var(--navy);color:#fff}
+  .bar{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:14px}
+  .mark{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:15px}
+  .brand{font-weight:700;font-size:20px;letter-spacing:.2px}
+  .brand small{display:block;font-weight:400;font-size:13px;color:#C9D8EC}
+  nav{margin-left:auto;display:flex;gap:22px;font-size:14px}
+  nav a{color:#fff;text-decoration:none;opacity:.9} nav a:hover{opacity:1;text-decoration:underline}
+  .hero{background:var(--navy-2);color:#fff}
+  .hero .in{max-width:1120px;margin:0 auto;padding:22px 24px 26px}
+  .hero h1{margin:0 0 4px;font-size:26px}
+  .hero p{margin:0;color:#D6E3F3;max-width:760px}
+  main{max-width:1120px;margin:0 auto;padding:22px 24px 48px;display:grid;gap:22px}
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px}
+  h2{margin:0 0 4px;font-size:19px;color:var(--navy)}
+  .sub{margin:0 0 14px;color:var(--muted);font-size:14px}
+  label{font-size:13px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px}
+  textarea,input,select{font:inherit;color:var(--ink);border:1px solid #B9C7D6;border-radius:6px;padding:9px 11px;background:#fff;width:100%}
+  textarea{min-height:120px;resize:vertical}
+  textarea:focus,input:focus,select:focus{outline:2px solid #9CC3EA;border-color:var(--blue)}
+  .row{display:grid;grid-template-columns:2fr 1fr auto;gap:12px;align-items:end;margin-top:12px}
+  button{font:inherit;font-weight:700;background:var(--blue);color:#fff;border:0;border-radius:6px;padding:10px 22px;cursor:pointer}
+  button:hover{background:var(--navy-2)} button:disabled{opacity:.6;cursor:wait}
+  .linkbtn{background:none;color:var(--blue);padding:0;font-weight:600;font-size:13px}
+  .linkbtn:hover{background:none;text-decoration:underline}
+  .text{white-space:pre-wrap;background:#FBFCFE;border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:15.5px}
+  mark{background:var(--adr);border-bottom:2px solid var(--adr-line);border-radius:3px;padding:0 1px;color:inherit}
+  mark.drug{background:var(--drug);border-bottom-color:var(--drug-line)}
+  mark.tp{background:var(--ok);border-bottom-color:var(--ok-line)}
+  mark.fp{background:var(--bad);border-bottom-color:var(--bad-line)}
+  mark.fn{background:transparent;border:2px dashed var(--bad-line);border-radius:4px}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:10px 0 0}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+  table{border-collapse:collapse;width:100%;font-size:14.5px}
+  th{text-align:left;font-weight:700;color:var(--navy);border-bottom:2px solid var(--navy);padding:8px 10px}
+  td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  td.best{font-weight:700;color:var(--navy)}
+  .pairs{margin-top:14px}
+  .note{background:var(--sky);border-left:4px solid var(--blue);padding:10px 14px;border-radius:6px;font-size:14px;color:var(--ink)}
+  .err{background:var(--bad);border-left-color:var(--bad-line)}
+  .browser{display:grid;grid-template-columns:330px 1fr;gap:18px}
+  .controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+  .list{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+  .item{padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13.5px}
+  .item:hover{background:var(--sky)} .item.on{background:var(--navy);color:#fff}
+  .item .id{font-weight:700;font-size:12px;color:var(--blue)} .item.on .id{color:#BFD6F2}
+  .chip{display:inline-block;background:var(--sky);color:var(--navy);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700;margin-left:6px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-bottom:10px}
+  .meta b{color:var(--ink)}
+  .stats{display:flex;gap:12px;margin:12px 0}
+  .stat{flex:1;background:var(--sky);border-radius:8px;padding:10px 14px}
+  .stat .v{font-size:22px;font-weight:800;color:var(--navy)} .stat .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  h3{font-size:14px;margin:12px 0 6px;color:var(--navy);text-transform:uppercase;letter-spacing:.6px}
+  footer{max-width:1120px;margin:0 auto;padding:0 24px 32px;color:var(--muted);font-size:13px}
+  @media (max-width:860px){.row,.browser,.two,.controls{grid-template-columns:1fr}}
+</style>
+</head>
 <body>
-<h1>Adverse drug reaction extractor</h1>
-<!-- Keep these ids: the grader looks for them. Everything else about the page is yours to design. -->
-<section>
+<header><div class="bar">
+  <div class="mark">Rx</div>
+  <div class="brand">ADR Extractor<small>Adverse drug reactions in patient reviews</small></div>
+  <nav><a href="#try">Try a post</a><a href="#browse">Dev records</a><a href="#score">Scores</a></nav>
+</div></header>
+<div class="hero"><div class="in">
+  <h1>Which reactions does a patient blame on a drug?</h1>
+  <p>Paste a review, pick a system, and see each adverse reaction highlighted with the drug it is blamed on.</p>
+</div></div>
+
+<main>
+<!-- Keep these ids: the grader looks for them. -->
+<section class="card" id="try">
   <h2>Try a post</h2>
-  <textarea id="post-text" rows="6" cols="80"></textarea><br>
-  <input id="subject-name" placeholder="Reviewed drug (optional)">
-  <button id="run-btn">Run</button>
-  <div id="results"></div>
+  <p class="sub">The rules system runs live here. Model-based systems need their models installed.</p>
+  <label for="post-text">Review text</label>
+  <textarea id="post-text" placeholder="e.g. Lipitor lowered my cholesterol but gave me terrible leg cramps and I was exhausted all the time. No stomach problems though.">Lipitor lowered my cholesterol but gave me terrible leg cramps and I was exhausted all the time. No stomach problems though.</textarea>
+  <div class="row">
+    <div><label for="subject-name">Reviewed drug (optional)</label>
+      <input id="subject-name" placeholder="e.g. Lipitor" value="Lipitor"></div>
+    <div><label for="system-pick">System</label><select id="system-pick"></select></div>
+    <button id="run-btn">Find reactions</button>
+  </div>
+  <div id="results" style="margin-top:16px"></div>
 </section>
-<section><h2>Browse dev records</h2><div id="browser"></div></section>
-<section><h2>Scores</h2><div id="scores"></div></section>
+
+<section class="card" id="browse">
+  <h2>Browse dev records</h2>
+  <p class="sub">Gold annotations next to a system's stored dev prediction, scored per record on relations.</p>
+  <div id="browser">
+    <div class="browser">
+      <div>
+        <div class="controls">
+          <div><label for="b-corpus">Corpus</label>
+            <select id="b-corpus"><option>drugscom</option><option>cadec</option><option>ade</option></select></div>
+          <div><label for="b-system">System</label><select id="b-system"></select></div>
+        </div>
+        <div class="list" id="b-list"></div>
+      </div>
+      <div id="b-detail"><div class="note">Pick a record on the left.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="score">
+  <h2>Scores</h2>
+  <p class="sub">Relation precision, recall and F1 on each dev corpus, from submission/results.json. Best F1 per corpus in bold.</p>
+  <div id="scores"></div>
+</section>
+</main>
+<footer>MTH 4333 final project · Relation F1 counts a predicted reaction as correct when its span overlaps a gold reaction and the drug matches.</footer>
+
 <script>
-// TODO: call /api/extract and highlight the drug and reaction spans; list the drug -> reaction pairs.
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = x => (x == null ? "—" : x.toFixed(3));
+
+async function getJSON(url, opts) {
+  const r = await fetch(url, opts);
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(body.detail || `HTTP ${r.status}`);
+  return body;
+}
+
+// Render text with highlighted spans [{start,end,cls,title}]; overlapping spans keep the earlier, longer one.
+function highlight(text, spans) {
+  spans = spans.slice().sort((a, b) => a.start - b.start || (b.end - b.start) - (a.end - a.start));
+  let out = "", pos = 0;
+  for (const s of spans) {
+    if (s.start < pos) continue;
+    out += esc(text.slice(pos, s.start));
+    out += `<mark class="${s.cls || ""}" title="${esc(s.title || "")}">${esc(text.slice(s.start, s.end))}</mark>`;
+    pos = s.end;
+  }
+  return out + esc(text.slice(pos));
+}
+const overlaps = (a, b) => a.start < b.end && b.start < a.end;
+const goldSpans = gold => gold.adrs.flatMap(a => a.spans.map(([s, e]) => ({start: s, end: e})));
+
+// ── systems ──
+async function loadSystems() {
+  const {systems} = await getJSON("/api/systems");
+  for (const sel of [$("system-pick"), $("b-system")])
+    sel.innerHTML = systems.map(s => `<option ${s === "rules" ? "selected" : ""}>${s}</option>`).join("");
+}
+
+// ── try a post ──
+async function run() {
+  const text = $("post-text").value, subject = $("subject-name").value.trim(), system = $("system-pick").value;
+  $("run-btn").disabled = true;
+  $("results").innerHTML = `<div class="note">Running ${esc(system)}…</div>`;
+  try {
+    const pred = await getJSON("/api/extract", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({text, subject_name: subject, system})});
+    const spans = [...pred.drugs.map(d => ({...d, cls: "drug", title: "drug"})),
+                   ...pred.adrs.map(a => ({...a, title: "reaction"}))];
+    const pairs = pred.relations.length
+      ? `<table><tr><th>Drug</th><th>Reaction</th><th class="num">Characters</th></tr>` +
+        pred.relations.map(r => `<tr><td>${esc(r.drug)}</td><td>${esc(r.adr_text)}</td>
+           <td class="num">${r.adr_start}–${r.adr_end}</td></tr>`).join("") + `</table>`
+      : `<div class="note">No drug → reaction pairs found.</div>`;
+    $("results").innerHTML = `<div class="text">${highlight(text, spans)}</div>
+      <div class="legend"><span><i class="sw" style="background:var(--adr)"></i>reaction</span>
+        <span><i class="sw" style="background:var(--drug)"></i>drug mention</span></div>
+      <h3>Drug → reaction pairs</h3><div class="pairs">${pairs}</div>`;
+  } catch (e) {
+    $("results").innerHTML = `<div class="note err">${esc(e.message)}</div>`;
+  } finally { $("run-btn").disabled = false; }
+}
+
+// ── dev browser ──
+let current = null;
+async function loadDocs() {
+  const corpus = $("b-corpus").value;
+  $("b-list").innerHTML = `<div class="item">Loading…</div>`;
+  try {
+    const {docs} = await getJSON(`/api/docs?corpus=${encodeURIComponent(corpus)}`);
+    if (!docs.length) { $("b-list").innerHTML = `<div class="item">No ${corpus} dev records on this machine.</div>`; return; }
+    $("b-list").innerHTML = docs.map(d => `<div class="item" data-id="${esc(d.id)}">
+        <div class="id">${esc(d.id)}<span class="chip">${d.n_gold} gold</span></div>${esc(d.preview)}…</div>`).join("");
+    for (const el of $("b-list").querySelectorAll(".item"))
+      el.onclick = () => showDoc(el.dataset.id);
+    showDoc(docs[0].id);
+  } catch (e) { $("b-list").innerHTML = `<div class="item">${esc(e.message)}</div>`; }
+}
+
+async function showDoc(id) {
+  current = id;
+  for (const el of $("b-list").querySelectorAll(".item")) el.classList.toggle("on", el.dataset.id === id);
+  const system = $("b-system").value;
+  try {
+    const d = await getJSON(`/api/doc/${encodeURIComponent(id)}?system=${encodeURIComponent(system)}`);
+    const gs = goldSpans(d.gold);
+    const ps = d.prediction.relations.map(r => ({start: r.adr_start, end: r.adr_end}));
+    const predMarks = ps.map(p => ({...p, cls: gs.some(g => overlaps(p, g)) ? "tp" : "fp",
+                                    title: gs.some(g => overlaps(p, g)) ? "matches gold" : "not in gold"}));
+    const goldMarks = gs.map(g => ({...g, cls: ps.some(p => overlaps(p, g)) ? "tp" : "fn",
+                                    title: ps.some(p => overlaps(p, g)) ? "found" : "missed"}));
+    const s = d.score, P = s.pred ? s.tp / s.pred : 0, R = s.gold ? s.tp / s.gold : 0;
+    const goldPairs = d.gold.relations.map(r => `${esc(r.drug)} → ${esc(d.gold.adrs[r.adr].text)}`);
+    const predPairs = d.prediction.relations.map(r => `${esc(r.drug)} → ${esc(r.adr_text)}`);
+    $("b-detail").innerHTML = `
+      <div class="meta"><span><b>${esc(d.id)}</b></span>
+        ${d.subject_name ? `<span>Drug: <b>${esc(d.subject_name)}</b></span>` : ""}
+        ${d.condition ? `<span>Condition: <b>${esc(d.condition)}</b></span>` : ""}</div>
+      ${d.has_prediction ? "" : `<div class="note" style="margin-bottom:10px">No stored ${esc(system)} prediction for this corpus yet.</div>`}
+      <div class="stats">
+        <div class="stat"><div class="v">${s.tp} / ${s.pred}</div><div class="k">correct / predicted</div></div>
+        <div class="stat"><div class="v">${s.gold}</div><div class="k">gold relations</div></div>
+        <div class="stat"><div class="v">${pct(P)} · ${pct(R)}</div><div class="k">precision · recall</div></div>
+      </div>
+      <div class="two">
+        <div><h3>Gold</h3><div class="text">${highlight(d.text, goldMarks)}</div></div>
+        <div><h3>${esc(system)} prediction</h3><div class="text">${highlight(d.text, predMarks)}</div></div>
+      </div>
+      <div class="legend"><span><i class="sw" style="background:var(--ok)"></i>match</span>
+        <span><i class="sw" style="background:var(--bad)"></i>predicted, not in gold</span>
+        <span><i class="sw" style="border:2px dashed var(--bad-line)"></i>in gold, missed</span></div>
+      <div class="two">
+        <div><h3>Gold pairs</h3>${goldPairs.length ? goldPairs.join("<br>") : "<span class='sub'>none</span>"}</div>
+        <div><h3>Predicted pairs</h3>${predPairs.length ? predPairs.join("<br>") : "<span class='sub'>none</span>"}</div>
+      </div>`;
+  } catch (e) { $("b-detail").innerHTML = `<div class="note err">${esc(e.message)}</div>`; }
+}
+
+// ── scores ──
+async function loadScores() {
+  try {
+    const {rows} = await getJSON("/api/scores");
+    if (!rows.length) { $("scores").innerHTML = `<div class="note">No results.json yet.</div>`; return; }
+    const corpora = ["cadec", "drugscom", "ade"].filter(c => rows.some(r => r.corpus === c));
+    const order = ["baseline", "rules", "zeroshot", "llm", "hybrid"];
+    const systems = order.filter(s => rows.some(r => r.system === s))
+      .concat([...new Set(rows.map(r => r.system))].filter(s => !order.includes(s)));
+    const best = {};
+    for (const c of corpora) best[c] = Math.max(...rows.filter(r => r.corpus === c).map(r => r.F1));
+    let h = `<table><tr><th>System</th>${corpora.map(c => `<th class="num">${c} P</th><th class="num">R</th><th class="num">F1</th>`).join("")}</tr>`;
+    for (const s of systems) {
+      h += `<tr><td><b>${s}</b></td>`;
+      for (const c of corpora) {
+        const r = rows.find(x => x.system === s && x.corpus === c);
+        h += r ? `<td class="num">${pct(r.P)}</td><td class="num">${pct(r.R)}</td>
+                  <td class="num ${r.F1 === best[c] ? "best" : ""}">${pct(r.F1)}</td>`
+               : `<td class="num">—</td><td class="num">—</td><td class="num">—</td>`;
+      }
+      h += `</tr>`;
+    }
+    $("scores").innerHTML = h + `</table>`;
+  } catch (e) { $("scores").innerHTML = `<div class="note err">${esc(e.message)}</div>`; }
+}
+
+$("run-btn").onclick = run;
+$("b-corpus").onchange = loadDocs;
+$("b-system").onchange = () => current && showDoc(current);
+loadSystems().then(() => { loadDocs(); loadScores(); });
 </script>
 </body></html>
