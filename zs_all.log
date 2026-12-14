@@ -1,0 +1,189 @@
++ source .venv/bin/activate
++ rm -f submission/predictions/zeroshot__drugscom__dev.jsonl 'submission/experiments/zs_*.jsonl'
++ python3 run_system.py --system zeroshot --corpus drugscom --split dev
+zeroshot drugscom/dev: 0 done, 60 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/predictions/zeroshot__drugscom__dev.jsonl
+W1214 00:36:04.659000 10874 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2917.17it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 14443.15it/s]
+  25/60  1.00s/rec
+  50/60  0.99s/rec
+finished in 59s
++ python3 run_system.py --system zeroshot --corpus cadec --split dev
+zeroshot cadec/dev: 0 done, 150 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/predictions/zeroshot__cadec__dev.jsonl
+W1214 00:37:11.166000 10957 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2913.52it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 17197.10it/s]
+  25/150  1.21s/rec
+  50/150  1.40s/rec
+  75/150  1.35s/rec
+  100/150  1.37s/rec
+  125/150  1.28s/rec
+  150/150  1.26s/rec
+finished in 189s
++ python3 run_system.py --system zeroshot --corpus ade --split dev
+zeroshot ade/dev: 0 done, 200 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/predictions/zeroshot__ade__dev.jsonl
+W1214 00:40:27.037000 11166 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2769.98it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 17868.43it/s]
+  25/200  0.30s/rec
+  50/200  0.31s/rec
+  75/200  0.31s/rec
+  100/200  0.30s/rec
+  125/200  0.29s/rec
+  150/200  0.28s/rec
+  175/200  0.27s/rec
+  200/200  0.26s/rec
+finished in 52s
++ for c in cadec drugscom
++ python3 run_system.py --system zeroshot --corpus cadec --split dev --options '{"nli": false}' --exp zs_nonli
+zeroshot cadec/dev: 0 done, 150 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/experiments/zs_nonli__cadec__dev.jsonl
+W1214 00:41:26.774000 11207 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2413.29it/s]
+  25/150  0.08s/rec
+  50/150  0.09s/rec
+  75/150  0.09s/rec
+  100/150  0.09s/rec
+  125/150  0.09s/rec
+  150/150  0.09s/rec
+finished in 13s
++ python3 run_system.py --system zeroshot --corpus cadec --split dev --options '{"context": false}' --exp zs_nocontext
+zeroshot cadec/dev: 0 done, 150 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/experiments/zs_nocontext__cadec__dev.jsonl
+W1214 00:41:45.997000 11229 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 3756.32it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 14610.27it/s]
+  25/150  1.28s/rec
+  50/150  1.45s/rec
+  75/150  1.34s/rec
+  100/150  1.32s/rec
+  125/150  1.22s/rec
+  150/150  1.20s/rec
+finished in 179s
++ for c in cadec drugscom
++ python3 run_system.py --system zeroshot --corpus drugscom --split dev --options '{"nli": false}' --exp zs_nonli
+zeroshot drugscom/dev: 0 done, 60 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/experiments/zs_nonli__drugscom__dev.jsonl
+W1214 00:44:52.696000 11408 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2438.83it/s]
+  25/60  0.09s/rec
+  50/60  0.09s/rec
+finished in 5s
++ python3 run_system.py --system zeroshot --corpus drugscom --split dev --options '{"context": false}' --exp zs_nocontext
+zeroshot drugscom/dev: 0 done, 60 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/experiments/zs_nocontext__drugscom__dev.jsonl
+W1214 00:45:04.614000 11416 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2903.44it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 9558.53it/s]
+  25/60  0.87s/rec
+  50/60  0.88s/rec
+finished in 53s
++ python3 run_system.py --system zeroshot --corpus testpool --split test
+zeroshot testpool/test: 0 done, 1500 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/predictions/zeroshot__testpool__test.jsonl
+W1214 00:46:04.286000 11501 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/sonia/Downloads/ADR_Final_Starter/.venv/lib/python3.14/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2525.17it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 15844.73it/s]
+  25/1500  0.96s/rec
+  50/1500  0.91s/rec
+  75/1500  0.95s/rec
+  100/1500  0.90s/rec
+  125/1500  0.95s/rec
+  150/1500  0.91s/rec
+  175/1500  0.91s/rec
+  200/1500  0.96s/rec
+  225/1500  0.96s/rec
+  250/1500  0.97s/rec
+  275/1500  0.98s/rec
+  300/1500  0.96s/rec
+  325/1500  0.96s/rec
+  350/1500  0.96s/rec
+  375/1500  0.97s/rec
+  400/1500  0.97s/rec
+  425/1500  0.96s/rec
+  450/1500  0.97s/rec
+  475/1500  0.97s/rec
+  500/1500  0.96s/rec
+  525/1500  0.98s/rec
+  550/1500  0.97s/rec
+  575/1500  0.97s/rec
+  600/1500  0.97s/rec
+  625/1500  0.97s/rec
+  650/1500  0.97s/rec
+  675/1500  0.98s/rec
+  700/1500  0.99s/rec
+  725/1500  0.99s/rec
+  750/1500  1.00s/rec
+  775/1500  0.99s/rec
+  800/1500  1.00s/rec
+  825/1500  1.00s/rec
+  850/1500  1.00s/rec
+  875/1500  1.01s/rec
+  900/1500  1.01s/rec
+  925/1500  1.01s/rec
+  950/1500  1.00s/rec
+  975/1500  1.00s/rec
+  1000/1500  1.01s/rec
+  1025/1500  1.00s/rec
+  1050/1500  1.00s/rec
+  1075/1500  1.00s/rec
+  1100/1500  1.00s/rec
+  1125/1500  0.99s/rec
+  1150/1500  1.00s/rec
+  1175/1500  1.00s/rec
+  1200/1500  0.99s/rec
+  1225/1500  0.99s/rec
+  1250/1500  1.00s/rec
+  1275/1500  1.00s/rec
+  1300/1500  1.00s/rec
+  1325/1500  1.00s/rec
+  1350/1500  1.00s/rec
+  1375/1500  1.00s/rec
+  1400/1500  1.00s/rec
+  1425/1500  1.00s/rec
+  1450/1500  1.00s/rec
+  1475/1500  1.00s/rec
+  1500/1500  1.00s/rec
+finished in 1500s
++ python3 evaluate.py
+system     corpus        done    P      R      F1
+rules      cadec      150/150  0.876  0.525  0.656
+rules      ade        200/200  0.561  0.382  0.455
+rules      drugscom    60/60   0.583  0.543  0.562
+zeroshot   cadec      150/150  0.809  0.687  0.743
+zeroshot   ade        200/200  0.000  0.000  0.000
+zeroshot   drugscom    60/60   0.419  0.519  0.464
+llm        cadec      150/150  0.938  0.726  0.818
+llm        ade        200/200  0.718  0.583  0.644
+llm        drugscom    60/60   0.746  0.729  0.737
+baseline   drugscom    60/60   0.296  0.488  0.368
+-> /Users/sonia/Downloads/ADR_Final_Starter/submission/results.json
++ echo ALL DONE
+ALL DONE
