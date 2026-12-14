@@ -3,3 +3,5 @@ data/gold/cadec.jsonl
 data/gold/ade.jsonl
 __pycache__/
 .venv/
+cache/
+llm_all.log

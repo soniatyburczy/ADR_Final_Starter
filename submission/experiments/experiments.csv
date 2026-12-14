@@ -1,2 +1,5 @@
 exp_id,family,baseline,change,f1_cadec,f1_drugscom
 rules_nolay,rules,system:rules,removed the lay-phrase regex layer,0.649,0.489
+rules_nocondition,rules,system:rules,removed the condition/indication filter,0.657,0.522
+llm_nofewshot,llm,system:llm,removed the three few-shot examples,0.806,0.738
+llm_nocondition,llm,system:llm,removed the condition line from the prompt,0.814,0.734
