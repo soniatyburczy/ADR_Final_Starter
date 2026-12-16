@@ -78,14 +78,13 @@
 </div></header>
 <div class="hero"><div class="in">
   <h1>Which reactions does a patient blame on a drug?</h1>
-  <p>Paste a review, pick a system, and see each adverse reaction highlighted with the drug it is blamed on.</p>
+  <p>Paste a review and pick a system to see each adverse reaction highlighted with the drug it is blamed on.</p>
 </div></div>
 
 <main>
 <!-- Keep these ids: the grader looks for them. -->
 <section class="card" id="try">
   <h2>Try a post</h2>
-  <p class="sub">The rules system runs live here. Model-based systems need their models installed.</p>
   <label for="post-text">Review text</label>
   <textarea id="post-text" placeholder="e.g. Lipitor lowered my cholesterol but gave me terrible leg cramps and I was exhausted all the time. No stomach problems though.">Lipitor lowered my cholesterol but gave me terrible leg cramps and I was exhausted all the time. No stomach problems though.</textarea>
   <div class="row">
@@ -99,7 +98,7 @@
 
 <section class="card" id="browse">
   <h2>Browse dev records</h2>
-  <p class="sub">Gold annotations next to a system's stored dev prediction, scored per record on relations.</p>
+  <p class="sub">Gold annotations next to a system's stored dev prediction.</p>
   <div id="browser">
     <div class="browser">
       <div>
@@ -117,11 +116,10 @@
 
 <section class="card" id="score">
   <h2>Scores</h2>
-  <p class="sub">Relation precision, recall and F1 on each dev corpus, from submission/results.json. Best F1 per corpus in bold.</p>
+  <p class="sub">Relation precision, recall and F1 on each dev corpus, from submission/results.json. Best F1 per corpus is in bold.</p>
   <div id="scores"></div>
 </section>
 </main>
-<footer>MTH 4333 final project · Relation F1 counts a predicted reaction as correct when its span overlaps a gold reaction and the drug matches.</footer>
 
 <script>
 const $ = id => document.getElementById(id);

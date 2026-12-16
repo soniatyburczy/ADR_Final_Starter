@@ -1,8 +1,5 @@
-"""Your GUI. Run it with:  python -m uvicorn app.server:app --port 8863   then open http://127.0.0.1:8863
-
-The endpoints below are a contract: the grader calls them.
-Systems are built through systems.build(name), on first use, and kept loaded. Only rules (and baseline) are
-meant to run live; the model-based systems are built only if asked and their libraries are installed.
+"""
+python -m uvicorn app.server:app --port 8863   then open http://127.0.0.1:8863
 """
 import json
 from functools import lru_cache
