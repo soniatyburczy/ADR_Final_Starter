@@ -1,0 +1,107 @@
++ source .venv/bin/activate
++ rm -f submission/predictions/hybrid__cadec__dev.jsonl submission/predictions/hybrid__drugscom__dev.jsonl
++ python3 run_system.py --system hybrid --corpus drugscom --split dev
+hybrid drugscom/dev: 0 done, 60 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/predictions/hybrid__drugscom__dev.jsonl
+  25/60  0.01s/rec
+  50/60  0.01s/rec
+finished in 0s
++ python3 run_system.py --system hybrid --corpus cadec --split dev
+hybrid cadec/dev: 0 done, 150 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/predictions/hybrid__cadec__dev.jsonl
+  25/150  0.01s/rec
+  50/150  0.01s/rec
+  75/150  0.01s/rec
+  100/150  0.01s/rec
+  125/150  0.01s/rec
+  150/150  0.01s/rec
+finished in 1s
++ python3 run_system.py --system hybrid --corpus ade --split dev
+hybrid ade/dev: 4 done, 196 to go -> /Users/sonia/Downloads/ADR_Fi  25/200  1.74s/rec
+  50/200  1.93s/rec
+  75/200  1.90s/rec
+  100/200  1.80s/rec
+  125/200  1.64s/rec
+  150/200  1.51s/rec
+  175/200  1.45s/rec
+  200/200  1.37s/rec
+finished in 273s
++ python3 run_system.py --system hybr+ python3 run_system.py --system hybrid --corpus testpool --split test
+hybrid testpool/test: 0 done, 1500 to go -> /Users/sonia/Downloads/ADR_Final_Starter/submission/pred  25/1500  3.04s/rec
+  50/1500  2.91s/rec
+  75/1500  2.88s/rec
+  100/1500  3.00s/rec
+  125/1500  2.98s/rec
+  150/1500  2.90s/rec
+  175/1500  2.90s/rec
+  200/1500  3.01s/rec
+  225/1500  3.02s/rec
+  250/1500  2.99s/rec
+  275/1500  3.04s/rec
+  300/1500  3.00s/rec
+  325/1500  2.98s/rec
+  350/1500  3.00s/rec
+  375/1500  3.06s/rec
+  400/1500  3.03s/rec
+  425/1500  3.04s/rec
+  450/1500  3.05s/rec
+  475/1500  3.05s/rec
+  500/1500  3.05s/rec
+  525/1500  3.06s/rec
+  550/1500  3.06s/rec
+  575/1500  3.04s/rec
+  600/1500  3.04s/rec
+  625/1500  3.05s/rec
+  650/1500  3.03s/rec
+  675/1500  3.07s/rec
+  700/1500  3.11s/rec
+  725/1500  3.11s/rec
+  750/1500  3.12s/rec
+  775/1500  3.13s/rec
+  800/1500  3.13s/rec
+  825/1500  3.17s/rec
+  850/1500  3.18s/rec
+  875/1500  3.18s/rec
+  900/1500  3.18s/rec
+  925/1500  3.18s/rec
+  950/1500  3.17s/rec
+  975/1500  3.16s/rec
+  1000/1500  3.16s/rec
+  1025/1500  3.15s/rec
+  1050/1500  3.15s/rec
+  1075/1500  3.17s/rec
+  1100/1500  3.16s/rec
+  1125/1500  3.15s/rec
+  1150/1500  3.14s/rec
+  1175/1500  3.13s/rec
+  1200/1500  3.12s/rec
+  1225/1500  3.11s/rec
+  1250/1500  3.14s/rec
+  1275/1500  3.13s/rec
+  1300/1500  3.13s/rec
+  1325/1500  3.13s/rec
+  1350/1500  3.13s/rec
+  1375/1500  3.15s/rec
+  1400/1500  3.16s/rec
+  1425/1500  3.15s/rec
+  1450/1500  3.16s/rec
+  1475/1500  3.17s/rec
+  1500/1500  3.17s/rec
+finished in 47  15+ python3 evaluate.py
+system     corpus        done    P   system     corpus        done    P      R      F1
+rules      cadec      150/150  0.876  0.525  0.656
+rules      ade        200/200  0.561  0.382  0.455
+rules      drugscom    60/60   0.583  0.543  0.562
+zeroshot   cadec      150/150  0.809  0.687  0.743
+zeroshot   ade        200/200  0.550  0.076  0.134
+zeroshot   drugscom    60/60   0.419  0.519  0.464
+llm        cadec      150/150  0.938  0.726  0.818
+llm        ade        200/200  0.718  0.583  0.644
+llm        drugscom    60/60   0.746  0.729  0.737
+hybrid     cadec      150/150  0.942  0.722  0.817
+hybrid     ade        200/200  0.711  0.444  0.547
+hybrid     drugscom    60/60   0.788  0.721  0.753
+baseline   cadec      150/150  0.796  0.625  0.700
+baseline   ade        200/200  0.509  0.569  0.538
+baseline   drugscom    60/60   0.296  0.488  0.368
+-> /Users/sonia/Downloads/ADR_Final_Starter/submission/results.json
++ echo ALL DONE
+ALL DONE
