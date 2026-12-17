@@ -1,6 +1,11 @@
 {
-  "members": [{"name": "Your Name", "emplid": "00000000"}],
+  "members": [
+    {
+      "name": "Sonia Tyburczy",
+      "emplid": "00000000"
+    }
+  ],
   "llm_model": "qwen3.5:4b-nvfp4",
-  "zeroshot_model": "urchade/gliner_medium-v2.1",
-  "hybrid_description": "one sentence"
+  "zeroshot_model": "Ihor/gliner-biomed-base-v1.0 + MoritzLaurer/deberta-v3-base-zeroshot-v2.0 + jackboyla/glirel-large-v0",
+  "hybrid_description": "Three prompt variants of the local LLM vote (2 of 3 must agree), then the rules system vetoes hypothetical reactions and named diagnoses."
 }

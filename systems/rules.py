@@ -225,7 +225,12 @@ class Rules:
 
         rels = []
         for a in keep:
-            targets = [subject] if subject else sorted({d.text for d in drugs if d.sent == a.sent})
+            if subject:
+                targets = [subject]
+            else:                                          # no reviewed drug: drugs in the same sentence,
+                targets = sorted({d.text for d in drugs if d.sent == a.sent})
+                if not targets and drugs:                  # else the nearest drug anywhere in the text
+                    targets = [min(drugs, key=lambda d: abs(d.start_char - a.start_char)).text]
             for d in targets:
                 rels.append({"drug": d, "adr_start": a.start_char, "adr_end": a.end_char, "adr_text": a.text})
         return to_prediction(rec["id"], drugs, keep, rels)

@@ -1,0 +1,61 @@
+{"doc_id": "drugscom:120272", "kind": "false_negative", "error": "montelukast -> not being able to sleep", "category": "lay_phrasing"}
+{"doc_id": "drugscom:120272", "kind": "false_negative", "error": "montelukast -> kill myself", "category": "lay_phrasing"}
+{"doc_id": "drugscom:123759", "kind": "false_positive", "error": "Skyla -> slightly painful", "category": "other"}
+{"doc_id": "drugscom:123759", "kind": "false_negative", "error": "levonorgestrel -> very light cramps", "category": "other"}
+{"doc_id": "drugscom:195847", "kind": "false_positive", "error": "Levomilnacipran -> more agitated", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_positive", "error": "Levomilnacipran -> crying", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_positive", "error": "Levomilnacipran -> sharply irritated", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_positive", "error": "Levomilnacipran -> going crazy", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_negative", "error": "fetizma -> agitated", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_negative", "error": "fetizma -> crying", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_negative", "error": "fetizma -> cussing", "category": "lay_phrasing"}
+{"doc_id": "drugscom:195847", "kind": "false_negative", "error": "fetizma -> sharply irritated", "category": "wrong_drug"}
+{"doc_id": "drugscom:195847", "kind": "false_negative", "error": "fetizma -> going crazy", "category": "wrong_drug"}
+{"doc_id": "drugscom:119701", "kind": "false_positive", "error": "Gleevec -> 800 mg was unbearable", "category": "other"}
+{"doc_id": "drugscom:119701", "kind": "false_positive", "error": "Gleevec -> Way too many side effects to handle", "category": "other"}
+{"doc_id": "drugscom:5965", "kind": "false_positive", "error": "Minastrin 24 Fe -> nauseated every morning", "category": "wrong_drug"}
+{"doc_id": "drugscom:5965", "kind": "false_positive", "error": "Minastrin 24 Fe -> mood swings", "category": "wrong_drug"}
+{"doc_id": "drugscom:5965", "kind": "false_negative", "error": "minastrin -> nauseated", "category": "wrong_drug"}
+{"doc_id": "drugscom:5965", "kind": "false_negative", "error": "minastrin -> mood swings", "category": "wrong_drug"}
+{"doc_id": "drugscom:224283", "kind": "false_negative", "error": "levothyroxine -> stomach cramps", "category": "wrong_drug"}
+{"doc_id": "drugscom:222476", "kind": "false_positive", "error": "Kyleena -> mild period cramping", "category": "other"}
+{"doc_id": "drugscom:222476", "kind": "false_negative", "error": "levonorgestrel -> bled lightly", "category": "lay_phrasing"}
+{"doc_id": "drugscom:222476", "kind": "false_negative", "error": "levonorgestrel -> cramping is worse", "category": "other"}
+{"doc_id": "drugscom:222476", "kind": "false_negative", "error": "levonorgestrel -> period is longer", "category": "lay_phrasing"}
+{"doc_id": "drugscom:222476", "kind": "false_negative", "error": "levonorgestrel -> breaking out", "category": "lay_phrasing"}
+{"doc_id": "drugscom:205488", "kind": "false_negative", "error": "desvenlafaxine -> sodium level is a bit low", "category": "lay_phrasing"}
+{"doc_id": "drugscom:215253", "kind": "false_negative", "error": "lubiprostone -> cramping", "category": "other"}
+{"doc_id": "drugscom:200226", "kind": "false_positive", "error": "Champix -> high BP", "category": "span_boundary"}
+{"doc_id": "drugscom:200226", "kind": "false_negative", "error": "champix -> BP rose to unsafe level", "category": "lay_phrasing"}
+{"doc_id": "drugscom:26704", "kind": "false_positive", "error": "Sprintec -> At least 3 weeks out of the month", "category": "span_boundary"}
+{"doc_id": "drugscom:26704", "kind": "false_negative", "error": "sprintec -> snap and get upset", "category": "lay_phrasing"}
+{"doc_id": "drugscom:114282", "kind": "false_negative", "error": "nicotine -> elbow starts paining", "category": "lay_phrasing"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Desogestrel / ethinyl estradiol -> breasts were extremely tender", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Desogestrel / ethinyl estradiol -> depression symptoms", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Desogestrel / ethinyl estradiol -> mood problems", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Desogestrel / ethinyl estradiol -> WAY more emotional at times", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Desogestrel / ethinyl estradiol -> cry at least 2-3 times a week now", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Desogestrel / ethinyl estradiol -> fairly flat", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_positive", "error": "Reclipsen -> don't really get excited about anything anymore", "category": "span_boundary"}
+{"doc_id": "drugscom:100240", "kind": "false_negative", "error": "reclipsen -> breasts were extremely tender", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_negative", "error": "reclipsen -> depression symptoms", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_negative", "error": "reclipsen -> mood problems", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_negative", "error": "reclipsen -> WAY more emotional", "category": "wrong_drug"}
+{"doc_id": "drugscom:100240", "kind": "false_negative", "error": "reclipsen -> fairly flat", "category": "wrong_drug"}
+{"doc_id": "drugscom:135950", "kind": "false_positive", "error": "Acamprosate -> jaundice", "category": "preexisting"}
+{"doc_id": "drugscom:71126", "kind": "false_negative", "error": "eluxadoline -> full pain throughout my body", "category": "lay_phrasing"}
+{"doc_id": "drugscom:230269", "kind": "false_negative", "error": "meloxicam -> inch from crying", "category": "lay_phrasing"}
+{"doc_id": "drugscom:230269", "kind": "false_negative", "error": "meloxicam -> tired of life", "category": "lay_phrasing"}
+{"doc_id": "drugscom:1678", "kind": "false_positive", "error": "Simply Sleep -> remember very little of", "category": "other"}
+{"doc_id": "drugscom:81510", "kind": "false_negative", "error": "yaz -> went from a 34 a to a 34 d", "category": "lay_phrasing"}
+{"doc_id": "drugscom:218959", "kind": "false_negative", "error": "quetiapine -> weight I had gained", "category": "other"}
+{"doc_id": "drugscom:113726", "kind": "false_negative", "error": "fiorinal -> upper gi problems", "category": "lay_phrasing"}
+{"doc_id": "drugscom:173976", "kind": "false_positive", "error": "Valium -> Vertigo", "category": "indication"}
+{"doc_id": "drugscom:30205", "kind": "false_positive", "error": "Klonopin -> lose 2 jobs", "category": "other"}
+{"doc_id": "drugscom:30205", "kind": "false_negative", "error": "clonazepam -> speak my mind", "category": "lay_phrasing"}
+{"doc_id": "drugscom:231072", "kind": "false_positive", "error": "Milnacipran -> muscle pain was so severe", "category": "gold_questionable"}
+{"doc_id": "drugscom:231072", "kind": "false_positive", "error": "Milnacipran -> fatigue was so bad", "category": "gold_questionable"}
+{"doc_id": "drugscom:231072", "kind": "false_negative", "error": "milnacipran -> keeps me awake", "category": "lay_phrasing"}
+{"doc_id": "drugscom:231072", "kind": "false_negative", "error": "milnacipran -> hyperactive", "category": "lay_phrasing"}
+{"doc_id": "drugscom:68713", "kind": "false_negative", "error": "medroxyprogesterone -> spotting", "category": "other"}
+{"doc_id": "drugscom:68713", "kind": "false_negative", "error": "medroxyprogesterone -> bloating", "category": "lay_phrasing"}
